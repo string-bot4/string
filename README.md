@@ -12,6 +12,8 @@ No agent: fixed steps, the model is asked only where something must be chosen or
 5. The kit checks it as the desk does; the model fixes what it finds, at most twice.
 6. The kit archives the sources and sends the delivery.
 
+Every 15 minutes a round (`schedule`); a push does what `on-push.txt` says (`apply`, or `dry <topic>`).
+
 Sign-in: the run's GitHub OIDC token, nothing stored. Secrets: `OPENROUTER_API_KEY` only. Requests and drafts live
 on the branch `state`, since every run starts from an empty disk. A run never spends more than `REMY_MAX_DOLLARS`
 (default 0.50 $).

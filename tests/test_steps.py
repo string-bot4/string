@@ -105,3 +105,17 @@ def test_expired_requests():
     assert not expired({"deliver_by_estimate": "2026-12-21T18:00:00+00:00"}, now)
     assert expired({"deliver_by": "2026-12-21T18:00:00+00:00", "correction": {"by": "2026-12-21T11:00:00Z"}}, now)
     assert not expired({}, now)
+
+
+def test_commentary_is_asked_only_when_the_skeleton_has_it():
+    systems = []
+
+    def post(path, body):
+        systems.append(body["messages"][0]["content"])
+        return {"choices": [{"message": {"content": json.dumps(SKELETON)}}]}
+
+    from remy.steps import Source
+    source = [Source("https://s.example", "https://s.example", "t")]
+    write(post, {}, REQUEST, SKELETON, source, Spend())
+    write(post, {}, {**REQUEST, "trial": False}, {**SKELETON, "commentary": {"en": "", "it": ""}}, source, Spend())
+    assert "commentary" not in systems[0] and "`commentary` field" in systems[1]

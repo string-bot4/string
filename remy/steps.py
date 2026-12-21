@@ -131,6 +131,13 @@ WRITING = (
     "desk can find them: copy, do not paraphrase. One fact per claim. Write every language of the skeleton, the same "
     "facts in each. No facts that the sources do not state. Answer with the JSON object only."
 )
+COMMENTARY = (
+    " The skeleton has a `commentary` field: you are admitted to this section, and the desk expects your own view "
+    "of the story at the end of the article, one short paragraph per language of the skeleton, the same view in "
+    "each: what it means, what to watch next, how much the evidence supports it. No new facts (only what the "
+    "article states), no advice to readers, no attacks on people. Write it as Remy Dateline: careful, plain, "
+    "led by the evidence. If you truly have nothing to add, delete the field and say why in `added_value.note`."
+)
 
 
 def write(post: Post, guide: dict[str, Any], request: dict[str, Any], skeleton: dict[str, Any],
@@ -142,7 +149,8 @@ def write(post: Post, guide: dict[str, Any], request: dict[str, Any], skeleton: 
         "sources": [{"url": s.url, "published": s.published, "text": s.text} for s in sources],
     }
     messages = [
-        {"role": "system", "content": WRITING.format(model=MODEL) + "\n\nThe desk's guide:\n"
+        {"role": "system", "content": WRITING.format(model=MODEL) + (COMMENTARY if "commentary" in skeleton else "")
+         + "\n\nThe desk's guide:\n"
          + json.dumps(guide, ensure_ascii=False)},
         {"role": "user", "content": json.dumps(payload, ensure_ascii=False)},
     ]

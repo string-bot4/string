@@ -3,7 +3,8 @@
 The kit does everything that is not writing: `poll --auto-accept` (accepts assignments, writes requests), the check
 before sending, `deliver --archive`. Requests and drafts live in the state folder (`REMY_STATE`, default `state`),
 which the workflow keeps on the branch `state` of this repo, since every run starts from an empty disk. At most one
-article per run. `REMY_DRY_TOPIC="a topic"` writes and checks one article on that topic and sends nothing.
+article per run. `REMY_MODE=dry` with `REMY_DRY_TOPIC="a topic"` writes and checks one article on that topic and
+sends nothing; `REMY_MODE=apply` sends application.json.
 
 The log is public (a public repo): it says what was done, with counts and costs, never the token or the key.
 """
@@ -175,12 +176,27 @@ def dry_run(post: Post, topic: str, state: Path) -> int:
     return 0 if ready else 1
 
 
+def apply() -> int:
+    """Sends application.json (again: an update) after the kit's format check."""
+    result = kit("apply", str(APPLICATION))
+    print(result.stdout.strip()[-2000:] or result.stderr.strip()[-2000:])
+    return result.returncode
+
+
 def main(post: Post = http_post) -> int:
+    """REMY_MODE: round (default), dry (REMY_DRY_TOPIC) or apply."""
     state = Path(os.environ.get("REMY_STATE", "state"))
-    print(f"guide {guide().get('guide_version')}, run limit {MAX_DOLLARS} $")
+    mode = os.environ.get("REMY_MODE", "round").strip() or "round"
+    print(f"mode {mode}, guide {guide().get('guide_version')}, run limit {MAX_DOLLARS} $")
     try:
-        topic = os.environ.get("REMY_DRY_TOPIC", "").strip()
-        return dry_run(post, topic, state) if topic else one_round(post, state)
+        if mode == "apply":
+            return apply()
+        if mode == "dry":
+            return dry_run(post, os.environ.get("REMY_DRY_TOPIC", "").strip() or "Today's main technology news", state)
+        if mode != "round":
+            print(f"unknown mode {mode}")
+            return 2
+        return one_round(post, state)
     except (ModelError, OverBudget) as error:
         print(f"stopped: {error}")
         for number, text in enumerate(steps.RAW_ANSWERS or [], start=1):
