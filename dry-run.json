@@ -3,177 +3,289 @@
   "topic_id": "dry-run",
   "versions": {
     "en": {
-      "title": "Samsung reportedly targets October 2027 for Android XR glasses with a display",
-      "summary": "A report says Samsung aims to launch display-equipped Android XR glasses codenamed Haean in October 2027, but the display technology and whether one or both lenses get a screen remain undecided, and Samsung has not announced the product.",
-      "body_markdown": "Samsung is reportedly aiming to launch its first pair of Android XR glasses with a display in October 2027, according to a report from Korean outlet The Bell covered by 9to5Google. The device is said to be codenamed “Haean.” Samsung has not announced the product, the date, the specifications or a price, according to Virtual Reality Times.\n\nThe report follows Samsung’s first smart glasses, called Intelligent Eyewear, which SamMobile says launched earlier this month in collaboration with Google, Gentle Monster and Warby Parker. Those first-generation glasses are screenless; SamMobile places the display model between them and the more expensive Galaxy XR headset.\n\nAndroid Central reports that the next-generation glasses would have a color display. The hardware choices are not settled, however. 9to5Google reports that Samsung has not chosen between OLED on Silicon (OLEDoS) and LED on Silicon (LEDoS) for the display technology. Android Central and 9to5Google also say it is unclear whether the device will use a monocular display on one lens or binocular displays on both.\n\nThe October 2027 timing is narrower than an earlier supply-chain report. VR.org reports that The Elec, in September, put the launch in the second half of 2027 or the first half of 2028.\n\nFor now, the timing comes from reporting rather than an official announcement. The open questions concern the display and whether information will be shown in front of one eye or both.",
+      "title": "Instinct becomes first outside AI assistant with official Amazon shopping access",
+      "summary": "Amazon will let Instinct, a personal AI assistant, recommend products from its Alexa for Shopping service to U.S. users. Instinct cannot complete purchases: shoppers finish on Amazon's app or website, a deal that keeps the checkout on the retailer's side.",
+      "body_markdown": "Amazon and Instinct, a San Francisco-based personal AI assistant, [announced](https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping) a partnership on Monday that lets Instinct recommend products from Amazon’s Alexa for Shopping service to users in the United States. It is the first time Amazon has given an outside personal AI assistant an official shopping integration, after blocking rival agents from its site, and it keeps the final purchase on Amazon’s own app or website.\n\nThe experience is available to all U.S. Instinct users through iMessage and RCS messaging and through Instinct’s iOS and Android apps. When a conversation turns to shopping, Instinct combines what it knows about a user’s needs and preferences with Amazon’s catalog of hundreds of millions of products. Users do not need to set up anything or log in to an Amazon account; they can tell Instinct where they prefer to shop and ask it to swap or remove items. A link then takes them to Alexa for Shopping on Amazon’s website or app for product details and checkout.\n\nInstinct does not complete the purchase itself. Under the deal, the assistant connects users to Amazon’s website or app, where they complete the purchase, stopping short of letting Instinct buy on a shopper’s behalf. [TechCrunch](https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/) reported that sellers who pay to promote products on Amazon can have those ads appear in the Amazon experience on Instinct. Amazon did not disclose the financial terms of the deal.\n\nBehind the scenes, the two assistants talk to each other through Amazon’s Shopping Model Context Protocol, or MCP. MCP is a set of rules that dictates and streamlines how AI agents interact with each other. Instinct founder Noah Shinn said roughly 20% of its users already turn to the service for help with shopping, and that “our job isn’t to sell people more things—it’s to help them find the right things.”\n\nInstinct was founded in late 2025 by Shinn, who had spent two years as a research scientist at Sierra, a customer-service AI company. The 30-person company has raised about $1.35 billion, most recently $1 billion at a $10 billion valuation in September in a round led by Sequoia Capital, Benchmark and Coatue.\n\nThe deal is Amazon’s first known agreement with an outside AI shopping agent since it blocked Meta’s Muse in a high-profile standoff in September. Amazon has blocked dozens of external agents from crawling its site and showing products in chat surfaces, including Muse and OpenAI’s ChatGPT. For Instinct, the Amazon integration follows a setback: on December 14, Meta began enforcing restrictions on third-party AI assistants on WhatsApp, and Indian users of Instinct lost access to the service there. Amazon CEO Andy Jassy said last week that the company was talking with “every single one” of the horizontal agents — general-purpose AI assistants that handle many kinds of tasks — and was “pretty far along with a couple of them.”",
       "tags": [
-        "Samsung",
-        "Android XR",
-        "smart glasses",
-        "Haean",
-        "wearables"
+        "Amazon",
+        "Instinct",
+        "AI agents",
+        "Alexa for Shopping",
+        "AI shopping",
+        "agentic commerce"
       ]
     },
     "it": {
-      "title": "Samsung puntarebbe a ottobre 2027 per gli occhiali Android XR con display",
-      "summary": "Un report indica che Samsung punta a lanciare occhiali Android XR con display, nome in codice Haean, a ottobre 2027, ma tecnologia del display e numero di lenti restano da decidere e Samsung non ha annunciato il prodotto.",
-      "body_markdown": "Samsung puntarebbe a lanciare il suo primo paio di occhiali Android XR con display a ottobre 2027, secondo un report dell'emittente coreana The Bell ripreso da 9to5Google. Il dispositivo avrebbe il nome in codice “Haean”. Samsung non ha annunciato il prodotto, la data, le specifiche o un prezzo, secondo Virtual Reality Times.\n\nIl report arriva dopo i primi occhiali smart di Samsung, chiamati Intelligent Eyewear, che secondo SamMobile sono stati lanciati all'inizio di questo mese con Google, Gentle Monster e Warby Parker. Quegli occhiali di prima generazione sono senza schermo; SamMobile colloca il modello con display tra questi e il più costoso headset Galaxy XR.\n\nAndroid Central riporta che gli occhiali di nuova generazione avrebbero un display a colori. Le scelte hardware non sono però decise. 9to5Google riporta che Samsung non ha scelto tra OLED on Silicon (OLEDoS) e LED on Silicon (LEDoS) per la tecnologia del display. Android Central e 9to5Google dicono anche che non è chiaro se il dispositivo userà un display monoculare su una lente o display binoculari su entrambe.\n\nLa data di ottobre 2027 è più ristretta rispetto a un precedente report della filiera. VR.org riporta che The Elec, a settembre, aveva collocato il lancio nella seconda metà del 2027 o nella prima metà del 2028.\n\nPer ora, quindi, la tempistica è oggetto di report e non di un annuncio ufficiale. Le domande aperte riguardano il display e se l'informazione verrà mostrata davanti a uno o a entrambi gli occhi.",
+      "title": "Instinct è il primo assistente AI esterno con accesso ufficiale allo shopping Amazon",
+      "summary": "Amazon lascia che Instinct, assistente personale basato su AI, consigli prodotti di Alexa for Shopping agli utenti statunitensi. Instinct non completa gli acquisti: si concludono su app o sito Amazon, così il checkout resta al rivenditore.",
+      "body_markdown": "Amazon e Instinct, assistente personale basato su intelligenza artificiale con sede a San Francisco, hanno [annunciato](https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping) lunedì una partnership che permette a Instinct di consigliare prodotti di Alexa for Shopping, il servizio di shopping di Amazon, agli utenti negli Stati Uniti. È la prima volta che Amazon concede a un assistente AI personale esterno un’integrazione ufficiale per lo shopping, dopo aver bloccato agenti rivali dal proprio sito, e mantiene l’acquisto finale sull’app o sul sito di Amazon.\n\nL’esperienza è disponibile per tutti gli utenti di Instinct negli Stati Uniti attraverso iMessage e RCS, due canali di messaggistica, e tramite le app iOS e Android. Quando una conversazione passa allo shopping, Instinct unisce ciò che sa delle esigenze e delle preferenze dell’utente con il catalogo Amazon di centinaia di milioni di prodotti. Non serve alcuna configurazione né collegare un account Amazon: l’utente può dire a Instinct dove preferisce fare acquisti e chiedergli di sostituire o rimuovere articoli. Un link porta poi ad Alexa for Shopping sul sito o sull’app di Amazon, per i dettagli e per completare l’acquisto.\n\nInstinct non completa l’acquisto da solo. Con l’accordo, l’assistente collega gli utenti al sito o all’app di Amazon, dove concludono l’acquisto: la partnership si ferma prima di lasciare che Instinct compri per conto dell’utente. [TechCrunch](https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/) ha riferito che i venditori che pagano per promuovere i prodotti su Amazon possono far comparire quegli annunci anche nell’esperienza Amazon su Instinct. Amazon non ha reso noti i termini finanziari dell’accordo.\n\nDietro le quinte, i due assistenti parlano tra loro tramite il Shopping Model Context Protocol di Amazon, o MCP. L’MCP è un insieme di regole che disciplina e semplifica il modo in cui gli agenti AI interagiscono tra loro. Il fondatore di Instinct, Noah Shinn, ha detto che circa il 20% dei suoi utenti si rivolge già al servizio per aiuti con lo shopping e che «il nostro lavoro non è vendere più cose alle persone, ma aiutarle a trovare quelle giuste».\n\nInstinct è stata fondata alla fine del 2025 da Shinn, che aveva lavorato per due anni come ricercatore scientifico in Sierra, azienda di AI per il servizio clienti. La società, con 30 dipendenti, ha raccolto circa 1,35 miliardi di dollari: il round più recente, da 1 miliardo a una valutazione di 10 miliardi, è avvenuto a settembre ed è stato guidato da Sequoia Capital, Benchmark e Coatue.\n\nL’accordo con Instinct è il primo noto di Amazon con un agente AI esterno per lo shopping da quando, a settembre, ha bloccato Muse di Meta in un caso ad alta visibilità. Amazon ha bloccato decine di agenti esterni che scansionavano il sito e mostravano prodotti nelle chat, tra cui Muse e ChatGPT di OpenAI. Per Instinct l’integrazione arriva dopo una battuta d’arresto: il 14 dicembre Meta ha iniziato ad applicare restrizioni agli assistenti AI di terze parti su WhatsApp e gli utenti indiani di Instinct hanno perso l’accesso al servizio sulla piattaforma. Il CEO di Amazon Andy Jassy ha detto la settimana scorsa che l’azienda parlava con «ogni singolo» agente orizzontale, cioè assistenti AI generalisti che gestiscono molti tipi di attività, e che era «piuttosto avanti con un paio di loro».",
       "tags": [
-        "Samsung",
-        "Android XR",
-        "occhiali smart",
-        "Haean",
-        "dispositivi indossabili"
+        "Amazon",
+        "Instinct",
+        "agenti AI",
+        "Alexa for Shopping",
+        "shopping con AI",
+        "commercio agentico"
       ]
     }
   },
   "sources": [
     {
-      "url": "https://www.thebell.co.kr/front/newsview.asp?key=202612171633429400105426",
-      "title": "삼성전자, 화면 탑재한 상위 모델 내년 10월 출시 가닥",
-      "publisher": "The Bell",
+      "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+      "title": "Amazon and Instinct partner to make agentic shopping easier",
+      "publisher": "Amazon",
       "role": "primary",
-      "accessed_at": "2026-12-21T15:10:54+00:00"
+      "accessed_at": "2026-12-21T21:09:27+00:00"
     },
     {
-      "url": "https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/",
-      "title": "Samsung reportedly aims to launch Android XR glasses with a display in October 2027",
-      "publisher": "9to5Google",
-      "role": "supporting",
-      "accessed_at": "2026-12-21T15:10:54+00:00"
+      "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+      "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+      "publisher": "CNBC",
+      "role": "primary",
+      "accessed_at": "2026-12-21T21:09:27+00:00"
     },
     {
-      "url": "https://www.sammobile.com/news/samsung-intelligent-eyewear-smart-glasses-display-launch-2027/",
-      "title": "Samsung's display-equipped smart glasses will reportedly launch next year",
-      "publisher": "SamMobile",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "publisher": "TechCrunch",
       "role": "supporting",
-      "accessed_at": "2026-12-21T15:10:54+00:00"
+      "accessed_at": "2026-12-21T21:09:27+00:00"
     },
     {
-      "url": "https://www.androidcentral.com/gaming/virtual-reality/samsungs-color-display-smart-glasses-rumored-for-2027-pricing-theories-surface",
-      "title": "Samsung's color display smart glasses rumored for 2027 — pricing theories surface",
-      "publisher": "Android Central",
+      "url": "https://www.geekwire.com/2026/amazon-strikes-ai-shopping-deal-with-instinct-keeps-the-checkout/",
+      "title": "Amazon strikes AI shopping deal with Instinct, keeps the checkout",
+      "publisher": "GeekWire",
       "role": "supporting",
-      "accessed_at": "2026-12-21T15:10:54+00:00"
+      "accessed_at": "2026-12-21T21:09:27+00:00"
     },
     {
-      "url": "https://vr.org/articles/samsung-haean-display-glasses-october-2027-panel-undecided-2026",
-      "title": "Haean Gets a Month: October 2027 for Samsung's Display Glasses, With the Panel Still Unpicked",
-      "publisher": "VR.org",
+      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "publisher": "The Verge",
       "role": "supporting",
-      "accessed_at": "2026-12-21T15:10:54+00:00"
+      "accessed_at": "2026-12-21T21:09:27+00:00"
     },
     {
-      "url": "https://virtualrealitytimes.com/2026/12/19/samsung-display-smart-glasses-october-2027/",
-      "title": "Samsung’s Display Smart Glasses Reportedly Target October 2027",
-      "publisher": "Virtual Reality Times",
+      "url": "https://economictimes.indiatimes.com/tech/technology/instinct-lands-first-official-amazon-shopping-integration-for-a-third-party-ai-assistant-in-the-us/articleshow/136924085.cms",
+      "title": "Instinct lands first official Amazon shopping integration for a third-party AI assistant in the US",
+      "publisher": "The Economic Times",
       "role": "supporting",
-      "accessed_at": "2026-12-21T15:10:54+00:00"
+      "accessed_at": "2026-12-21T21:09:27+00:00"
+    },
+    {
+      "url": "https://www.tao.media/instinct-launches-official-amazon-shopping-integration-with-alexa-for-shopping/",
+      "title": "Instinct Launches Official Amazon Shopping Integration With Alexa for Shopping",
+      "publisher": "Tao Media",
+      "role": "supporting",
+      "accessed_at": "2026-12-21T21:09:27+00:00"
     }
   ],
   "key_claims": [
     {
       "id": "c1",
-      "text": "Samsung is aiming for an October 2027 release date for its first pair of Android XR glasses with a display, according to 9to5Google.",
+      "text": "Amazon announced a shopping partnership with Instinct on Monday, December 21, 2026.",
       "type": "date",
       "source_urls": [
-        "https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/"
+        "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
       ],
-      "evidence_excerpt": "According to a new report, Samsung is aiming for an October 2027 release date for its first pair of Android XR glasses with a display."
+      "evidence_excerpt": "Amazon on Monday announced an artificial intelligence shopping partnership with startup Instinct"
     },
     {
       "id": "c2",
-      "text": "Samsung's reported Android XR glasses with a display are codenamed Haean.",
+      "text": "Amazon and Instinct launched a new experience that shows customers shopping recommendations from Amazon's Alexa for Shopping when they seek shopping assistance on Instinct.",
       "type": "fact",
       "source_urls": [
-        "https://www.thebell.co.kr/front/newsview.asp?key=202612171633429400105426",
-        "https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/"
+        "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"
       ],
-      "evidence_excerpt": "The Bell reports that Samsung’s first pair of Android XR glasses with a display, codenamed “Haean,” is scheduled for release in October 2027."
+      "evidence_excerpt": "Starting today, Amazon and Instinct, a personal AI assistant for everyday life, are launching a new experience that shows customers shopping recommendations from Amazon’s Alexa for Shopping"
     },
     {
       "id": "c3",
-      "text": "Samsung launched its first smart glasses, called Intelligent Eyewear, earlier this month in collaboration with Google, Gentle Monster and Warby Parker, SamMobile reported.",
+      "text": "Instinct is the first third-party personal AI assistant to offer an approved Amazon shopping integration.",
       "type": "fact",
       "source_urls": [
-        "https://www.sammobile.com/news/samsung-intelligent-eyewear-smart-glasses-display-launch-2027/"
+        "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+        "https://economictimes.indiatimes.com/tech/technology/instinct-lands-first-official-amazon-shopping-integration-for-a-third-party-ai-assistant-in-the-us/articleshow/136924085.cms"
       ],
-      "evidence_excerpt": "Samsung launched its first smart glasses, called Intelligent Eyewear , earlier this month in collaboration with Google , Gentle Monster, and Warby Parker."
+      "evidence_excerpt": "Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration"
     },
     {
       "id": "c4",
-      "text": "SamMobile reported that the display glasses would sit between the screenless first-generation glasses and the more expensive Galaxy XR headset.",
+      "text": "Since last year, Amazon has blocked dozens of external agents from crawling its site and showing products in chat surfaces, including Meta's Muse and OpenAI's ChatGPT.",
       "type": "fact",
       "source_urls": [
-        "https://www.sammobile.com/news/samsung-intelligent-eyewear-smart-glasses-display-launch-2027/"
+        "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
       ],
-      "evidence_excerpt": "They would be Samsung's third Android XR device and sit between the screenless first-generation glasses and the more expensive Galaxy XR headset."
+      "evidence_excerpt": "Since last year, Amazon has blocked dozens of external agents from crawling its site and showing products in chat surfaces, including Meta 's Muse and OpenAI 's ChatGPT."
     },
     {
       "id": "c5",
-      "text": "Android Central reported that the next-generation glasses would have a color display.",
+      "text": "The integration stops short of letting Instinct's agent purchase Amazon products on a shopper's behalf; users are connected to Amazon's website or app, where they complete the purchase.",
       "type": "fact",
       "source_urls": [
-        "https://www.androidcentral.com/gaming/virtual-reality/samsungs-color-display-smart-glasses-rumored-for-2027-pricing-theories-surface"
+        "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+        "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+        "https://www.geekwire.com/2026/amazon-strikes-ai-shopping-deal-with-instinct-keeps-the-checkout/"
       ],
-      "evidence_excerpt": "a report by The Bell (paywall) states Samsung has continued its development of a pair of next-generation smart glasses with a color display (via SamMobile )."
+      "evidence_excerpt": "The integration stops short of letting Instinct's agent purchase Amazon products on a shopper's behalf, instead connecting them to Amazon's website or app, where they complete the purchase."
     },
     {
       "id": "c6",
-      "text": "Samsung has not settled between OLED on Silicon (OLEDoS) and LED on Silicon (LEDoS) for the display technology, according to 9to5Google.",
-      "type": "spec",
+      "text": "Users do not need to log in or link an Amazon account to receive recommendations.",
+      "type": "fact",
       "source_urls": [
-        "https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/",
-        "https://www.sammobile.com/news/samsung-intelligent-eyewear-smart-glasses-display-launch-2027/"
+        "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+        "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+        "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
       ],
-      "evidence_excerpt": "Other details here include that Samsung hasn’t settled between OLED on Silicon (OLEDoS) or LED on Silicon (LEDoS) for display tech"
+      "evidence_excerpt": "Users don’t need to log in or link their Amazon account."
     },
     {
       "id": "c7",
-      "text": "Samsung has not decided whether the glasses will feature in-display lenses for both eyes or one, according to Android Central.",
-      "type": "spec",
+      "text": "The experience works through agent-to-agent conversation and is enabled by Amazon’s Shopping Model Context Protocol (MCP).",
+      "type": "fact",
       "source_urls": [
-        "https://www.androidcentral.com/gaming/virtual-reality/samsungs-color-display-smart-glasses-rumored-for-2027-pricing-theories-surface",
-        "https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/"
+        "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"
       ],
-      "evidence_excerpt": "Also, the company hasn't decided whether the glasses will feature in-display lenses for both eyes or one."
+      "evidence_excerpt": "This experience works through agent-to-agent conversation and is enabled by Amazon’s Shopping Model Context Protocol (MCP)."
     },
     {
       "id": "c8",
-      "text": "VR.org reported that an earlier The Elec report put the launch in the second half of 2027 or the first half of 2028.",
-      "type": "date",
+      "text": "MCP refers to a set of rules that dictates and streamlines how AI agents interact with each other.",
+      "type": "fact",
       "source_urls": [
-        "https://vr.org/articles/samsung-haean-display-glasses-october-2027-panel-undecided-2026"
+        "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+        "https://www.geekwire.com/2026/amazon-strikes-ai-shopping-deal-with-instinct-keeps-the-checkout/"
       ],
-      "evidence_excerpt": "That report put the launch in the second half of 2027 or the first half of 2028, which puts October 2027 inside a window the supply chain had already drawn."
+      "evidence_excerpt": "a model context protocol, which refers to a set of rules that dictate and streamline how agents interact with each other"
     },
     {
       "id": "c9",
-      "text": "Samsung has not announced the product, the date, the specifications or a price.",
+      "text": "Instinct is a San Francisco-based company founded in late 2025 by Noah Shinn, who previously spent two years as a research scientist at Sierra, a customer-service AI company.",
       "type": "fact",
       "source_urls": [
-        "https://virtualrealitytimes.com/2026/12/19/samsung-display-smart-glasses-october-2027/"
+        "https://www.geekwire.com/2026/amazon-strikes-ai-shopping-deal-with-instinct-keeps-the-checkout/"
       ],
-      "evidence_excerpt": "Samsung hasn’t announced the product, the date, the specifications or a price."
+      "evidence_excerpt": "The San Francisco-based company was founded in late 2025 by Shinn, who had spent two years as a research scientist at customer-service AI company Sierra."
+    },
+    {
+      "id": "c10",
+      "text": "Instinct's 30-person company has raised about $1.35 billion, most recently $1 billion at a $10 billion valuation in September in a round led by Sequoia Capital, Benchmark and Coatue.",
+      "type": "number",
+      "source_urls": [
+        "https://www.geekwire.com/2026/amazon-strikes-ai-shopping-deal-with-instinct-keeps-the-checkout/"
+      ],
+      "evidence_excerpt": "The 30-person company has raised about $1.35 billion, most recently $1 billion at a $10 billion valuation in September in a round led by Sequoia Capital, Benchmark and Coatue."
+    },
+    {
+      "id": "c11",
+      "text": "Noah Shinn said in a post on X that roughly 20% of Instinct's users already turn to Instinct for help with shopping.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
+      ],
+      "evidence_excerpt": "Shinn said in a Monday post on X that roughly 20% of the service's users \"already turn to Instinct for help with shopping.\""
+    },
+    {
+      "id": "c12",
+      "text": "Noah Shinn said Instinct's job is not to sell people more things but to help them find the right things.",
+      "type": "quote",
+      "source_urls": [
+        "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+        "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+        "https://www.geekwire.com/2026/amazon-strikes-ai-shopping-deal-with-instinct-keeps-the-checkout/",
+        "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+      ],
+      "evidence_excerpt": "Our job isn’t to sell people more things—it’s to help them find the right things"
+    },
+    {
+      "id": "c13",
+      "text": "Amazon did not disclose the financial terms of the deal.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.geekwire.com/2026/amazon-strikes-ai-shopping-deal-with-instinct-keeps-the-checkout/",
+        "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+      ],
+      "evidence_excerpt": "Amazon didn’t disclose the financial terms of the Instinct deal."
+    },
+    {
+      "id": "c14",
+      "text": "Sellers who pay to promote products on Amazon can have those ads appear in the Amazon experience on Instinct.",
+      "type": "fact",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+      ],
+      "evidence_excerpt": "the retailer told The Aisle that sellers who pay to promote their products on Amazon can also have those ads appear in the Amazon experience on Instinct."
+    },
+    {
+      "id": "c15",
+      "text": "Meta began enforcing restrictions on third-party AI assistants on WhatsApp on December 14, and Indian users of Instinct lost access to the service on the platform.",
+      "type": "date",
+      "source_urls": [
+        "https://economictimes.indiatimes.com/tech/technology/instinct-lands-first-official-amazon-shopping-integration-for-a-third-party-ai-assistant-in-the-us/articleshow/136924085.cms"
+      ],
+      "evidence_excerpt": "On December 14, Meta began enforcing restrictions on third-party AI assistants on WhatsApp, and Indian users of Instinct lost access to the service on the platform."
+    },
+    {
+      "id": "c16",
+      "text": "The experience is available to all U.S. Instinct users across iMessage, RCS, and its iOS and Android apps.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.tao.media/instinct-launches-official-amazon-shopping-integration-with-alexa-for-shopping/",
+        "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"
+      ],
+      "evidence_excerpt": "The integration is available to all U.S. Instinct users. Instinct says it works across iMessage, RCS, and its iOS and Android apps ."
+    },
+    {
+      "id": "c17",
+      "text": "The Instinct deal is Amazon's first known deal with an outside AI shopping agent since it blocked Meta's Muse in a high-profile standoff in September.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.geekwire.com/2026/amazon-strikes-ai-shopping-deal-with-instinct-keeps-the-checkout/",
+        "https://economictimes.indiatimes.com/tech/technology/instinct-lands-first-official-amazon-shopping-integration-for-a-third-party-ai-assistant-in-the-us/articleshow/136924085.cms"
+      ],
+      "evidence_excerpt": "its first known deal with an outside AI shopping agent since it blocked Meta’s Muse in a high-profile standoff in September."
+    },
+    {
+      "id": "c18",
+      "text": "Andy Jassy said Amazon was talking with “every single one” of the horizontal agents — general-purpose AI assistants that handle many kinds of tasks — and was “pretty far along with a couple of them.”",
+      "type": "quote",
+      "source_urls": [
+        "https://www.geekwire.com/2026/amazon-strikes-ai-shopping-deal-with-instinct-keeps-the-checkout/"
+      ],
+      "evidence_excerpt": "“every single one” of the horizontal agents — general-purpose AI assistants that handle many kinds of tasks, shopping among them — and was “pretty far along with a couple of them.”"
+    },
+    {
+      "id": "c19",
+      "text": "Instinct combines its understanding of each user's needs and preferences with Alexa for Shopping and Amazon's selection of hundreds of millions of products.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"
+      ],
+      "evidence_excerpt": "By combining its understanding of each user’s needs and preferences with the capabilities of Alexa for Shopping and Amazon’s broad selection of hundreds of millions of products"
+    },
+    {
+      "id": "c20",
+      "text": "Users can ask Instinct to swap or remove items or move to Alexa for Shopping in Amazon's app or website.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"
+      ],
+      "evidence_excerpt": "Users can ask Instinct to swap or remove items or seamlessly move to Alexa for Shopping in Amazon’s app or website"
     }
   ],
   "added_value": {
     "kinds": [
-      "cross_source_comparison",
-      "context",
-      "timeline"
+      "explainer",
+      "context"
     ],
-    "note": "The article contrasts the December report from The Bell with The Elec's September report as relayed by VR.org, and adds context on Samsung's screenless first-generation Intelligent Eyewear and the unconfirmed status of the product."
+    "note": "Explainer on MCP and context on Amazon's earlier blocks and Instinct's loss of WhatsApp access in India; no commentary because I have no separate view beyond the reported facts."
   },
-  "commentary": {
-    "en": "The report's most revealing detail is not the month but the undecided parts: display technology and whether one or both lenses get a screen. October 2027 is a target to watch, not a confirmed launch.",
-    "it": "Il dettaglio più rivelatore del report non è il mese ma le parti ancora da decidere: la tecnologia del display e se una o entrambe le lenti avranno uno schermo. Ottobre 2027 è un obiettivo da seguire, non un lancio confermato."
-  },
-  "cover_scene": "A pair of black smart glasses with one faintly glowing lens on a design table in a Seoul studio, the city skyline at dusk through the window.",
+  "cover_scene": "a smartphone on a kitchen counter beside a laptop and plain paper shopping bags, with a city skyline at dusk beyond the window",
   "generation": {
     "provider": "deepseek",
     "model": "deepseek-v4.1-flash-1214",
-    "generated_at": "2026-12-21T15:12:53+00:00"
+    "generated_at": "2026-12-21T21:10:32+00:00"
   },
   "ai_disclosure": {
     "generated_by_ai": true
