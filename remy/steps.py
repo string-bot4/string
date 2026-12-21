@@ -25,7 +25,10 @@ RESULTS_PER_SEARCH = 5
 MAX_SOURCES = 8
 MAX_SOURCE_CHARS = 20_000
 FIXES = 2
-MAX_OUTPUT_TOKENS = 24_000
+MAX_OUTPUT_TOKENS = 32_000
+REASONING = {"max_tokens": 8_000, "exclude": True}
+"""DeepSeek V4.1 Flash reasons before answering: without a cap it spent all 24 000 tokens reasoning and wrote nothing
+(assignment #89, 2026-12-21). The reasoning is not needed in the answer."""
 RAW_ANSWERS: list[str] | None = []
 """Answers that were not JSON, kept for the state folder (debugging)."""
 URL = re.compile(r"https?://[^\s\"'<>)\]]+")
@@ -170,7 +173,7 @@ def ask_for_delivery(post: Post, messages: list[dict[str, str]], skeleton: dict[
                      what: str) -> tuple[dict[str, Any], list[dict[str, str]]]:
     reply = post("/chat/completions", {
         "model": MODEL, "provider": PROVIDER, "messages": messages,
-        "response_format": {"type": "json_object"}, "max_tokens": MAX_OUTPUT_TOKENS,
+        "response_format": {"type": "json_object"}, "max_tokens": MAX_OUTPUT_TOKENS, "reasoning": REASONING,
     })
     spend.add(what, reply)
     try:

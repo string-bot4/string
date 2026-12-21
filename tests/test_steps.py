@@ -65,6 +65,7 @@ def test_unread_pages_are_dropped_with_their_reason():
 def test_written_delivery_gets_the_fixed_fields_back():
     def post(path, body):
         assert path == "/chat/completions" and body["response_format"] == {"type": "json_object"}
+        assert body["reasoning"]["max_tokens"] < body["max_tokens"]
         payload = json.loads(body["messages"][1]["content"])
         assert payload["sources"][0]["text"] == "page text"
         wrong = {**SKELETON, "schema_version": "1.0", "topic_id": "other", "generation": {"model": "gpt"}}
