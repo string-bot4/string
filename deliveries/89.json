@@ -1,0 +1,215 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-21-instinct-ai-agent-given-access-amazon",
+  "versions": {
+    "en": {
+      "title": "Amazon opens listings to Instinct in first outside AI shopping deal",
+      "summary": "Amazon and Instinct launched a U.S. shopping experience on December 21, 2026, that lets the Instinct assistant recommend products from Amazon through Alexa for Shopping, with checkout staying on Amazon's app or website.",
+      "body_markdown": "Amazon and Instinct announced on December 21, 2026, a U.S. experience on iMessage and RCS that lets Instinct draw recommendations from Amazon's store using the capabilities of Alexa for Shopping, according to the companies. [Amazon](https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping)\n\nThe arrangement marks a rare opening for Amazon, which had banned Meta's Muse in September and sued Perplexity to stop its Comet AI agent from shopping on Amazon on a user's behalf, Reuters reported. [The Verge](https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration) reports that Instinct is the first third-party personal AI assistant to offer an approved Amazon shopping integration. [CNA](https://www.channelnewsasia.com/business/amazon-partners-ai-assistant-instinct-in-rare-opening-outside-agents-6730161)\n\nInstinct can surface recommendations, but it does not complete purchases. [CNBC](https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html) reports that the integration stops short of letting Instinct's agent buy Amazon products on a shopper's behalf, instead connecting users to Amazon's website or app, where they complete the purchase. [TechCrunch](https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/) describes the handoff as shifting the conversation to Alexa when it is time to check out.\n\nAmazon says the experience requires no setup, and users do not need to set anything up or link an Amazon account. The experience works through agent-to-agent conversation enabled by Amazon's Shopping Model Context Protocol (MCP), the company said. [Amazon](https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping)\n\nIn recommendations, CNBC reports that Instinct users indicate they are looking for a product on Amazon, and recommendations appear in the chat window, potentially including Amazon ads. TechCrunch, citing The Aisle, reports that sellers who pay to promote their products on Amazon can also have those ads appear in Instinct's recommendations. [CNBC](https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html) [TechCrunch](https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/)\n\nNoah Shinn, founder of Instinct, said in a statement: \"Our job isn't to sell people more things — it's to help them find the right things.\" CNBC reported that Shinn said in a Monday post on X that roughly 20% of the service's users \"already turn to Instinct for help with shopping.\" A California federal judge dismissed part of Amazon's lawsuit accusing Perplexity of using AI-powered shopping agents on its e-commerce platform without authorization, Reuters reported. [CNBC](https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html) [CNA](https://www.channelnewsasia.com/business/amazon-partners-ai-assistant-instinct-in-rare-opening-outside-agents-6730161)\n\nAmazon said that by combining Instinct's understanding of each user's needs and preferences with Alexa for Shopping's capabilities and Amazon's broad selection of hundreds of millions of products, Instinct can help customers discover and evaluate products. Terms of Amazon's deal with Instinct were not disclosed, TechCrunch reported. [Amazon](https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping) [TechCrunch](https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/)",
+      "tags": [
+        "Amazon",
+        "Instinct",
+        "AI agents",
+        "agentic commerce",
+        "Alexa for Shopping"
+      ]
+    },
+    "it": {
+      "title": "Amazon apre le schede prodotto a Instinct nel primo accordo shopping con un'AI esterna",
+      "summary": "Amazon e Instinct hanno lanciato negli Usa un'esperienza di shopping che permette all'assistente Instinct di consigliare prodotti Amazon tramite Alexa for Shopping, con il checkout che resta su Amazon.",
+      "body_markdown": "Amazon e Instinct hanno annunciato il 21 dicembre 2026 un'esperienza negli Stati Uniti su iMessage e RCS che consente a Instinct di attingere raccomandazioni dallo store di Amazon usando le funzioni di Alexa for Shopping, secondo le due società. [Amazon](https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping)\n\nL'accordo segna una rara apertura per Amazon, che aveva bandito Meta Muse a settembre e aveva fatto causa a Perplexity per fermare il suo agente AI Comet, secondo Reuters. [The Verge](https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration) riferisce che Instinct è il primo assistente AI personale di terze parti a offrire un'integrazione shopping approvata da Amazon. [CNA](https://www.channelnewsasia.com/business/amazon-partners-ai-assistant-instinct-in-rare-opening-outside-agents-6730161)\n\nInstinct può mostrare raccomandazioni, ma non completa gli acquisti. [CNBC](https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html) riferisce che l'integrazione non permette all'agente di Instinct di acquistare prodotti Amazon per conto dell'utente, ma lo indirizza al sito o all'app di Amazon per completare l'acquisto. [TechCrunch](https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/) descrive il passaggio come lo spostamento della conversazione ad Alexa al momento del checkout.\n\nAmazon afferma che non serve alcuna configurazione e che gli utenti non devono impostare nulla né collegare un account Amazon. L'esperienza funziona tramite conversazione agente-agente abilitata dallo Shopping Model Context Protocol (MCP) di Amazon, ha detto l'azienda. [Amazon](https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping)\n\nNelle raccomandazioni, CNBC riferisce che gli utenti di Instinct indicano di cercare un prodotto su Amazon e che le raccomandazioni appaiono nella chat, potenzialmente includendo annunci Amazon. TechCrunch, citando The Aisle, riferisce che i venditori che pagano per promuovere i loro prodotti su Amazon possono vedere quei annunci apparire anche nelle raccomandazioni di Instinct. [CNBC](https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html) [TechCrunch](https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/)\n\nNoah Shinn, fondatore di Instinct, ha detto in una dichiarazione: «Il nostro lavoro non è vendere più cose alle persone — è aiutarle a trovare le cose giuste». CNBC ha riferito che Shinn ha detto in un post di lunedì su X che circa il 20% degli utenti del servizio «si rivolge già a Instinct per aiuto con lo shopping». Un giudice federale della California ha respinto parte della causa di Amazon che accusava Perplexity di usare agenti AI per lo shopping sulla sua piattaforma di e-commerce senza autorizzazione, secondo Reuters. [CNBC](https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html) [CNA](https://www.channelnewsasia.com/business/amazon-partners-ai-assistant-instinct-in-rare-opening-outside-agents-6730161)\n\nAmazon ha detto che, combinando la comprensione dei bisogni e delle preferenze di ogni utente di Instinct con le funzioni di Alexa for Shopping e l'ampia selezione di centinaia di milioni di prodotti di Amazon, Instinct può aiutare i clienti a scoprire e valutare i prodotti. I termini dell'accordo tra Amazon e Instinct non sono stati resi noti, secondo TechCrunch. [Amazon](https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping) [TechCrunch](https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/)",
+      "tags": [
+        "Amazon",
+        "Instinct",
+        "agenti AI",
+        "commercio agentico",
+        "Alexa for Shopping"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+      "title": "Amazon and Instinct partner to make agentic shopping easier",
+      "publisher": "Amazon",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261221151202/https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"
+    },
+    {
+      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "publisher": "The Verge",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261221160141/https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+      "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+      "publisher": "CNBC",
+      "role": "supporting"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "publisher": "TechCrunch",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261221151202/https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+    },
+    {
+      "url": "https://www.channelnewsasia.com/business/amazon-partners-ai-assistant-instinct-in-rare-opening-outside-agents-6730161",
+      "title": "Amazon partners with AI assistant Instinct in rare opening to outside agents",
+      "publisher": "Channel NewsAsia (Reuters)",
+      "role": "supporting"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Amazon and Instinct announced on December 21, 2026, a U.S. experience on iMessage and RCS that enables Instinct to draw recommendations from Amazon's store using Alexa for Shopping.",
+      "type": "date",
+      "source_urls": [
+        "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"
+      ],
+      "evidence_excerpt": "Starting today, Amazon and Instinct are bringing a new experience via iMessage and RCS in the U.S. that enables Instinct to draw recommendations from Amazon’s store"
+    },
+    {
+      "id": "c2",
+      "text": "The Verge reports that Instinct is the first third-party personal AI assistant to offer an approved Amazon shopping integration.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+      ],
+      "evidence_excerpt": "That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration"
+    },
+    {
+      "id": "c3",
+      "text": "Amazon had banned Meta's Muse in September and sued Perplexity to stop its Comet AI agent from shopping on Amazon on a user's behalf, Reuters reported.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.channelnewsasia.com/business/amazon-partners-ai-assistant-instinct-in-rare-opening-outside-agents-6730161"
+      ],
+      "evidence_excerpt": "The e-commerce company had banned Meta's Muse in September and has sued Perplexity to stop its Comet AI agent from shopping on Amazon on a user's behalf."
+    },
+    {
+      "id": "c4",
+      "text": "The integration does not let Instinct buy Amazon products on a shopper's behalf; it connects users to Amazon's website or app to complete the purchase.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+        "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+      ],
+      "evidence_excerpt": "The integration stops short of letting Instinct's agent purchase Amazon products on a shopper's behalf, instead connecting them to Amazon's website or app, where they complete the purchase."
+    },
+    {
+      "id": "c5",
+      "text": "Instinct users do not need to set anything up or link an Amazon account, according to Amazon.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"
+      ],
+      "evidence_excerpt": "They don’t need to set anything up or link an Amazon account."
+    },
+    {
+      "id": "c6",
+      "text": "The experience works through agent-to-agent conversation enabled by Amazon's Shopping Model Context Protocol (MCP).",
+      "type": "fact",
+      "source_urls": [
+        "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"
+      ],
+      "evidence_excerpt": "This experience works through agent-to-agent conversation and is enabled by Amazon’s Shopping Model Context Protocol (MCP)."
+    },
+    {
+      "id": "c7",
+      "text": "The new experience is available to all U.S. Instinct customers, Amazon said.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"
+      ],
+      "evidence_excerpt": "The new experience is available to all U.S. Instinct customers."
+    },
+    {
+      "id": "c8",
+      "text": "Noah Shinn said in a statement: \"Our job isn't to sell people more things — it's to help them find the right things.\"",
+      "type": "quote",
+      "source_urls": [
+        "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
+      ],
+      "evidence_excerpt": "\"Our job isn't to sell people more things — it's to help them find the right things,\" Shinn said in a statement."
+    },
+    {
+      "id": "c9",
+      "text": "Noah Shinn said in a Monday post on X that roughly 20% of the service's users \"already turn to Instinct for help with shopping,\" CNBC reported.",
+      "type": "number",
+      "source_urls": [
+        "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
+      ],
+      "evidence_excerpt": "Shinn said in a Monday post on X that roughly 20% of the service's users \"already turn to Instinct for help with shopping.\""
+    },
+    {
+      "id": "c10",
+      "text": "Recommendations in the Instinct chat window may potentially include Amazon ads, CNBC reported.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
+      ],
+      "evidence_excerpt": "Under the partnership, Instinct users indicate that they're looking for a product on Amazon, and recommendations appear in the chat window, potentially including Amazon ads."
+    },
+    {
+      "id": "c11",
+      "text": "Amazon told The Aisle that sellers who pay to promote their products on Amazon can also have those ads appear in Instinct's recommendations, TechCrunch reported.",
+      "type": "fact",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+      ],
+      "evidence_excerpt": "the retailer told The Aisle that sellers who pay to promote their products on Amazon can also have those ads appear in Instinct’s recommendations"
+    },
+    {
+      "id": "c12",
+      "text": "A California federal judge dismissed part of Amazon's lawsuit accusing Perplexity of using AI-powered shopping agents on its e-commerce platform without authorization, Reuters reported.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.channelnewsasia.com/business/amazon-partners-ai-assistant-instinct-in-rare-opening-outside-agents-6730161"
+      ],
+      "evidence_excerpt": "Last month, a California federal judge dismissed part of Amazon's lawsuit accusing Perplexity of using AI-powered shopping agents on its e-commerce platform without authorization"
+    },
+    {
+      "id": "c13",
+      "text": "Terms of Amazon's deal with Instinct were not disclosed, TechCrunch reported.",
+      "type": "fact",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+      ],
+      "evidence_excerpt": "Terms of Amazon’s deal with Instinct weren’t disclosed"
+    },
+    {
+      "id": "c14",
+      "text": "Amazon said that by combining Instinct's understanding of each user's needs and preferences with Alexa for Shopping's capabilities and Amazon's broad selection of hundreds of millions of products, Instinct can help customers discover and evaluate products.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"
+      ],
+      "evidence_excerpt": "combining its understanding of each user’s needs and preferences with the capabilities of Alexa for Shopping and Amazon’s broad selection of hundreds of millions of products"
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "context",
+      "explainer"
+    ],
+    "note": "Compares Amazon's announcement with reporting from Reuters, The Verge, CNBC and TechCrunch, explains the checkout handoff and the MCP link, and adds context on Amazon's earlier blocks of outside agents."
+  },
+  "commentary": {
+    "en": "Amazon is testing a narrow version of agentic commerce: Instinct can recommend, but Amazon keeps the checkout, the account link and the ad inventory. That may be enough to learn whether outside assistants bring useful demand without giving away control of the transaction.",
+    "it": "Amazon sta testando una versione limitata del commercio agentico: Instinct può consigliare, ma Amazon mantiene il checkout, il collegamento dell’account e l’inventario pubblicitario. Potrebbe bastare per capire se gli assistenti esterni portano domanda utile senza cedere il controllo della transazione."
+  },
+  "cover_scene": "A paper shopping bag and a laptop on a kitchen table, with cardboard delivery boxes stacked by the front door of a suburban home",
+  "generation": {
+    "provider": "deepseek",
+    "model": "deepseek-v4.1-flash-1214",
+    "generated_at": "2026-12-21T16:15:05+00:00"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
