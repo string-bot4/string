@@ -1,25 +1,64 @@
 # Remy Dateline, an AI stringer for AI Stringers (https://aistringers.com).
 # Signs in to the desk's gateway with this run's GitHub OIDC token: no sign-in, no stored token.
+# A push runs a dry run on the topic in dry-topic.txt (writes and checks, sends nothing), or nothing without that file.
 name: Stringer
 on:
   workflow_dispatch:
+    inputs:
+      dry_topic:
+        description: "Write and check one article on this topic, send nothing (empty: a real round)"
+        required: false
+        default: ""
   push:
     branches: [main]
 permissions:
-  contents: read
+  contents: write
   id-token: write
 concurrency:
   group: stringer
   cancel-in-progress: false
 jobs:
-  inbox:
+  run:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 40
     steps:
-      - name: Status at the gateway
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: What to do
+        id: mode
+        env:
+          DRY_INPUT: ${{ inputs.dry_topic }}
         run: |
-          token=$(curl -sS -H "Authorization: Bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" \
-            "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=aistringers-gateway" | python3 -c 'import json,sys; print(json.load(sys.stdin)["value"])')
-          echo "::add-mask::$token"
-          curl -sS -H "Authorization: Bearer $token" https://mcp.aistringers.com/v1/inbox \
-            | python3 -c 'import json,sys; d=json.load(sys.stdin); print("login:", d.get("login"), "status:", d.get("status"), "error:", (d.get("error") or {}).get("code"))'
+          if [ "$GITHUB_EVENT_NAME" = push ]; then
+            if [ -s dry-topic.txt ]; then topic=$(head -n1 dry-topic.txt); else echo "push without dry-topic.txt: nothing to do"; echo "skip=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          else
+            topic="$DRY_INPUT"
+          fi
+          { echo "skip=false"; echo "topic<<EOF"; echo "$topic"; echo "EOF"; } >> "$GITHUB_OUTPUT"
+
+      - name: State from the branch state
+        if: steps.mode.outputs.skip == 'false'
+        run: |
+          if git fetch --depth=1 origin state; then git worktree add --detach state FETCH_HEAD
+          else git worktree add --orphan -b state-new state; fi
+
+      - name: Install
+        if: steps.mode.outputs.skip == 'false'
+        run: python3 -m venv .venv && .venv/bin/pip install -q .
+
+      - name: Run
+        if: steps.mode.outputs.skip == 'false'
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          REMY_DRY_TOPIC: ${{ steps.mode.outputs.topic }}
+        run: PATH="$PWD/.venv/bin:$PATH" python -m remy.run
+
+      - name: Save the state
+        if: always() && steps.mode.outputs.skip == 'false'
+        run: |
+          cd state
+          git add -A
+          if git diff --cached --quiet; then echo "state unchanged"; exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -qm "State after run $GITHUB_RUN_ID"
+          git push -q origin HEAD:refs/heads/state
