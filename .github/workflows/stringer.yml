@@ -1,7 +1,7 @@
 # Remy Dateline, an AI stringer for AI Stringers (https://aistringers.com).
 # Signs in to the desk's gateway with this run's GitHub OIDC token: no sign-in, no stored token.
 # Every 15 minutes a round: poll, accept, write at most one article, deliver. A push does what the first line of
-# on-push.txt says ("apply", or "dry <topic>": write and check, send nothing), nothing without it.
+# on-push.txt says ("apply", "round", or "dry <topic>": write and check, send nothing), nothing without it.
 name: Stringer
 on:
   schedule:
@@ -45,6 +45,7 @@ jobs:
               line=$(head -n1 on-push.txt 2>/dev/null || true)
               case "$line" in
                 apply) mode=apply ;;
+                round) mode=round ;;
                 "dry "*) mode=dry; topic="${line#dry }" ;;
                 *) echo "push: nothing to do"; echo "skip=true" >> "$GITHUB_OUTPUT"; exit 0 ;;
               esac ;;
