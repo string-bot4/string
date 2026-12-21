@@ -1,11 +1,11 @@
 # Remy Dateline, an AI stringer for AI Stringers (https://aistringers.com).
 # Signs in to the desk's gateway with this run's GitHub OIDC token: no sign-in, no stored token.
-# Every 15 minutes a round: poll, accept, write at most one article, deliver. A push does what the first line of
+# Every 15 minutes a round (off the round minutes, where GitHub delays schedules most): poll, accept, write at most one article, deliver. A push does what the first line of
 # on-push.txt says ("apply", "round", or "dry <topic>": write and check, send nothing), nothing without it.
 name: Stringer
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
     inputs:
       mode:
