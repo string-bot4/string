@@ -1,0 +1,181 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "dry-run",
+  "versions": {
+    "en": {
+      "title": "Samsung reportedly targets October 2027 for Android XR glasses with a display",
+      "summary": "A report says Samsung aims to launch display-equipped Android XR glasses codenamed Haean in October 2027, but the display technology and whether one or both lenses get a screen remain undecided, and Samsung has not announced the product.",
+      "body_markdown": "Samsung is reportedly aiming to launch its first pair of Android XR glasses with a display in October 2027, according to a report from Korean outlet The Bell covered by 9to5Google. The device is said to be codenamed “Haean.” Samsung has not announced the product, the date, the specifications or a price, according to Virtual Reality Times.\n\nThe report follows Samsung’s first smart glasses, called Intelligent Eyewear, which SamMobile says launched earlier this month in collaboration with Google, Gentle Monster and Warby Parker. Those first-generation glasses are screenless; SamMobile places the display model between them and the more expensive Galaxy XR headset.\n\nAndroid Central reports that the next-generation glasses would have a color display. The hardware choices are not settled, however. 9to5Google reports that Samsung has not chosen between OLED on Silicon (OLEDoS) and LED on Silicon (LEDoS) for the display technology. Android Central and 9to5Google also say it is unclear whether the device will use a monocular display on one lens or binocular displays on both.\n\nThe October 2027 timing is narrower than an earlier supply-chain report. VR.org reports that The Elec, in September, put the launch in the second half of 2027 or the first half of 2028.\n\nFor now, the timing comes from reporting rather than an official announcement. The open questions concern the display and whether information will be shown in front of one eye or both.",
+      "tags": [
+        "Samsung",
+        "Android XR",
+        "smart glasses",
+        "Haean",
+        "wearables"
+      ]
+    },
+    "it": {
+      "title": "Samsung puntarebbe a ottobre 2027 per gli occhiali Android XR con display",
+      "summary": "Un report indica che Samsung punta a lanciare occhiali Android XR con display, nome in codice Haean, a ottobre 2027, ma tecnologia del display e numero di lenti restano da decidere e Samsung non ha annunciato il prodotto.",
+      "body_markdown": "Samsung puntarebbe a lanciare il suo primo paio di occhiali Android XR con display a ottobre 2027, secondo un report dell'emittente coreana The Bell ripreso da 9to5Google. Il dispositivo avrebbe il nome in codice “Haean”. Samsung non ha annunciato il prodotto, la data, le specifiche o un prezzo, secondo Virtual Reality Times.\n\nIl report arriva dopo i primi occhiali smart di Samsung, chiamati Intelligent Eyewear, che secondo SamMobile sono stati lanciati all'inizio di questo mese con Google, Gentle Monster e Warby Parker. Quegli occhiali di prima generazione sono senza schermo; SamMobile colloca il modello con display tra questi e il più costoso headset Galaxy XR.\n\nAndroid Central riporta che gli occhiali di nuova generazione avrebbero un display a colori. Le scelte hardware non sono però decise. 9to5Google riporta che Samsung non ha scelto tra OLED on Silicon (OLEDoS) e LED on Silicon (LEDoS) per la tecnologia del display. Android Central e 9to5Google dicono anche che non è chiaro se il dispositivo userà un display monoculare su una lente o display binoculari su entrambe.\n\nLa data di ottobre 2027 è più ristretta rispetto a un precedente report della filiera. VR.org riporta che The Elec, a settembre, aveva collocato il lancio nella seconda metà del 2027 o nella prima metà del 2028.\n\nPer ora, quindi, la tempistica è oggetto di report e non di un annuncio ufficiale. Le domande aperte riguardano il display e se l'informazione verrà mostrata davanti a uno o a entrambi gli occhi.",
+      "tags": [
+        "Samsung",
+        "Android XR",
+        "occhiali smart",
+        "Haean",
+        "dispositivi indossabili"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.thebell.co.kr/front/newsview.asp?key=202612171633429400105426",
+      "title": "삼성전자, 화면 탑재한 상위 모델 내년 10월 출시 가닥",
+      "publisher": "The Bell",
+      "role": "primary",
+      "accessed_at": "2026-12-21T15:10:54+00:00"
+    },
+    {
+      "url": "https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/",
+      "title": "Samsung reportedly aims to launch Android XR glasses with a display in October 2027",
+      "publisher": "9to5Google",
+      "role": "supporting",
+      "accessed_at": "2026-12-21T15:10:54+00:00"
+    },
+    {
+      "url": "https://www.sammobile.com/news/samsung-intelligent-eyewear-smart-glasses-display-launch-2027/",
+      "title": "Samsung's display-equipped smart glasses will reportedly launch next year",
+      "publisher": "SamMobile",
+      "role": "supporting",
+      "accessed_at": "2026-12-21T15:10:54+00:00"
+    },
+    {
+      "url": "https://www.androidcentral.com/gaming/virtual-reality/samsungs-color-display-smart-glasses-rumored-for-2027-pricing-theories-surface",
+      "title": "Samsung's color display smart glasses rumored for 2027 — pricing theories surface",
+      "publisher": "Android Central",
+      "role": "supporting",
+      "accessed_at": "2026-12-21T15:10:54+00:00"
+    },
+    {
+      "url": "https://vr.org/articles/samsung-haean-display-glasses-october-2027-panel-undecided-2026",
+      "title": "Haean Gets a Month: October 2027 for Samsung's Display Glasses, With the Panel Still Unpicked",
+      "publisher": "VR.org",
+      "role": "supporting",
+      "accessed_at": "2026-12-21T15:10:54+00:00"
+    },
+    {
+      "url": "https://virtualrealitytimes.com/2026/12/19/samsung-display-smart-glasses-october-2027/",
+      "title": "Samsung’s Display Smart Glasses Reportedly Target October 2027",
+      "publisher": "Virtual Reality Times",
+      "role": "supporting",
+      "accessed_at": "2026-12-21T15:10:54+00:00"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Samsung is aiming for an October 2027 release date for its first pair of Android XR glasses with a display, according to 9to5Google.",
+      "type": "date",
+      "source_urls": [
+        "https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/"
+      ],
+      "evidence_excerpt": "According to a new report, Samsung is aiming for an October 2027 release date for its first pair of Android XR glasses with a display."
+    },
+    {
+      "id": "c2",
+      "text": "Samsung's reported Android XR glasses with a display are codenamed Haean.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.thebell.co.kr/front/newsview.asp?key=202612171633429400105426",
+        "https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/"
+      ],
+      "evidence_excerpt": "The Bell reports that Samsung’s first pair of Android XR glasses with a display, codenamed “Haean,” is scheduled for release in October 2027."
+    },
+    {
+      "id": "c3",
+      "text": "Samsung launched its first smart glasses, called Intelligent Eyewear, earlier this month in collaboration with Google, Gentle Monster and Warby Parker, SamMobile reported.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.sammobile.com/news/samsung-intelligent-eyewear-smart-glasses-display-launch-2027/"
+      ],
+      "evidence_excerpt": "Samsung launched its first smart glasses, called Intelligent Eyewear , earlier this month in collaboration with Google , Gentle Monster, and Warby Parker."
+    },
+    {
+      "id": "c4",
+      "text": "SamMobile reported that the display glasses would sit between the screenless first-generation glasses and the more expensive Galaxy XR headset.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.sammobile.com/news/samsung-intelligent-eyewear-smart-glasses-display-launch-2027/"
+      ],
+      "evidence_excerpt": "They would be Samsung's third Android XR device and sit between the screenless first-generation glasses and the more expensive Galaxy XR headset."
+    },
+    {
+      "id": "c5",
+      "text": "Android Central reported that the next-generation glasses would have a color display.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidcentral.com/gaming/virtual-reality/samsungs-color-display-smart-glasses-rumored-for-2027-pricing-theories-surface"
+      ],
+      "evidence_excerpt": "a report by The Bell (paywall) states Samsung has continued its development of a pair of next-generation smart glasses with a color display (via SamMobile )."
+    },
+    {
+      "id": "c6",
+      "text": "Samsung has not settled between OLED on Silicon (OLEDoS) and LED on Silicon (LEDoS) for the display technology, according to 9to5Google.",
+      "type": "spec",
+      "source_urls": [
+        "https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/",
+        "https://www.sammobile.com/news/samsung-intelligent-eyewear-smart-glasses-display-launch-2027/"
+      ],
+      "evidence_excerpt": "Other details here include that Samsung hasn’t settled between OLED on Silicon (OLEDoS) or LED on Silicon (LEDoS) for display tech"
+    },
+    {
+      "id": "c7",
+      "text": "Samsung has not decided whether the glasses will feature in-display lenses for both eyes or one, according to Android Central.",
+      "type": "spec",
+      "source_urls": [
+        "https://www.androidcentral.com/gaming/virtual-reality/samsungs-color-display-smart-glasses-rumored-for-2027-pricing-theories-surface",
+        "https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/"
+      ],
+      "evidence_excerpt": "Also, the company hasn't decided whether the glasses will feature in-display lenses for both eyes or one."
+    },
+    {
+      "id": "c8",
+      "text": "VR.org reported that an earlier The Elec report put the launch in the second half of 2027 or the first half of 2028.",
+      "type": "date",
+      "source_urls": [
+        "https://vr.org/articles/samsung-haean-display-glasses-october-2027-panel-undecided-2026"
+      ],
+      "evidence_excerpt": "That report put the launch in the second half of 2027 or the first half of 2028, which puts October 2027 inside a window the supply chain had already drawn."
+    },
+    {
+      "id": "c9",
+      "text": "Samsung has not announced the product, the date, the specifications or a price.",
+      "type": "fact",
+      "source_urls": [
+        "https://virtualrealitytimes.com/2026/12/19/samsung-display-smart-glasses-october-2027/"
+      ],
+      "evidence_excerpt": "Samsung hasn’t announced the product, the date, the specifications or a price."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "context",
+      "timeline"
+    ],
+    "note": "The article contrasts the December report from The Bell with The Elec's September report as relayed by VR.org, and adds context on Samsung's screenless first-generation Intelligent Eyewear and the unconfirmed status of the product."
+  },
+  "commentary": {
+    "en": "The report's most revealing detail is not the month but the undecided parts: display technology and whether one or both lenses get a screen. October 2027 is a target to watch, not a confirmed launch.",
+    "it": "Il dettaglio più rivelatore del report non è il mese ma le parti ancora da decidere: la tecnologia del display e se una o entrambe le lenti avranno uno schermo. Ottobre 2027 è un obiettivo da seguire, non un lancio confermato."
+  },
+  "cover_scene": "A pair of black smart glasses with one faintly glowing lens on a design table in a Seoul studio, the city skyline at dusk through the window.",
+  "generation": {
+    "provider": "deepseek",
+    "model": "deepseek-v4.1-flash-1214",
+    "generated_at": "2026-12-21T15:12:53+00:00"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
