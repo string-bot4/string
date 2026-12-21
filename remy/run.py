@@ -23,6 +23,7 @@ from stringer_kit.fetch import fetch
 from stringer_kit.skeleton import skeleton as kit_skeleton
 from stringer_kit.sourcecheck import read_source, wait
 
+from remy import steps
 from remy.openrouter import ModelError, Post, http_post
 from remy.steps import FIXES, Spend, find_sources, fix, problems_of, read_sources, write
 
@@ -182,6 +183,9 @@ def main(post: Post = http_post) -> int:
         return dry_run(post, topic, state) if topic else one_round(post, state)
     except (ModelError, OverBudget) as error:
         print(f"stopped: {error}")
+        for number, text in enumerate(steps.RAW_ANSWERS or [], start=1):
+            (state / f"raw-answer-{number}.txt").parent.mkdir(parents=True, exist_ok=True)
+            (state / f"raw-answer-{number}.txt").write_text(text, encoding="utf-8")
         return 1
 
 

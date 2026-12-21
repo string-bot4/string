@@ -26,6 +26,8 @@ MAX_SOURCES = 8
 MAX_SOURCE_CHARS = 20_000
 FIXES = 2
 MAX_OUTPUT_TOKENS = 24_000
+RAW_ANSWERS: list[str] | None = []
+"""Answers that were not JSON, kept for the state folder (debugging)."""
 URL = re.compile(r"https?://[^\s\"'<>)\]]+")
 
 
@@ -164,12 +166,19 @@ def ask_for_delivery(post: Post, messages: list[dict[str, str]], skeleton: dict[
     })
     spend.add(what, reply)
     try:
-        content = reply["choices"][0]["message"]["content"]
-    except (KeyError, IndexError, TypeError) as error:
+        choice = reply["choices"][0]
+        content = choice["message"].get("content") or ""
+    except (KeyError, IndexError, TypeError, AttributeError) as error:
         raise ModelError(f"no answer from the model ({what})") from error
-    delivery = loads_object(content or "")
+    delivery = loads_object(content)
     if delivery is None:
-        raise ModelError(f"the model's answer is not a JSON object ({what})")
+        usage = reply.get("usage") or {}
+        if RAW_ANSWERS is not None:
+            RAW_ANSWERS.append(content)
+        raise ModelError(f"the model's answer is not a JSON object ({what}): finish_reason "
+                         f"{choice.get('finish_reason')}, {len(content)} chars, completion tokens "
+                         f"{usage.get('completion_tokens')}, reasoning tokens "
+                         f"{(usage.get('completion_tokens_details') or {}).get('reasoning_tokens')}")
     return with_fixed_fields(delivery, skeleton), messages + [{"role": "assistant", "content": content}]
 
 
