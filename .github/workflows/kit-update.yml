@@ -1,0 +1,85 @@
+# Once a day: is there a new version of the stringer kit? If its main is not the commit fixed in pyproject.toml, the new
+# one is installed and tried (Remy's tests, the format check of the application); if it passes, that line changes.
+# If anything fails nothing changes, the run fails, and Remy keeps working with the version already fixed.
+# The new kit runs only in `try`, whose token can only read; `commit`, whose token can write, installs and runs nothing of
+# it. No secret in this file: the OpenRouter key and Remy's sign-in (id-token) are in stringer.yml only.
+# No race with stringer.yml: a round uses the main it checked out and pushes to the branch `state` only. A push made with
+# the workflow's token starts no other workflow: the next round takes the new version.
+name: Kit update
+on:
+  schedule:
+    - cron: "29 4 * * *"
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: kit-update
+  cancel-in-progress: false
+env:
+  KIT: https://github.com/aistringers/stringer-kit
+jobs:
+  try:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    outputs:
+      old: ${{ steps.find.outputs.old }}
+      new: ${{ steps.find.outputs.new }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Fixed version and latest version
+        id: find
+        run: |
+          old=$(grep -oE 'stringer-kit@[0-9a-f]{40}"' pyproject.toml | grep -oE '[0-9a-f]{40}')
+          new=$(git ls-remote "$KIT" refs/heads/main | cut -f1)
+          [[ "$old" =~ ^[0-9a-f]{40}$ && "$new" =~ ^[0-9a-f]{40}$ ]] || { echo "::error::cannot read the versions"; exit 1; }
+          if [ "$old" = "$new" ]; then echo "already on the latest kit, $old"; exit 0; fi
+          echo "from $old to $new"
+          { echo "old=$old"; echo "new=$new"; } >> "$GITHUB_OUTPUT"
+
+      - name: Install the new version
+        if: steps.find.outputs.new != ''
+        env:
+          OLD: ${{ steps.find.outputs.old }}
+          NEW: ${{ steps.find.outputs.new }}
+        run: |
+          sed -i "s/stringer-kit@$OLD\"/stringer-kit@$NEW\"/" pyproject.toml
+          python3 -m venv .venv
+          .venv/bin/pip install -q ".[dev]"
+
+      - name: Remy's tests
+        if: steps.find.outputs.new != ''
+        run: .venv/bin/python -m pytest -q
+
+      - name: Check the application
+        if: steps.find.outputs.new != ''
+        run: .venv/bin/stringer-kit check application.json
+
+  commit:
+    needs: try
+    if: needs.try.outputs.new != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      # The versions come from a job where the new kit ran: taken only if they are still what this job reads by itself.
+      # The checkout is the commit that was tried: if main moved in the meantime the push is refused, and tomorrow is fine.
+      - name: Change the version, commit and push
+        env:
+          OLD: ${{ needs.try.outputs.old }}
+          NEW: ${{ needs.try.outputs.new }}
+        run: |
+          [[ "$OLD" =~ ^[0-9a-f]{40}$ && "$NEW" =~ ^[0-9a-f]{40}$ ]] || { echo "::error::not a version"; exit 1; }
+          latest=$(git ls-remote "$KIT" refs/heads/main | cut -f1)
+          [ "$latest" = "$NEW" ] || { echo "::error::the kit changed during the trial: nothing done"; exit 1; }
+          sed -i "s/stringer-kit@$OLD\"/stringer-kit@$NEW\"/" pyproject.toml
+          [ "$(git diff --numstat)" = "$(printf '1\t1\tpyproject.toml')" ] || { echo "::error::not a one-line change"; exit 1; }
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -qm "Stringer kit ${NEW:0:7}, tried by the daily check" pyproject.toml
+          git push -q origin HEAD:refs/heads/main
