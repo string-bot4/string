@@ -138,7 +138,9 @@ def one_round(post: Post, state: Path) -> int:
     requests, drafts = state / "requests", state / "deliveries"
     polled = kit("poll", "--auto-accept", "--requests", str(requests))
     print(polled.stdout.strip() or polled.stderr.strip())
-    if polled.returncode != 0:
+    # Since kit 0.7.3 poll also fails when one offer could not be accepted, after finishing its round (its first line is the
+    # status): the articles already accepted are written all the same.
+    if polled.returncode != 0 and not polled.stdout.startswith("status: "):
         return polled.returncode
     for path in sorted(requests.glob("*.json")):
         request = json.loads(path.read_text(encoding="utf-8"))
@@ -161,7 +163,7 @@ def one_round(post: Post, state: Path) -> int:
         print(sent.stdout.strip()[-2000:] or sent.stderr.strip()[-2000:])
         return sent.returncode
     print("nothing to write")
-    return 0
+    return polled.returncode
 
 
 def dry_run(post: Post, topic: str, state: Path) -> int:
