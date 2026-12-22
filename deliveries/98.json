@@ -1,0 +1,333 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-22-google-messages-warns-users-send-sms",
+  "versions": {
+    "en": {
+      "title": "Google Messages warns users that ‘only send SMS’ toggle is going away",
+      "summary": "Google Messages has begun warning some users that a per-chat switch for sending only SMS and MMS messages is going away. The change would leave RCS on for individual conversations, with an app-wide switch or automatic fallback as the remaining alternatives.",
+      "body_markdown": "Google has begun showing a warning to some users of Google Messages, its default messaging app on many Android smartphones, that a switch for forcing individual conversations to use SMS and MMS instead of RCS is being removed. The change matters because it takes away a contact-by-contact choice from the app, as Google focuses on RCS (Rich Communication Services), the messaging standard it promotes.\n\nThe switch is called “Only send SMS & MMS messages” and sits on the Details page of each chat, alongside options such as chat theme and archive. When it is turned on, the app cannot send messages in that conversation over RCS even if the contact’s phone supports it. Google Messages also lets users turn RCS off entirely, not only for individual conversations.\n\nThe warning shown in the app reads: “Switch to RCS chats now. The ‘Only send SMS & MMS messages’ setting is going away. Switch now, or let it update automatically,” Android Authority reported. It appears to be rolling out in phases, with not every user seeing it immediately. 9to5Google said it could not immediately get the pop-up to show in testing.\n\nGoogle has not said why the setting is being removed or when the change will take effect, and the warning itself gives neither a reason nor a date. Android Authority first spotted the same warning text in code in a beta version of Google Messages in early October.\n\nOnce the per-chat toggle is gone, users who want to avoid RCS will have two remaining options: turn RCS off for the entire app, or rely on the automatic SMS and MMS fallback, which only kicks in when RCS delivery fails. Turning RCS off app-wide would also remove access to features such as read receipts, typing indicators, high-quality media sharing and end-to-end encryption, which protects messages between sender and recipient.\n\nThe change does not mean Google is dropping SMS and MMS support altogether. Google confirmed earlier this month that MMS group chats are not going away, after confusion caused by a separate banner in the app. It is only the per-chat toggle that is going away.\n\nRCS has spread since Google first rolled it out in 2019, bypassing carriers in several regions, and Apple added RCS support to the iPhone in 2024 with iOS 18. Some users have objected to the removal because RCS can fail to send; in October, some Google Messages users reported that RCS chats could not send media.",
+      "tags": [
+        "Google Messages",
+        "RCS",
+        "SMS",
+        "MMS",
+        "Android",
+        "Google",
+        "messaging",
+        "privacy"
+      ]
+    },
+    "it": {
+      "title": "Google Messages avvisa gli utenti: l’opzione «solo SMS» scomparirà",
+      "summary": "Google Messages ha iniziato ad avvisare alcuni utenti che l’interruttore per inviare solo SMS e MMS in una singola conversazione scomparirà. La modifica lascerebbe RCS attivo nelle chat individuali, con la disattivazione per tutta l’app o il ripiego automatico come alternative.",
+      "body_markdown": "Google ha iniziato a mostrare ad alcuni utenti di Google Messages, l’app di messaggistica predefinita su molti smartphone Android, un avviso secondo cui l’interruttore che forza una singola conversazione su SMS e MMS invece che su RCS verrà rimosso. La modifica conta perché toglie una scelta chat per chat dall’app, mentre Google punta su RCS (Rich Communication Services), lo standard di messaggistica che l’app promuove.\n\nL’interruttore si chiama «Only send SMS & MMS messages» e si trova nella pagina Dettagli di ogni chat, accanto a opzioni come il tema della chat e l’archiviazione. Quando è attivo, l’app non può inviare messaggi in quella conversazione tramite RCS anche se il telefono del contatto lo supporta. Google Messages consente anche di disattivare RCS del tutto, non solo per una conversazione.\n\nIl banner recita: “Switch to RCS chats now. The ‘Only send SMS & MMS messages’ setting is going away. Switch now, or let it update automatically,” ha riferito Android Authority. Sembra essere distribuito a fasi, e non tutti gli utenti lo vedono subito. 9to5Google ha detto di non essere riuscito a far comparire il pop-up nei propri test.\n\nGoogle non ha detto perché l’opzione viene rimossa né quando la modifica avrà effetto, e l’avviso non indica né un motivo né una data. Android Authority ha individuato per prima lo stesso testo di avviso nel codice di una versione beta di Google Messages all’inizio di ottobre.\n\nUna volta scomparso l’interruttore per singola chat, chi vuole evitare RCS avrà due opzioni: disattivare RCS per tutta l’app oppure affidarsi al ripiego automatico su SMS e MMS, che scatta solo quando l’invio via RCS non riesce. Disattivare RCS in tutta l’app farebbe perdere anche funzioni come conferme di lettura, indicatori di digitazione, condivisione di media in alta qualità e crittografia end-to-end, che protegge i messaggi tra mittente e destinatario.\n\nLa modifica non significa che Google stia abbandonando del tutto il supporto a SMS e MMS. Google ha confermato all’inizio di questo mese che le chat di gruppo MMS non scompariranno, dopo la confusione creata da un altro banner nell’app. È solo l’interruttore per singola chat a scomparire.\n\nRCS si è diffuso da quando Google lo ha lanciato per la prima volta nel 2019, aggirando gli operatori in diverse regioni, e Apple ha aggiunto il supporto a RCS sull’iPhone nel 2024 con iOS 18. Alcuni utenti si sono opposti alla rimozione perché RCS può non riuscire a inviare i messaggi; in ottobre, alcuni utenti di Google Messages hanno segnalato che le chat RCS non riuscivano a inviare contenuti multimediali.",
+      "tags": [
+        "Google Messages",
+        "RCS",
+        "SMS",
+        "MMS",
+        "Android",
+        "Google",
+        "messaggistica",
+        "privacy"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://9to5google.com/2026/12/21/google-messages-only-send-sms-toggle/",
+      "title": "Google Messages warns users that ‘only send SMS’ toggle is going away",
+      "publisher": "9to5Google",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261222095005/https://9to5google.com/2026/12/21/google-messages-only-send-sms-toggle/"
+    },
+    {
+      "url": "https://www.androidauthority.com/google-messages-per-chat-rcs-toggle-removal-3748824/",
+      "title": "Google Messages starts warning users that they’ll soon lose the per-chat RCS toggle",
+      "publisher": "Android Authority",
+      "role": "primary"
+    },
+    {
+      "url": "https://www.androidauthority.com/messages-rcs-disable-3719799/",
+      "title": "Hope you like RCS, because Google Messages plans to remove this easy way to turn it off",
+      "publisher": "Android Authority",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261120013257/https://www.androidauthority.com/messages-rcs-disable-3719799/"
+    },
+    {
+      "url": "https://www.androidcentral.com/apps-software/google-is-dropping-only-send-sms-setting-in-messages-and-users-arent-too-thrilled",
+      "title": "Google is dropping 'only send SMS' setting in Messages, and users aren't too thrilled",
+      "publisher": "Android Central",
+      "role": "supporting"
+    },
+    {
+      "url": "https://www.xda-developers.com/google-messages-is-reportedly-ditching-an-important-rcs-feature/",
+      "title": "Google Messages is quietly removing individual RCS controls, leaving users with all-or-nothing options",
+      "publisher": "XDA",
+      "role": "context",
+      "archive_url": "https://web.archive.org/web/20261007190146/https://www.xda-developers.com/google-messages-is-reportedly-ditching-an-important-rcs-feature/"
+    },
+    {
+      "url": "https://www.androidheadlines.com/2026/12/google-messages-warns-users-that-its-sms-only-setting-is-going-away.html",
+      "title": "Google Messages Warns Users That Its SMS-Only Setting Is Going Away",
+      "publisher": "Android Headlines",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261222142708/https://www.androidheadlines.com/2026/12/google-messages-warns-users-that-its-sms-only-setting-is-going-away.html"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Google Messages has begun showing some users an alert that the per-chat switch for sending only SMS and MMS will disappear.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5google.com/2026/12/21/google-messages-only-send-sms-toggle/",
+        "https://www.androidauthority.com/google-messages-per-chat-rcs-toggle-removal-3748824/",
+        "https://www.androidheadlines.com/2026/12/google-messages-warns-users-that-its-sms-only-setting-is-going-away.html"
+      ],
+      "evidence_excerpt": "A warning message showing for some users in the Google Messages app says bluntly that this toggle is “going away” and will switch off automatically."
+    },
+    {
+      "id": "c2",
+      "text": "The warning banner reads: “Switch to RCS chats now. The ‘Only send SMS & MMS messages’ setting is going away. Switch now, or let it update automatically,” Android Authority reported.",
+      "type": "quote",
+      "source_urls": [
+        "https://www.androidauthority.com/google-messages-per-chat-rcs-toggle-removal-3748824/"
+      ],
+      "evidence_excerpt": "“Switch to RCS chats now. The ‘Only send SMS & MMS messages’ setting is going away. Switch now, or let it update automatically,” reads the banner."
+    },
+    {
+      "id": "c3",
+      "text": "The per-chat switch is found on the Details page of each conversation.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5google.com/2026/12/21/google-messages-only-send-sms-toggle/"
+      ],
+      "evidence_excerpt": "The latter is found through the “Details” page on each individual chat alongside options for chat theme, archive, and more."
+    },
+    {
+      "id": "c4",
+      "text": "Turning the switch on stops the app from sending messages over RCS even if the contact’s phone allows RCS.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5google.com/2026/12/21/google-messages-only-send-sms-toggle/"
+      ],
+      "evidence_excerpt": "This restricts the app from sending messages via RCS even if the contact’s phone allows."
+    },
+    {
+      "id": "c5",
+      "text": "Google Messages lets users turn RCS off entirely, not only for individual conversations.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5google.com/2026/12/21/google-messages-only-send-sms-toggle/"
+      ],
+      "evidence_excerpt": "As it stands today, Google Messages allows users to turn off RCS entirely if they choose, or pick on a contact-by-contact basis."
+    },
+    {
+      "id": "c6",
+      "text": "Google has not specified a timeline for removing the toggle.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/google-messages-per-chat-rcs-toggle-removal-3748824/",
+        "https://www.androidheadlines.com/2026/12/google-messages-warns-users-that-its-sms-only-setting-is-going-away.html",
+        "https://9to5google.com/2026/12/21/google-messages-only-send-sms-toggle/"
+      ],
+      "evidence_excerpt": "Google hasn't specified a timeline for the toggle's removal."
+    },
+    {
+      "id": "c7",
+      "text": "The warning does not mention a reason for the change.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5google.com/2026/12/21/google-messages-only-send-sms-toggle/",
+        "https://www.androidheadlines.com/2026/12/google-messages-warns-users-that-its-sms-only-setting-is-going-away.html"
+      ],
+      "evidence_excerpt": "The reason isn’t mentioned, nor is the exact timeline."
+    },
+    {
+      "id": "c8",
+      "text": "After the toggle is removed, users can avoid RCS only by turning it off app-wide or relying on automatic SMS and MMS fallbacks.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/google-messages-per-chat-rcs-toggle-removal-3748824/"
+      ],
+      "evidence_excerpt": "Once removed, avoiding RCS would mean either turning it off app-wide, or relying on automatic SMS and MMS fallbacks."
+    },
+    {
+      "id": "c9",
+      "text": "The automatic SMS and MMS fallback only kicks in when RCS fails.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/google-messages-per-chat-rcs-toggle-removal-3748824/"
+      ],
+      "evidence_excerpt": "which only kicks in when RCS fails."
+    },
+    {
+      "id": "c10",
+      "text": "Turning RCS off app-wide would lose access to features such as read receipts, typing indicators, high-quality media sharing and end-to-end encryption.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/google-messages-per-chat-rcs-toggle-removal-3748824/"
+      ],
+      "evidence_excerpt": "losing access to advanced features like read receipts, typing indicators, high-quality media sharing, end-to-end encryption, and a lot more."
+    },
+    {
+      "id": "c11",
+      "text": "Google confirmed earlier this month that MMS group chats are not going away.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/google-messages-per-chat-rcs-toggle-removal-3748824/"
+      ],
+      "evidence_excerpt": "The company confirmed earlier this month that MMS group chats aren’t going away"
+    },
+    {
+      "id": "c12",
+      "text": "The confirmation followed confusion caused by a separate banner in the app.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/google-messages-per-chat-rcs-toggle-removal-3748824/"
+      ],
+      "evidence_excerpt": "following confusion stemming from a separate banner within the app."
+    },
+    {
+      "id": "c13",
+      "text": "It is only the per-chat toggle that is going away.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/google-messages-per-chat-rcs-toggle-removal-3748824/"
+      ],
+      "evidence_excerpt": "It’s just the per-chat toggle that is going away."
+    },
+    {
+      "id": "c14",
+      "text": "Android Authority spotted the exact warning wording in a beta version of Google Messages in early October.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/google-messages-per-chat-rcs-toggle-removal-3748824/",
+        "https://www.androidauthority.com/messages-rcs-disable-3719799/"
+      ],
+      "evidence_excerpt": "That’s the exact wording we spotted in version messages.android_20261002_00_RC00.phone.openbeta_dynamic of Google Messages in early October."
+    },
+    {
+      "id": "c15",
+      "text": "The warning appears to be rolling out in phases, with not everyone seeing it immediately.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidheadlines.com/2026/12/google-messages-warns-users-that-its-sms-only-setting-is-going-away.html"
+      ],
+      "evidence_excerpt": "It appears not everyone is seeing the pop-up right away; it appears to be rolling out in a phased manner."
+    },
+    {
+      "id": "c16",
+      "text": "9to5Google said it could not immediately get the pop-up to show in testing.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5google.com/2026/12/21/google-messages-only-send-sms-toggle/"
+      ],
+      "evidence_excerpt": "We weren’t able to immediately get the pop-up to show in testing."
+    },
+    {
+      "id": "c17",
+      "text": "Google Messages is very much focused on RCS.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5google.com/2026/12/21/google-messages-only-send-sms-toggle/"
+      ],
+      "evidence_excerpt": "Google Messages is very much focused on RCS"
+    },
+    {
+      "id": "c18",
+      "text": "RCS stands for Rich Communication Services.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/messages-rcs-disable-3719799/"
+      ],
+      "evidence_excerpt": "Rich Communication Services (RCS)"
+    },
+    {
+      "id": "c19",
+      "text": "Google Messages is the default messaging app on many Android smartphones.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.xda-developers.com/google-messages-is-reportedly-ditching-an-important-rcs-feature/"
+      ],
+      "evidence_excerpt": "If you're an Android user, you're probably using Google Messages, the default messaging app on many Android smartphones."
+    },
+    {
+      "id": "c20",
+      "text": "Google first rolled out RCS in 2019, bypassing carriers in several regions.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.xda-developers.com/google-messages-is-reportedly-ditching-an-important-rcs-feature/"
+      ],
+      "evidence_excerpt": "Google first rolled out RCS back in 2019, bypassing carriers in several regions"
+    },
+    {
+      "id": "c21",
+      "text": "Apple added RCS support to the iPhone in 2024 with iOS 18.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.xda-developers.com/google-messages-is-reportedly-ditching-an-important-rcs-feature/"
+      ],
+      "evidence_excerpt": "in 2024, Apple added RCS support to the iPhone alongside the release of iOS 18."
+    },
+    {
+      "id": "c22",
+      "text": "Many users objected that RCS can often fail to send messages.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidcentral.com/apps-software/google-is-dropping-only-send-sms-setting-in-messages-and-users-arent-too-thrilled"
+      ],
+      "evidence_excerpt": "The issue that many voiced with Google removing the \"only send SMS\" toggle was that RCS can often fail to send."
+    },
+    {
+      "id": "c23",
+      "text": "In October, some Google Messages users reported that RCS chats could not send media.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidcentral.com/apps-software/google-is-dropping-only-send-sms-setting-in-messages-and-users-arent-too-thrilled"
+      ],
+      "evidence_excerpt": "RCS chats in Messages had some issues in October— users couldn't send media ."
+    },
+    {
+      "id": "c24",
+      "text": "The per-chat switch is labeled “Only send SMS & MMS messages.”",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/google-messages-per-chat-rcs-toggle-removal-3748824/",
+        "https://9to5google.com/2026/12/21/google-messages-only-send-sms-toggle/"
+      ],
+      "evidence_excerpt": "via the Only send SMS & MMS messages toggle on a per-chat basis."
+    },
+    {
+      "id": "c25",
+      "text": "The change does not mean Google is dropping SMS and MMS support altogether.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.androidauthority.com/google-messages-per-chat-rcs-toggle-removal-3748824/"
+      ],
+      "evidence_excerpt": "Note that this doesn’t mean Google is getting rid of SMS and MMS support altogether."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "context",
+      "explainer",
+      "timeline"
+    ],
+    "note": "Explains what the per-chat switch does, what users can do once it is removed, and the 2019/2024 RCS timeline, drawing on six sources from five publishers."
+  },
+  "commentary": {
+    "en": "Removing a per-chat choice is a small change with a practical cost: it moves control from the person holding the phone to a default setting. Google may be simplifying its app, but simplification is not the same as improvement when the alternatives left are all-or-nothing.",
+    "it": "Togliere una scelta per singola chat è un cambiamento piccolo ma con un costo pratico: sposta il controllo da chi tiene il telefono a un’impostazione predefinita. Google potrà pure semplificare l’app, ma semplificare non è migliorare quando le alternative rimaste sono tutto o niente."
+  },
+  "cover_scene": "a smartphone on a wooden desk beside a coffee cup, a speech bubble and a small warning triangle floating above it, a city skyline at dusk through the window",
+  "generation": {
+    "provider": "deepseek",
+    "model": "deepseek-v4.1-flash-1214",
+    "generated_at": "2026-12-22T14:28:38+00:00"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
