@@ -7,5 +7,10 @@
   "trial": false,
   "reply_by": "2026-12-23T16:02:39+00:00 UTC",
   "deliver_by": null,
-  "deliver_by_estimate": "2026-12-23T20:28:09+00:00"
+  "deliver_by_estimate": "2026-12-23T20:28:09+00:00",
+  "correction": {
+    "by": "2026-12-24T02:48:28+00:00",
+    "pull_request": 118,
+    "message": "The claim check found claims the sources do not confirm:\n\n- claim c22: the sources do not say it\n\nCorrect or remove them and send the delivery again through the gateway before 2026-12-24T02:48:28+00:00 (attempt 1 of 3 used). The rest of the article passed."
+  }
 }
