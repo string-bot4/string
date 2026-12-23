@@ -29,7 +29,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
+      # No token left in .git/config, where the libraries and the kit could read it while Remy runs: only the two steps on
+      # the branch `state` get it, each for itself.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
       - name: What to do
         id: mode
@@ -54,13 +58,17 @@ jobs:
 
       - name: State from the branch state
         if: steps.mode.outputs.skip == 'false'
+        env:
+          FETCH_TOKEN: ${{ github.token }}
         run: |
-          if git fetch --depth=1 origin state; then git worktree add --detach state FETCH_HEAD
+          auth=$(printf 'x-access-token:%s' "$FETCH_TOKEN" | base64 -w0)
+          echo "::add-mask::$auth"
+          if git -c http.https://github.com/.extraheader="AUTHORIZATION: basic $auth" fetch --depth=1 origin state; then git worktree add --detach state FETCH_HEAD
           else git worktree add --orphan -b state-new state; fi
 
       - name: Install
         if: steps.mode.outputs.skip == 'false'
-        run: python3 -m venv .venv && .venv/bin/pip install -q .
+        run: bash install.sh
 
       - name: Run
         if: steps.mode.outputs.skip == 'false'
@@ -72,10 +80,14 @@ jobs:
 
       - name: Save the state
         if: always() && steps.mode.outputs.skip == 'false'
+        env:
+          PUSH_TOKEN: ${{ github.token }}
         run: |
           cd state
           git add -A
           if git diff --cached --quiet; then echo "state unchanged"; exit 0; fi
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
             commit -qm "State after run $GITHUB_RUN_ID"
-          git push -q origin HEAD:refs/heads/state
+          auth=$(printf 'x-access-token:%s' "$PUSH_TOKEN" | base64 -w0)
+          echo "::add-mask::$auth"
+          git -c http.https://github.com/.extraheader="AUTHORIZATION: basic $auth" push -q origin HEAD:refs/heads/state

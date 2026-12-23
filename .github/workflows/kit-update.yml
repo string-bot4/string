@@ -1,6 +1,8 @@
 # Once a day: is there a new version of the stringer kit? If its main is not the commit fixed in pyproject.toml, the new
 # one is installed and tried (Remy's tests, the format check of the application); if it passes, that line changes.
 # If anything fails nothing changes, the run fails, and Remy keeps working with the version already fixed.
+# The libraries stay the pinned ones: a new kit that asks for others stops at the installation, and requirements.txt is
+# updated by hand (README, "Pinned libraries"), never here.
 # The new kit runs only in `try`, whose token can only read; `commit`, whose token can write, installs and runs nothing of
 # it. No secret in this file: the OpenRouter key and Remy's sign-in (id-token) are in stringer.yml only.
 # No race with stringer.yml: a round uses the main it checked out and pushes to the branch `state` only. A push made with
@@ -47,8 +49,7 @@ jobs:
           NEW: ${{ steps.find.outputs.new }}
         run: |
           sed -i "s/stringer-kit@$OLD\"/stringer-kit@$NEW\"/" pyproject.toml
-          python3 -m venv .venv
-          .venv/bin/pip install -q ".[dev]"
+          bash install.sh dev
 
       - name: Remy's tests
         if: steps.find.outputs.new != ''
