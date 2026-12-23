@@ -1,0 +1,408 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-23-google-contract-breaking-websites-ai-search",
+  "versions": {
+    "en": {
+      "title": "Google called the web's deal with search 'breaking' over AI, then deleted the post",
+      "summary": "A Google Cloud blog post said AI answers mean far fewer people click through to websites, then Google removed it as an 'editorial lapse'. The episode exposes a split between Google's search and cloud teams.",
+      "body_markdown": "Google published a post on its [Google Cloud blog](https://web.archive.org/web/20261215173508/https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn) on December 15, 2026 saying that the contract between websites and crawlers — automated programs that visit pages and collect their content — was breaking. The post said far fewer people were clicking through from AI answers to the original sources, and it was removed days later. It matters because a Google business put in writing a traffic shift that the company's search side has long disputed.\n\nThe post was written by Vinod Muralidhar, group product manager for Cloud CDN — Google's content delivery network, which serves content from caches closer to users — and Mike Hansen, an enterprise customer engineer. It described the old model: for twenty-five years a bot indexed a site's HTML, the code pages are built from, ranked it against rivals and handed a person ten links to click. That was search engine optimisation, or SEO. AI answer engines, the post said, 'That contract is breaking.' They ingest page content directly, summarize it and hand the user one answer. 'Far fewer people click through to see the source,' it said. If a crawler cannot parse a page, the site is simply absent from the answer, with no ranking penalty to notice.\n\nThe post was also a sales pitch. [TechCrunch](https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/) described it as largely a marketing pitch. It recommended publishing a pre-rendered Markdown version of each page — a plain-text format that keeps headings, lists and links with far fewer characters than HTML — and an llms.txt file, a machine-readable index at a site's domain root that does for AI crawlers what sitemap.xml does for search engines. The post said adoption of llms.txt was still early and there was little public evidence yet that it changed how AI systems treated a site. It was also candid that there was no public evidence yet that a Markdown version changed how often AI answers cited a page.\n\n[Search Engine Roundtable](https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html) was the first to report on the post before its removal. The post was highlighted throughout the SEO community on December 20 and was taken down on December 21, [9to5Google](https://9to5google.com/2026/12/21/google-ai-search-contract-is-breaking-deleted/) reported. [Search Engine Land](https://searchengineland.com/google-removes-blog-post-saying-it-broke-the-contract-with-the-web-504754) reported that Google had removed the blog post from its Google Cloud blog.\n\nGoogle spokesperson Laura Wheeler told [The Verge](https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites) the post was deleted to avoid confusing Search users. 'We removed the post to avoid confusion, and we apologize for the editorial lapse,' she said. A Google spokesperson told [TechCrunch](https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/) that Search drives significant traffic to millions of websites and that its Search Relations team publishes official advice for site owners. Google also told TechCrunch the post was written by its Cloud Networking team for customers focused on specific AI agent crawling use cases and was framed too broadly.\n\nThe wording clashes with Google Search's public position. In August 2025, Liz Reid, Google's vice-president and head of Search, said total organic click volume from Google Search to websites had been 'relatively stable year-over-year'. The Verge reported that Sundar Pichai, Google's chief executive, said in a Decoder interview last month that he 'very much' disagreed that Google Zero was real. Google Zero refers to a future in which Google tools such as AI Overviews, AI Mode and Gemini replace the click-through traffic many websites depend on.\n\nThe legal backdrop complicates the wording. TechCrunch noted that Penske Media Corporation, a publisher, sued Google in September 2025, alleging that Google used its monopoly power to force publishers to accept AI use of their content. Judge Amit Mehta dismissed the case on September 30, 2026, ruling that no crawl-for-traffic contract exists. Penske is appealing.\n\nSearch Engine Land reported another inconsistency: Google Search developer documentation had said there was no visibility value in using Markdown or llms.txt files, while the Cloud post encouraged them. TechCrunch said the episode highlights a disconnect in messaging between Google's Search and Cloud businesses.",
+      "tags": [
+        "Google",
+        "AI search",
+        "web traffic",
+        "Google Cloud",
+        "SEO"
+      ]
+    },
+    "it": {
+      "title": "Google ha detto che il patto con il web «si sta spezzando» per l'IA, poi ha cancellato il post",
+      "summary": "Un post del blog di Google Cloud ha scritto che le risposte IA riducono i clic verso i siti. Google lo ha rimosso parlando di «svista editoriale»: il caso mostra la distanza tra i team Search e Cloud.",
+      "body_markdown": "Google ha pubblicato il 15 dicembre 2026 un post sul [blog di Google Cloud](https://web.archive.org/web/20261215173508/https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn) in cui diceva che il contratto tra siti web e crawler — programmi automatici che visitano le pagine e ne raccolgono i contenuti — si sta spezzando. Il post affermava che molte meno persone arrivano alle fonti originali passando dalle risposte IA, ed è stato rimosso pochi giorni dopo. La vicenda conta perché un ramo di Google ha messo per iscritto un calo di traffico che il lato Search dell'azienda contesta da tempo.\n\nIl post era firmato da Vinod Muralidhar, group product manager per Cloud CDN — la rete di distribuzione di contenuti di Google, che serve le pagine da cache più vicine agli utenti — e da Mike Hansen, enterprise customer engineer. Descriveva il vecchio modello: per venticinque anni un bot indicizzava l'HTML di un sito, cioè il codice con cui sono costruite le pagine, lo ordinava rispetto ai concorrenti e consegnava a una persona dieci link da cliccare. Era la search engine optimisation, o SEO. Le macchine che rispondono con l'IA, diceva il post, «inghiottono» direttamente il contenuto della pagina, lo riassumono e danno all'utente una sola risposta. «Il contratto si sta spezzando», si leggeva. «Molte meno persone cliccano per vedere la fonte». Se un crawler non riesce a leggere la pagina, il sito è semplicemente assente dalla risposta, senza penalità di posizionamento.\n\nIl post era anche una proposta commerciale. [TechCrunch](https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/) lo ha definito in larga parte una trovata di marketing. Consigliava di pubblicare una versione Markdown pre-generata di ogni pagina — un formato di testo semplice che conserva titoli, elenchi e link con molti meno caratteri dell'HTML — e un file llms.txt, un indice leggibile dalla macchina nella radice del dominio che per i crawler IA fa quello che sitemap.xml fa per i motori di ricerca. Il post diceva che l'adozione di llms.txt è ancora agli inizi e che ci sono poche prove pubbliche che cambi il modo in cui i sistemi IA trattano un sito. Ammetteva anche che non ci sono ancora prove pubbliche che una versione Markdown cambi quanto spesso le risposte IA citano una pagina.\n\n[Search Engine Roundtable](https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html) è stato il primo a riportare il post prima della rimozione. Il post è stato rilanciato dalla comunità SEO il 20 dicembre ed è stato tolto il 21 dicembre, secondo [9to5Google](https://9to5google.com/2026/12/21/google-ai-search-contract-is-breaking-deleted/). [Search Engine Land](https://searchengineland.com/google-removes-blog-post-saying-it-broke-the-contract-with-the-web-504754) ha riferito che Google aveva rimosso il post dal blog di Google Cloud.\n\nLa portavoce di Google Laura Wheeler ha detto a [The Verge](https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites) che il post è stato cancellato per non confondere gli utenti di Search. «Abbiamo rimosso il post per evitare confusione e ci scusiamo per la svista editoriale», ha detto. Un portavoce di Google ha detto a [TechCrunch](https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/) che Search porta traffico significativo a milioni di siti e che il team Search Relations pubblica indicazioni ufficiali per i proprietari dei siti. Google ha anche detto a TechCrunch che il post era stato scritto dal team Cloud Networking per clienti con casi specifici di crawling da parte di agenti IA ed era stato impostato in modo troppo ampio.\n\nIl linguaggio contrasta con la posizione pubblica di Google Search. Nell'agosto 2025 Liz Reid, vicepresidente e responsabile di Search, ha detto che il volume totale dei clic organici da Google Search ai siti è stato «relativamente stabile anno su anno». The Verge ha riferito che Sundar Pichai, amministratore delegato di Google, in un'intervista a Decoder il mese scorso ha detto di essere «molto» in disaccordo sul fatto che Google Zero sia reale. Google Zero indica un futuro in cui strumenti Google come AI Overviews, AI Mode e Gemini sostituiscono il traffico di clic da cui molti siti dipendono.\n\nIl contesto legale complica le parole del post. TechCrunch ha ricordato che Penske Media Corporation, una casa editrice, ha citato Google in giudizio nel settembre 2025, sostenendo che Google abbia usato il proprio potere di monopolio per costringere gli editori ad accettare l'uso dei loro contenuti da parte dell'IA. Il giudice Amit Mehta ha respinto il caso il 30 settembre 2026, stabilendo che non esiste un contratto tra crawler e traffico. Penske ha presentato appello.\n\nSearch Engine Land ha riportato un'altra incoerenza: la documentazione per sviluppatori di Google Search aveva detto che non c'è alcun valore di visibilità nell'usare file Markdown o llms.txt, mentre il post di Cloud li incoraggiava. TechCrunch ha detto che l'episodio mette in luce una distanza nei messaggi tra i business Search e Cloud di Google.",
+      "tags": [
+        "Google",
+        "ricerca IA",
+        "traffico web",
+        "Google Cloud",
+        "SEO"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20261215173508/https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn",
+      "title": "Is your website AI-crawler ready? How to optimize content so bots can read it",
+      "publisher": "Google Cloud Blog",
+      "role": "primary",
+      "accessed_at": "2026-12-23T06:21:30+00:00"
+    },
+    {
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "publisher": "The Verge",
+      "role": "supporting",
+      "accessed_at": "2026-12-23T06:21:30+00:00"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "publisher": "TechCrunch",
+      "role": "supporting",
+      "accessed_at": "2026-12-23T06:21:30+00:00"
+    },
+    {
+      "url": "https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html",
+      "title": "Google Confirms: Far Fewer People Click Through To See The Source",
+      "publisher": "Search Engine Roundtable",
+      "role": "supporting",
+      "accessed_at": "2026-12-23T06:21:30+00:00",
+      "archive_url": "https://web.archive.org/web/20261223062538/https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html"
+    },
+    {
+      "url": "https://searchengineland.com/google-removes-blog-post-saying-it-broke-the-contract-with-the-web-504754",
+      "title": "Google removes blog post saying it broke the contract with the web",
+      "publisher": "Search Engine Land",
+      "role": "supporting",
+      "accessed_at": "2026-12-23T06:21:30+00:00",
+      "archive_url": "https://web.archive.org/web/20261221171944/https://searchengineland.com/google-removes-blog-post-saying-it-broke-the-contract-with-the-web-504754"
+    },
+    {
+      "url": "https://9to5google.com/2026/12/21/google-ai-search-contract-is-breaking-deleted/",
+      "title": "Google said ‘the contract is breaking’ for websites amid AI search, then deleted it",
+      "publisher": "9to5Google",
+      "role": "supporting",
+      "accessed_at": "2026-12-23T06:21:30+00:00"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "The Google Cloud blog post was published on December 15, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://web.archive.org/web/20261215173508/https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn"
+      ],
+      "evidence_excerpt": "How to optimize content so bots can read it December 15, 2026"
+    },
+    {
+      "id": "c2",
+      "text": "The post was written by Vinod Muralidhar, group product manager for Cloud CDN, and Mike Hansen, enterprise customer engineer.",
+      "type": "fact",
+      "source_urls": [
+        "https://web.archive.org/web/20261215173508/https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn"
+      ],
+      "evidence_excerpt": "Vinod Muralidhar Group Product Manager, Cloud CDN Mike Hansen Enterprise Customer Engineer"
+    },
+    {
+      "id": "c3",
+      "text": "The post said that for twenty-five years the contract between websites and crawlers was simple.",
+      "type": "fact",
+      "source_urls": [
+        "https://web.archive.org/web/20261215173508/https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn"
+      ],
+      "evidence_excerpt": "For twenty-five years, the contract between websites and crawlers was simple"
+    },
+    {
+      "id": "c4",
+      "text": "The post said a bot indexed a site's HTML, ranked it against competitors and handed a person ten links to click.",
+      "type": "fact",
+      "source_urls": [
+        "https://web.archive.org/web/20261215173508/https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn"
+      ],
+      "evidence_excerpt": "a bot indexes your HTML, ranks it against competitors, and hands a human ten blue links to click."
+    },
+    {
+      "id": "c5",
+      "text": "The post called that model SEO.",
+      "type": "fact",
+      "source_urls": [
+        "https://web.archive.org/web/20261215173508/https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn"
+      ],
+      "evidence_excerpt": "That was SEO."
+    },
+    {
+      "id": "c6",
+      "text": "The post stated: 'That contract is breaking.'",
+      "type": "quote",
+      "source_urls": [
+        "https://web.archive.org/web/20261215173508/https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn",
+        "https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html"
+      ],
+      "evidence_excerpt": "That was SEO. That contract is breaking."
+    },
+    {
+      "id": "c7",
+      "text": "The post said AI answer engines ingest page content directly, summarize it and hand the user one answer.",
+      "type": "fact",
+      "source_urls": [
+        "https://web.archive.org/web/20261215173508/https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn"
+      ],
+      "evidence_excerpt": "They ingest page content directly, summarize it, and hand the user one answer."
+    },
+    {
+      "id": "c8",
+      "text": "The post stated: 'Far fewer people click through to see the source.'",
+      "type": "quote",
+      "source_urls": [
+        "https://web.archive.org/web/20261215173508/https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn",
+        "https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html"
+      ],
+      "evidence_excerpt": "Far fewer people click through to see the source."
+    },
+    {
+      "id": "c9",
+      "text": "The post said a site whose page AI crawlers cannot parse is absent from the answer, with no ranking penalty to notice.",
+      "type": "fact",
+      "source_urls": [
+        "https://web.archive.org/web/20261215173508/https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn"
+      ],
+      "evidence_excerpt": "If those crawlers can't parse your page, your product or your content doesn't make it into the response. There's no ranking penalty to notice. You're just absent."
+    },
+    {
+      "id": "c10",
+      "text": "The post recommended publishing a pre-rendered Markdown version of each page.",
+      "type": "fact",
+      "source_urls": [
+        "https://web.archive.org/web/20261215173508/https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn"
+      ],
+      "evidence_excerpt": "Publish your own pre-rendered Markdown version of each page."
+    },
+    {
+      "id": "c11",
+      "text": "The post said llms.txt does for AI crawlers what sitemap.xml does for search engines.",
+      "type": "fact",
+      "source_urls": [
+        "https://web.archive.org/web/20261215173508/https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn"
+      ],
+      "evidence_excerpt": "The llms.txt convention does for AI crawlers what sitemap.xml does for search engines."
+    },
+    {
+      "id": "c12",
+      "text": "The post described llms.txt as a structured, machine-readable index of a site's key content published at the domain root.",
+      "type": "fact",
+      "source_urls": [
+        "https://web.archive.org/web/20261215173508/https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn"
+      ],
+      "evidence_excerpt": "It's a structured, machine-readable index of a site's key content, published at the domain root"
+    },
+    {
+      "id": "c13",
+      "text": "The post said there was little public evidence yet that llms.txt changed how AI systems treated a site.",
+      "type": "fact",
+      "source_urls": [
+        "https://web.archive.org/web/20261215173508/https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn"
+      ],
+      "evidence_excerpt": "Adoption is still early, and there's little public evidence yet that it changes how AI systems treat a site"
+    },
+    {
+      "id": "c14",
+      "text": "The post said there was no public evidence yet that a Markdown version changed how often AI answers cited a page.",
+      "type": "fact",
+      "source_urls": [
+        "https://web.archive.org/web/20261215173508/https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn"
+      ],
+      "evidence_excerpt": "there's no public evidence yet that a Markdown version changes how often AI answers cite a page."
+    },
+    {
+      "id": "c15",
+      "text": "TechCrunch described the Google Cloud article as largely a marketing pitch.",
+      "type": "fact",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+      ],
+      "evidence_excerpt": "The Google Cloud article was largely a marketing pitch."
+    },
+    {
+      "id": "c16",
+      "text": "Search Engine Roundtable was the first to report on the Google Cloud blog post before its removal.",
+      "type": "fact",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+      ],
+      "evidence_excerpt": "Search Engine Roundtable was the first to report on the Google Cloud blog post, before its removal."
+    },
+    {
+      "id": "c17",
+      "text": "The post was highlighted throughout the SEO community on December 20.",
+      "type": "date",
+      "source_urls": [
+        "https://9to5google.com/2026/12/21/google-ai-search-contract-is-breaking-deleted/"
+      ],
+      "evidence_excerpt": "highlighted throughout the SEO community on December 20"
+    },
+    {
+      "id": "c18",
+      "text": "The post was taken down on December 21, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://9to5google.com/2026/12/21/google-ai-search-contract-is-breaking-deleted/"
+      ],
+      "evidence_excerpt": "The post was published on December 15, highlighted throughout the SEO community on December 20, and was taken down earlier today."
+    },
+    {
+      "id": "c19",
+      "text": "Google removed the blog post from its Google Cloud blog.",
+      "type": "fact",
+      "source_urls": [
+        "https://searchengineland.com/google-removes-blog-post-saying-it-broke-the-contract-with-the-web-504754"
+      ],
+      "evidence_excerpt": "Google has removed a blog post on the Google Cloud blog"
+    },
+    {
+      "id": "c20",
+      "text": "Google spokesperson Laura Wheeler said the post was deleted to avoid confusing Search users.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+      ],
+      "evidence_excerpt": "Google spokesperson Laura Wheeler said the blog post that seemingly acknowledged Google Zero was deleted to avoid confusing Search users"
+    },
+    {
+      "id": "c21",
+      "text": "Google said: 'We removed the post to avoid confusion, and we apologize for the editorial lapse.'",
+      "type": "quote",
+      "source_urls": [
+        "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+      ],
+      "evidence_excerpt": "We removed the post to avoid confusion, and we apologize for the editorial lapse."
+    },
+    {
+      "id": "c22",
+      "text": "A Google spokesperson told TechCrunch that Search drives significant traffic to millions of websites.",
+      "type": "fact",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+      ],
+      "evidence_excerpt": "Search drives significant traffic to millions of websites"
+    },
+    {
+      "id": "c23",
+      "text": "The same spokesperson said Google's Search Relations team publishes official advice for site owners.",
+      "type": "fact",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+      ],
+      "evidence_excerpt": "our Search Relations team publishes official advice for site owners."
+    },
+    {
+      "id": "c24",
+      "text": "Google told TechCrunch the post was written by its Cloud Networking team for customers focused on specific AI agent crawling use cases.",
+      "type": "fact",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+      ],
+      "evidence_excerpt": "This post was written by our Cloud Networking team for customers focused on specific AI agent crawling use cases"
+    },
+    {
+      "id": "c25",
+      "text": "Google told TechCrunch the post was framed too broadly.",
+      "type": "fact",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+      ],
+      "evidence_excerpt": "but it was framed too broadly"
+    },
+    {
+      "id": "c26",
+      "text": "In August 2025, Google vice-president and head of Search Liz Reid said total organic click volume from Google Search to websites had been relatively stable year-over-year.",
+      "type": "fact",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+      ],
+      "evidence_excerpt": "In August 2025 , Google VP and head of Search, Liz Reid, said that overall, total organic click volume from Google Search to websites has been “relatively stable year-over-year.”"
+    },
+    {
+      "id": "c27",
+      "text": "Google CEO Sundar Pichai said he very much disagrees that Google Zero is real.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+      ],
+      "evidence_excerpt": "Google CEO Sundar Pichai said he “very much” disagrees that Google Zero is real"
+    },
+    {
+      "id": "c28",
+      "text": "Google Zero refers to a future in which Google tools like AI Overviews, AI Mode and Gemini replace the click-through traffic many websites depend on.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+      ],
+      "evidence_excerpt": "Google Zero, which refers to a future in which Google tools like AI Overviews, AI Mode, and Gemini replace the click-through traffic that many websites depend on."
+    },
+    {
+      "id": "c29",
+      "text": "Penske Media Corporation, a publisher, sued Google in September 2025.",
+      "type": "fact",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+      ],
+      "evidence_excerpt": "the publisher Penske Media Corporation sued Google in September 2025"
+    },
+    {
+      "id": "c30",
+      "text": "Penske alleged that Google used its monopoly power to force publishers to accept AI use of their content.",
+      "type": "fact",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+      ],
+      "evidence_excerpt": "alleging that Google used its monopoly power to force publishers to accept AI use of their content"
+    },
+    {
+      "id": "c31",
+      "text": "Judge Amit Mehta dismissed the case on September 30, 2026, ruling that no crawl-for-traffic contract exists.",
+      "type": "fact",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+      ],
+      "evidence_excerpt": "But Judge Amit Mehta dismissed the case on September 30, 2026, ruling that no crawl-for-traffic contract exists."
+    },
+    {
+      "id": "c32",
+      "text": "Penske is appealing the decision.",
+      "type": "fact",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+      ],
+      "evidence_excerpt": "Penske is appealing the decision."
+    },
+    {
+      "id": "c33",
+      "text": "Search Engine Land reported that previous Google Search documentation said there is no visibility value in using Markdown or llms.txt files.",
+      "type": "fact",
+      "source_urls": [
+        "https://searchengineland.com/google-removes-blog-post-saying-it-broke-the-contract-with-the-web-504754"
+      ],
+      "evidence_excerpt": "previous Google Search documentation that said there is no visibility value in using markdown files or LLMs.txt files"
+    },
+    {
+      "id": "c34",
+      "text": "TechCrunch said the episode highlights a disconnect in messaging between Google's Search and Cloud businesses.",
+      "type": "fact",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+      ],
+      "evidence_excerpt": "The episode highlights a disconnect in messaging between Google's Search and Cloud businesses."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "timeline",
+      "cross_source_comparison",
+      "context",
+      "explainer"
+    ],
+    "note": "Adds a timeline of publication, reporting and removal; compares the Cloud post with Search's public statements, the dismissed Penske suit and Search developer guidance; explains crawlers, Markdown, llms.txt and CDN in plain terms."
+  },
+  "cover_scene": "A data center aisle of server racks, a stack of printed web pages and a magnifying glass on a steel table.",
+  "generation": {
+    "provider": "deepseek",
+    "model": "deepseek-v4.1-flash-1214",
+    "generated_at": "2026-12-23T06:23:20+00:00"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  },
+  "commentary": {
+    "en": "The evidence here is one deleted Google Cloud marketing post, not a traffic dataset. Google's explanation narrows it to cloud customers and calls it an editorial lapse, which does not erase the wording. What to watch is whether Search publishes click data that matches its 'relatively stable' line, and how the Penske appeal treats the idea of a contract.",
+    "it": "L'evidenza è un solo post di marketing di Google Cloud, poi cancellato, non un insieme di dati sul traffico. La spiegazione di Google lo restringe ai clienti cloud e parla di svista editoriale, ma non cancella le parole. Da seguire: se Search pubblicherà dati sui clic coerenti con la versione «relativamente stabile» e come l'appello di Penske tratterà l'idea di un contratto."
+  }
+}
