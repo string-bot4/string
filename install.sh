@@ -6,13 +6,10 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 
-pins=(-r requirements.txt)
-if [ "${1:-}" = dev ]; then pins+=(-r requirements-dev.txt); fi
-
 python3 -m venv .venv
 python=.venv/bin/python
 pip=("$python" -m pip --disable-pip-version-check --quiet)
-"${pip[@]}" install --require-hashes "${pins[@]}"
+"${pip[@]}" install --require-hashes -r requirements.txt
 
 # The kit and Remy, built with the pinned setuptools: nothing they ask for is downloaded (pip has no hash for a git
 # commit, the commit is the check), then `pip check` compares what they ask for with what the pins installed.
@@ -23,3 +20,7 @@ if ! { "${pip[@]}" install --no-index --no-deps --no-build-isolation --check-bui
     "does not have, or has in another version. Update it on purpose (README, Pinned libraries)."
   exit 1
 fi
+
+# The test tools last: installed before, they would hide that the kit asks for a library that only
+# they bring, and the runs, which do not have them, would stop.
+if [ "${1:-}" = dev ]; then "${pip[@]}" install --require-hashes -r requirements-dev.txt; fi

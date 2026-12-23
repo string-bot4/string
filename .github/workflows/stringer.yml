@@ -63,7 +63,8 @@ jobs:
         run: |
           auth=$(printf 'x-access-token:%s' "$FETCH_TOKEN" | base64 -w0)
           echo "::add-mask::$auth"
-          github() { git -c http.https://github.com/.extraheader="AUTHORIZATION: basic $auth" "$@"; }
+          # In git's environment, not in its arguments, which any process of the machine can list.
+          github() { GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $auth" git "$@"; }
           # Only a branch that does not exist (code 2) means an empty state. Any other failure stops the round: Remy would
           # start again from nothing, and what it writes could not be saved.
           found=0
@@ -98,4 +99,5 @@ jobs:
             commit -qm "State after run $GITHUB_RUN_ID"
           auth=$(printf 'x-access-token:%s' "$PUSH_TOKEN" | base64 -w0)
           echo "::add-mask::$auth"
-          git -c http.https://github.com/.extraheader="AUTHORIZATION: basic $auth" push -q origin HEAD:refs/heads/state
+          GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $auth" \
+            git push -q origin HEAD:refs/heads/state
