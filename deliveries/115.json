@@ -1,0 +1,470 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-23-hackers-breach-microsoft-cloud-partner-environments",
+  "versions": {
+    "en": {
+      "title": "Dicker Data says hackers reached partner Microsoft tenancies through stolen credentials",
+      "summary": "Australian distributor Dicker Data says an unauthorised party entered its Microsoft Cloud Solution Provider management environments and accessed some partner tenancies, using stolen credentials and Temporary Access Passes.",
+      "body_markdown": "Dicker Data, an Australian technology distributor, says an unauthorised third party got into the Microsoft environments it uses to manage cloud services for its partners on 19 and 20 December and reached some of their Microsoft tenancies. The case matters because a distributor sits between major technology vendors and many IT resellers and managed service providers, so its administrative access can reach the cloud accounts of numerous downstream customers. A tenancy is an organisation's dedicated space in Microsoft's cloud, holding its users, settings and applications.\n\nDicker Data's statement puts the scope at 62 Microsoft tenancies managed by 53 partners that were targeted, with several accessed. [ARN](https://www.arnnet.com.au/article/4263580/dicker-datas-microsoft-csp-management-environments-breached.html) reported a different figure: 57 tenancies managed by 48 partners. [isec.news](https://www.isec.news/2026/12/23/dicker-data-microsoft-tenancies-accessed/) also put the number at 57 tenancies across 48 partners. The company says it has contacted every affected partner directly.\n\nDicker Data says the intruders used stolen credentials to sign in to the environments it uses to administer partners' Microsoft services. They got past multi-factor authentication, a second verification step beyond a password, by using Temporary Access Passes. A Temporary Access Pass is a time-limited code that an authorised Microsoft Entra ID administrator can issue to let someone sign in without their usual authentication method; Microsoft Entra ID is Microsoft's cloud identity and access management service. The attackers then used Dicker Data's delegated administrative access, the rights a provider is given to manage customer tenancies, to create user accounts, grant administrator privileges and reset user passwords in the affected tenancies.\n\nThe company says it has found no evidence so far that data was stolen or lost. It says access was limited to its Microsoft Cloud Solution Provider management environments, and that its internal systems, billing platform and website were not accessed. Its New Zealand arm said no New Zealand partners or end users had been identified as affected.\n\nDicker Data says it revoked all active sessions, removed accounts and application integrations created or used by the intruders, and rotated internal keys, passwords, access tokens and application integrations. It temporarily disabled creation of Temporary Access Passes, tightened conditional access policies (rules that decide which sign-ins are allowed) and restricted administrative access to approved Dicker Data network locations. It also audited user accounts, integrations and permissions, removing or disabling anything it could not verify and cutting excess permissions. It has begun removing default Microsoft GDAP access from partner tenancies; GDAP stands for granular delegated admin privileges, a standing level of access the company says exceeds what its services require.\n\nEven so, the company warns that the intruders may have left independent ways into affected tenancies, such as extra administrator accounts or application registrations. Such access would not depend on Dicker Data and would remain until it is found and removed, the company says, so affected tenancies should be treated as potentially vulnerable until reviewed. It says partners it has not contacted were not affected, but its guide recommends all partners check for unrecognised accounts created on 19 or 20 December, new or changed administrator roles, unauthorised app registrations, unexpected password resets and changes to sign-in or multi-factor authentication settings.\n\nThe guide makes the timing urgent for some partners. Tenancies on the free edition of Microsoft Entra ID keep sign-in and audit logs for only seven days, so entries from 19 December start to disappear on 26 December, and upgrading later does not bring them back. The P1 and P2 editions keep them for 30 days. The guide, which [BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/) said Dicker Data shared after the outlet asked for details, also lists tell-tale signs from the investigation: usernames starting with zz, zed or gdapops followed by a four- or five-digit number, and IP addresses in the 38.179.74.0/24, 149.126.93.0/24 and 154.64.155.0/24 ranges.\n\nisec.news also reported that Dicker Data engaged Microsoft's cybersecurity incident response team. The company says its investigation into the cause and full extent of the incident continues and that it will update partners if its findings change.",
+      "tags": [
+        "Dicker Data",
+        "Microsoft",
+        "cybersecurity",
+        "data breach",
+        "Australia"
+      ]
+    },
+    "it": {
+      "title": "Dicker Data: attaccanti nelle tenancy Microsoft dei partner con credenziali rubate",
+      "summary": "Il distributore australiano Dicker Data dice che una terza parte non autorizzata è entrata negli ambienti Microsoft Cloud Solution Provider usati per gestire i partner e ha raggiunto alcune tenancy, con credenziali rubate e Temporary Access Pass.",
+      "body_markdown": "Dicker Data, distributore tecnologico australiano, afferma che una terza parte non autorizzata è entrata il 19 e 20 dicembre negli ambienti Microsoft che usa per gestire i servizi cloud dei partner e ha raggiunto alcune delle loro tenancy Microsoft. Il caso conta perché un distributore si trova tra i grandi fornitori tecnologici e molti rivenditori IT e fornitori di servizi gestiti: il suo accesso amministrativo può arrivare agli account cloud di numerosi clienti a valle. Una tenancy è lo spazio dedicato di un'organizzazione nel cloud Microsoft, con utenti, impostazioni e applicazioni.\n\nLa dichiarazione di Dicker Data indica 62 tenancy Microsoft gestite da 53 partner come obiettivi dell'attacco, con alcune tenancy raggiunte. [ARN](https://www.arnnet.com.au/article/4263580/dicker-datas-microsoft-csp-management-environments-breached.html) ha riportato un numero diverso: 57 tenancy gestite da 48 partner. Anche [isec.news](https://www.isec.news/2026/12/23/dicker-data-microsoft-tenancies-accessed/) ha indicato 57 tenancy per 48 partner. L'azienda dice di aver contattato direttamente tutti i partner coinvolti.\n\nSecondo Dicker Data, gli intrusi hanno usato credenziali rubate per accedere agli ambienti con cui l'azienda amministra i servizi Microsoft dei partner. Hanno superato l'autenticazione a più fattori, un secondo controllo oltre la password, usando Temporary Access Pass. Si tratta di un codice a scadenza che un amministratore autorizzato di Microsoft Entra ID può emettere per consentire l'accesso senza il metodo abituale; Microsoft Entra ID è il servizio Microsoft di identità e gestione degli accessi nel cloud. Gli attaccanti hanno poi sfruttato l'accesso amministrativo delegato di Dicker Data, i diritti concessi a un fornitore per gestire le tenancy dei clienti, per creare account utente, assegnare privilegi di amministratore e reimpostare le password nelle tenancy colpite.\n\nL'azienda dice di non aver finora trovato prove di dati rubati o persi. Afferma che l'accesso è rimasto confinato agli ambienti di gestione del programma Microsoft Cloud Solution Provider e che i sistemi interni, la piattaforma di fatturazione e il sito web non sono stati toccati. La filiale neozelandese ha dichiarato che nessun partner o utente finale della Nuova Zelanda è stato identificato come coinvolto.\n\nDicker Data dice di aver revocato tutte le sessioni attive, rimosso gli account e le integrazioni applicative creati o usati dagli intrusi, e cambiato chiavi interne, password, token di accesso e integrazioni applicative. Ha disattivato temporaneamente la creazione di Temporary Access Pass, rafforzato le politiche di accesso condizionale (le regole che stabiliscono quali accessi sono consentiti) e limitato l'accesso amministrativo a sedi di rete approvate di Dicker Data. Ha inoltre controllato account utente, integrazioni e permessi, rimuovendo o disattivando ciò che non poteva verificare ed eliminando i permessi in eccesso. Ha iniziato a rimuovere l'accesso predefinito Microsoft GDAP dalle tenancy dei partner; GDAP sta per granular delegated admin privileges, un livello di accesso permanente che l'azienda considera superiore a quanto richiedono i suoi servizi.\n\nL'azienda avverte comunque che gli intrusi potrebbero aver lasciato accessi indipendenti alle tenancy colpite, come account amministratore aggiuntivi o registrazioni di applicazioni. Tali accessi non dipenderebbero da Dicker Data e resterebbero finché non vengono trovati e rimossi, perciò le tenancy colpite vanno considerate potenzialmente vulnerabili fino a una verifica. Dicker Data dice che i partner non contattati non sono stati colpiti, ma la sua guida raccomanda a tutti i partner di controllare account sconosciuti creati il 19 o 20 dicembre, ruoli amministrativi nuovi o modificati, registrazioni di app non autorizzate, reimpostazioni impreviste delle password e cambi alle impostazioni di accesso o di autenticazione a più fattori.\n\nPer alcuni partner la scadenza è vicina. Le tenancy nella versione gratuita di Microsoft Entra ID conservano i log di accesso e di audit solo per sette giorni: le voci del 19 dicembre iniziano a sparire il 26 dicembre e un aggiornamento successivo non le recupera. Le edizioni P1 e P2 le conservano per 30 giorni. La guida, che [BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/) dice di aver ricevuto da Dicker Data dopo aver chiesto dettagli, elenca anche i segnali emersi dall'indagine: nomi utente che iniziano con zz, zed o gdapops seguiti da un numero di quattro o cinque cifre, e indirizzi IP nelle gamme 38.179.74.0/24, 149.126.93.0/24 e 154.64.155.0/24.\n\nisec.news ha anche riferito che Dicker Data ha coinvolto il team di risposta agli incidenti di Microsoft. L'azienda dice che l'indagine sulla causa e sull'estensione dell'incidente continua e che aggiornerà i partner se le conclusioni cambieranno.",
+      "tags": [
+        "Dicker Data",
+        "Microsoft",
+        "cybersecurity",
+        "violazione dati",
+        "Australia"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.dickerdata.com.au/blog/cyber-security-incident-update",
+      "title": "Cyber Security Incident Update",
+      "publisher": "Dicker Data",
+      "role": "primary",
+      "accessed_at": "2026-12-23T14:29:18+00:00",
+      "archive_url": "https://web.archive.org/web/20261223143012/https://www.dickerdata.com.au/blog/cyber-security-incident-update"
+    },
+    {
+      "url": "https://www.dickerdata.com.au/blog/check-your-microsoft-tenancy",
+      "title": "Check your Microsoft tenancy",
+      "publisher": "Dicker Data",
+      "role": "supporting",
+      "accessed_at": "2026-12-23T14:29:18+00:00"
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+      "publisher": "BleepingComputer",
+      "role": "supporting",
+      "accessed_at": "2026-12-23T14:29:18+00:00",
+      "archive_url": "https://web.archive.org/web/20261223061123/https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
+    },
+    {
+      "url": "https://www.arnnet.com.au/article/4263580/dicker-datas-microsoft-csp-management-environments-breached.html",
+      "title": "Dicker Data’s Microsoft CSP management environments breached",
+      "publisher": "ARN",
+      "role": "supporting",
+      "accessed_at": "2026-12-23T14:29:18+00:00"
+    },
+    {
+      "url": "https://www.dickerdata.co.nz/blog/cyber-security-incident-update",
+      "title": "Cyber Security Incident Update",
+      "publisher": "Dicker Data NZ",
+      "role": "supporting",
+      "accessed_at": "2026-12-23T14:29:18+00:00",
+      "archive_url": "https://web.archive.org/web/20261223143459/https://www.dickerdata.co.nz/blog/cyber-security-incident-update"
+    },
+    {
+      "url": "https://www.isec.news/2026/12/23/dicker-data-microsoft-tenancies-accessed/",
+      "title": "Dicker Data Says Attackers Accessed 57 Microsoft Tenancies Through Partner Systems",
+      "publisher": "isec.news",
+      "role": "supporting",
+      "accessed_at": "2026-12-23T14:29:18+00:00"
+    },
+    {
+      "url": "https://ciomonitor.com/articles/stolen-credentials-and-tap-abuse-breach-62-microsoft-tenants-at-dicker-data",
+      "title": "Stolen credentials and TAP abuse breach 62 Microsoft tenants at Dicker Data",
+      "publisher": "CIO Monitor",
+      "role": "context",
+      "accessed_at": "2026-12-23T14:29:18+00:00"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "On 19 and 20 December 2026, an unauthorised third party gained access to Dicker Data's Microsoft Cloud Solution Provider management environments.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.dickerdata.com.au/blog/cyber-security-incident-update",
+        "https://www.dickerdata.co.nz/blog/cyber-security-incident-update"
+      ],
+      "evidence_excerpt": "On 19 and 20 December 2026, an unauthorised third party gained access to Dicker Data's Microsoft Cloud Solution Provider (CSP) management environments."
+    },
+    {
+      "id": "c2",
+      "text": "Dicker Data is an Australian technology distributor.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.dickerdata.com.au/blog/cyber-security-incident-update",
+        "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
+      ],
+      "evidence_excerpt": "Dicker Data (ASX: DDR) is an Australian owned and operated hardware distributor, proudly serving the IT channel since 1978."
+    },
+    {
+      "id": "c3",
+      "text": "Dicker Data acts as an intermediary between major technology vendors and IT resellers or managed service providers.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
+      ],
+      "evidence_excerpt": "The company acts as an intermediary between major technology vendors and IT resellers or managed service providers (MSPs), who subsequently serve businesses and organizations."
+    },
+    {
+      "id": "c4",
+      "text": "Dicker Data's statement says 62 Microsoft tenancies managed by 53 partners were targeted.",
+      "type": "number",
+      "source_urls": [
+        "https://www.dickerdata.com.au/blog/cyber-security-incident-update",
+        "https://www.dickerdata.co.nz/blog/cyber-security-incident-update"
+      ],
+      "evidence_excerpt": "62 Microsoft tenancies, managed by 53 partners, were targeted."
+    },
+    {
+      "id": "c5",
+      "text": "Several affected tenancies were accessed.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.dickerdata.com.au/blog/cyber-security-incident-update",
+        "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
+      ],
+      "evidence_excerpt": "Several affected tenancies were accessed."
+    },
+    {
+      "id": "c6",
+      "text": "Dicker Data says it has found no evidence so far that data was stolen or lost.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.dickerdata.com.au/blog/cyber-security-incident-update",
+        "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
+      ],
+      "evidence_excerpt": "To date, we have found no evidence that data was stolen or lost."
+    },
+    {
+      "id": "c7",
+      "text": "Access was limited to Dicker Data's Microsoft CSP management environments.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.dickerdata.com.au/blog/cyber-security-incident-update"
+      ],
+      "evidence_excerpt": "Access was limited to our Microsoft CSP management environments."
+    },
+    {
+      "id": "c8",
+      "text": "Dicker Data's internal systems, billing platform and website were not accessed.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.dickerdata.com.au/blog/cyber-security-incident-update"
+      ],
+      "evidence_excerpt": "Dicker Data's internal systems, billing platform and website were not accessed."
+    },
+    {
+      "id": "c9",
+      "text": "The unauthorised party used stolen credentials to sign in to the environments Dicker Data uses to administer partners' Microsoft services.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.dickerdata.com.au/blog/cyber-security-incident-update",
+        "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
+      ],
+      "evidence_excerpt": "The unauthorised party used stolen credentials to sign in to the environments we use to administer our partners' Microsoft services."
+    },
+    {
+      "id": "c10",
+      "text": "The unauthorised party bypassed multi-factor authentication by using Temporary Access Passes, a Microsoft sign-in feature.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.dickerdata.com.au/blog/cyber-security-incident-update",
+        "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
+      ],
+      "evidence_excerpt": "They bypassed the multi-factor authentication (MFA) enforced across our tenancies by using Temporary Access Passes, a Microsoft sign-in feature."
+    },
+    {
+      "id": "c11",
+      "text": "Multi-factor authentication is a second verification step beyond a password.",
+      "type": "fact",
+      "source_urls": [
+        "https://ciomonitor.com/articles/stolen-credentials-and-tap-abuse-breach-62-microsoft-tenants-at-dicker-data"
+      ],
+      "evidence_excerpt": "Multi-factor authentication (a second verification step beyond a password)"
+    },
+    {
+      "id": "c12",
+      "text": "A Temporary Access Pass is a time-limited passcode issued by an authorised Microsoft Entra ID administrator that lets a user sign in without their usual authentication method.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+        "https://ciomonitor.com/articles/stolen-credentials-and-tap-abuse-breach-62-microsoft-tenants-at-dicker-data"
+      ],
+      "evidence_excerpt": "A Temporary Access Pass (TAP) is a time-limited passcode issued by an authorized Microsoft Entra ID administrator that allows a user to sign in without their usual authentication method."
+    },
+    {
+      "id": "c13",
+      "text": "The intruders used Dicker Data's delegated administrative access to create user accounts, assign administrator privileges and reset user passwords in the affected tenancies.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.dickerdata.com.au/blog/cyber-security-incident-update"
+      ],
+      "evidence_excerpt": "They then used our delegated administrative access to create user accounts, assign administrator privileges and reset user passwords in the affected tenancies."
+    },
+    {
+      "id": "c14",
+      "text": "Dicker Data says the unauthorised access has been removed and every affected partner has been contacted directly.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.dickerdata.com.au/blog/cyber-security-incident-update"
+      ],
+      "evidence_excerpt": "The unauthorised access has been removed, and every affected partner has been contacted directly."
+    },
+    {
+      "id": "c15",
+      "text": "Dicker Data says it revoked all active sessions and removed all accounts and application integrations created or used by the unauthorised party.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.dickerdata.com.au/blog/cyber-security-incident-update"
+      ],
+      "evidence_excerpt": "Revoked all active sessions, and removed all accounts and application integrations created or used by the unauthorised party."
+    },
+    {
+      "id": "c16",
+      "text": "Dicker Data says it removed, reissued or rotated every internal key, password, access token and application integration.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.dickerdata.com.au/blog/cyber-security-incident-update"
+      ],
+      "evidence_excerpt": "Removed, reissued or rotated every internal key, password, access token and application integration."
+    },
+    {
+      "id": "c17",
+      "text": "Dicker Data temporarily disabled the creation of Temporary Access Passes.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.dickerdata.com.au/blog/cyber-security-incident-update"
+      ],
+      "evidence_excerpt": "Temporarily disabled the creation of Temporary Access Passes."
+    },
+    {
+      "id": "c18",
+      "text": "Dicker Data strengthened its conditional access policies and restricted administrative access to approved Dicker Data network locations.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.dickerdata.com.au/blog/cyber-security-incident-update"
+      ],
+      "evidence_excerpt": "Strengthened our conditional access policies, and restricted administrative access to approved Dicker Data network locations."
+    },
+    {
+      "id": "c19",
+      "text": "Dicker Data completed a full audit of user accounts, application integrations and permissions.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.dickerdata.com.au/blog/cyber-security-incident-update"
+      ],
+      "evidence_excerpt": "Completed a full audit of user accounts, application integrations and permissions."
+    },
+    {
+      "id": "c20",
+      "text": "Dicker Data says anything that could not be verified was removed or disabled, and excess permissions were removed.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.dickerdata.com.au/blog/cyber-security-incident-update"
+      ],
+      "evidence_excerpt": "Anything that could not be verified was removed or disabled, and excess permissions were removed."
+    },
+    {
+      "id": "c21",
+      "text": "Dicker Data began removing default Microsoft GDAP access from partner tenancies because it exceeds what its services require.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.dickerdata.com.au/blog/cyber-security-incident-update",
+        "https://www.arnnet.com.au/article/4263580/dicker-datas-microsoft-csp-management-environments-breached.html"
+      ],
+      "evidence_excerpt": "Commenced the proactive removal of default Microsoft GDAP access to partner tenancies, as this level of access exceeds what our services require."
+    },
+    {
+      "id": "c22",
+      "text": "GDAP stands for granular delegated admin privileges.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.arnnet.com.au/article/4263580/dicker-datas-microsoft-csp-management-environments-breached.html"
+      ],
+      "evidence_excerpt": "default Microsoft granular delegated admin privileges"
+    },
+    {
+      "id": "c23",
+      "text": "Dicker Data warns that the intruders may have established independent means of access to affected tenancies, such as additional administrator accounts or application registrations.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.dickerdata.com.au/blog/cyber-security-incident-update"
+      ],
+      "evidence_excerpt": "During the incident, the unauthorised party may have established independent means of access to affected tenancies, such as additional administrator accounts or application registrations."
+    },
+    {
+      "id": "c24",
+      "text": "Such independent access does not rely on Dicker Data and remains in place until it is identified and removed.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.dickerdata.com.au/blog/cyber-security-incident-update"
+      ],
+      "evidence_excerpt": "Such access does not rely on Dicker Data and remains in place until it is identified and removed."
+    },
+    {
+      "id": "c25",
+      "text": "Dicker Data says affected tenancies should be considered potentially vulnerable until they have been reviewed.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.dickerdata.com.au/blog/cyber-security-incident-update"
+      ],
+      "evidence_excerpt": "Affected tenancies should therefore be considered potentially vulnerable until they have been reviewed."
+    },
+    {
+      "id": "c26",
+      "text": "Dicker Data says partners it has not contacted were not affected, based on its investigation to date.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.dickerdata.com.au/blog/cyber-security-incident-update"
+      ],
+      "evidence_excerpt": "Based on our investigation to date, partners we have not contacted were not affected."
+    },
+    {
+      "id": "c27",
+      "text": "Dicker Data's New Zealand arm said no New Zealand partners or end users had been identified as impacted.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.dickerdata.co.nz/blog/cyber-security-incident-update"
+      ],
+      "evidence_excerpt": "To date, no New Zealand partners or end users have been identified as impacted by this incident."
+    },
+    {
+      "id": "c28",
+      "text": "The guide recommends that all partners check for unrecognised user accounts, especially those created on 19 or 20 December 2026.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.dickerdata.com.au/blog/cyber-security-incident-update",
+        "https://www.dickerdata.com.au/blog/check-your-microsoft-tenancy"
+      ],
+      "evidence_excerpt": "identify any unrecognised user accounts, particularly those created on 19 or 20 December 2026"
+    },
+    {
+      "id": "c29",
+      "text": "The guide recommends reviewing administrator role assignments for new or changed entries and removing unauthorised app registrations or enterprise applications.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.dickerdata.com.au/blog/check-your-microsoft-tenancy",
+        "https://www.dickerdata.com.au/blog/cyber-security-incident-update"
+      ],
+      "evidence_excerpt": "review administrator role assignments for new or changed entries remove any app registrations or enterprise applications that were not authorised"
+    },
+    {
+      "id": "c30",
+      "text": "The guide says tenancies on the free edition of Entra ID keep sign-in and audit logs for only seven days.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.dickerdata.com.au/blog/check-your-microsoft-tenancy"
+      ],
+      "evidence_excerpt": "Tenancies on the free edition of Entra ID keep sign-in and audit logs for only seven days."
+    },
+    {
+      "id": "c31",
+      "text": "Entries from 19 December start to disappear on 26 December, and upgrading the licence later does not bring them back.",
+      "type": "date",
+      "source_urls": [
+        "https://www.dickerdata.com.au/blog/check-your-microsoft-tenancy"
+      ],
+      "evidence_excerpt": "Entries from 19 December start to disappear on 26 December, and upgrading your licence later does not bring them back."
+    },
+    {
+      "id": "c32",
+      "text": "Entra ID P1 and P2 keep logs for 30 days.",
+      "type": "number",
+      "source_urls": [
+        "https://www.dickerdata.com.au/blog/check-your-microsoft-tenancy"
+      ],
+      "evidence_excerpt": "Entra ID P1 and P2 keep them for 30 days."
+    },
+    {
+      "id": "c33",
+      "text": "The guide lists user names starting with zz, zed or gdapops, usually followed by a four- or five-digit number, as tell-tale signs.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.dickerdata.com.au/blog/check-your-microsoft-tenancy",
+        "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
+      ],
+      "evidence_excerpt": "User names starting with zz, zed or gdapops, usually followed by a 4 or 5 digit number."
+    },
+    {
+      "id": "c34",
+      "text": "The guide includes IP addresses in the 38.179.74.0/24, 149.126.93.0/24 and 154.64.155.0/24 ranges as indicators.",
+      "type": "spec",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+        "https://www.dickerdata.com.au/blog/check-your-microsoft-tenancy"
+      ],
+      "evidence_excerpt": "IP addresses in the 38.179.74.0/24, 149.126.93.0/24, 154.64.155.0/24 ranges"
+    },
+    {
+      "id": "c35",
+      "text": "BleepingComputer says Dicker Data shared a best-practice guide it had sent to customers not identified as affected.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
+      ],
+      "evidence_excerpt": "In response, Dicker Data shared a best-practice guide it had sent to customers who were not identified as affected by the cyberattack."
+    },
+    {
+      "id": "c36",
+      "text": "ARN reported that the breach impacted 57 Microsoft tenancies managed by 48 partners.",
+      "type": "number",
+      "source_urls": [
+        "https://www.arnnet.com.au/article/4263580/dicker-datas-microsoft-csp-management-environments-breached.html"
+      ],
+      "evidence_excerpt": "The breach impacted 57 Microsoft tenancies managed by 48 partners."
+    },
+    {
+      "id": "c37",
+      "text": "isec.news reported that attackers accessed 57 Microsoft cloud tenancies managed for 48 partners between 19 and 20 December.",
+      "type": "number",
+      "source_urls": [
+        "https://www.isec.news/2026/12/23/dicker-data-microsoft-tenancies-accessed/"
+      ],
+      "evidence_excerpt": "Australian technology distributor Dicker Data says attackers accessed 57 Microsoft cloud tenancies managed for 48 partners between December 19 and December 20"
+    },
+    {
+      "id": "c38",
+      "text": "isec.news reported that Dicker Data engaged Microsoft's cybersecurity incident response team.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.isec.news/2026/12/23/dicker-data-microsoft-tenancies-accessed/"
+      ],
+      "evidence_excerpt": "Dicker Data has contacted affected partners, removed unauthorized access and engaged Microsoft’s cybersecurity incident response team."
+    },
+    {
+      "id": "c39",
+      "text": "Dicker Data says its investigation into the cause and full extent of the incident continues.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.dickerdata.com.au/blog/cyber-security-incident-update"
+      ],
+      "evidence_excerpt": "Our investigation into the cause and full extent of the incident continues."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "explainer"
+    ],
+    "note": "Compares Dicker Data's 62-tenancy/53-partner figure with the 57/48 figures reported by ARN and isec.news, and explains CSP, tenancy, MFA, Temporary Access Pass, delegated administrative access, GDAP and Entra ID log retention for non-specialists."
+  },
+  "commentary": {
+    "en": "The disputed count of tenancies matters less than the warning that attackers may have left independent access behind. A distributor's delegated administrative rights concentrate risk: one compromised management account can reach many downstream customers, and multi-factor authentication did not stop a valid Temporary Access Pass. The next useful disclosure is not another number but confirmation that every affected tenancy has been reviewed and cleaned, not only that Dicker Data's own sessions were revoked.",
+    "it": "Il numero contestato di tenancy conta meno dell'avvertimento che gli attaccanti potrebbero aver lasciato accessi indipendenti. I diritti amministrativi delegati di un distributore concentrano il rischio: un solo account di gestione compromesso può raggiungere molti clienti a valle, e l'autenticazione a più fattori non ha fermato un Temporary Access Pass valido. La prossima informazione utile non è un altro numero, ma la conferma che ogni tenancy colpita è stata controllata e ripulita, non solo che Dicker Data ha revocato le proprie sessioni."
+  },
+  "cover_scene": "Rows of server racks in a data centre with the Sydney skyline and harbour at dusk beyond the windows",
+  "generation": {
+    "provider": "deepseek",
+    "model": "deepseek-v4.1-flash-1214",
+    "generated_at": "2026-12-23T14:30:02+00:00"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
