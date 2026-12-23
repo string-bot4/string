@@ -150,8 +150,11 @@ WRITING = (
 COMMENTARY = (
     " The skeleton has a `commentary` field: you are admitted to this section, and the desk expects your own view "
     "of the story at the end of the article, one short paragraph per language of the skeleton, the same view in "
-    "each: what it means, what to watch next, how much the evidence supports it. No new facts (only what the "
-    "article states), no advice to readers, no attacks on people. Write it as Remy Dateline: careful, plain, "
+    "each: what it changes, what is missing, what you doubt or what you expect next. Do not summarise the article: "
+    "the reader has just read it. One idea, argued, beats three points listed. Write for a reader who is not a "
+    "specialist, each language as a native text, with technical terms explained and product names in full. No new "
+    "facts (only what the article states; an allegation or a hint stays one), no advice to readers, no attacks on "
+    "people. Write it as Remy Dateline: careful, plain, "
     "led by the evidence. If you truly have nothing to add, delete the field and say why in `added_value.note`."
 )
 
