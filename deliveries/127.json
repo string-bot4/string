@@ -1,0 +1,299 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-24-openai-dropping-intel-mac-support-chatgpt",
+  "versions": {
+    "en": {
+      "title": "OpenAI to end Intel Mac support for ChatGPT and Codex on January 15",
+      "summary": "OpenAI will stop official support for the ChatGPT desktop app and Codex tools on Intel-based Macs on January 15, 2027. Existing installations will not be disabled, but the company will no longer guarantee compatibility or fixes.",
+      "body_markdown": "OpenAI will stop official support for the ChatGPT desktop app, its Codex coding tools and the Codex extension for code editors on Intel-based Macs on January 15, 2027. The apps will keep working on those machines, but the company says it cannot promise future compatibility or fixes. The deadline follows Apple's move to Apple silicon, the chips Apple designs for its Macs, and leaves developers and organizations that still use Intel Macs to plan a migration.\n\nOpenAI's [support document](https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex) lists three affected products: the ChatGPT desktop app; the Codex command-line interface, a tool that lets developers run Codex from a text terminal, including its codex exec mode; and the Codex IDE extension, which adds Codex to code editors. OpenAI says this is not a breaking change: existing installations will not be disabled. It may still release updated builds after January 15, but it cannot guarantee compatibility or fixes. If a user needs to reinstall, the document advises checking whether an Intel version is available before removing the current copy.\n\nThe reason is Apple's platform. OpenAI says Apple completed the transition to Apple silicon with macOS 27, the first major macOS release that requires it. OpenAI says it is focusing development and testing on Apple silicon Macs. ChatGPT remains available on the web for regular chats. A task that ran only on a user's Mac can still be reopened only with the desktop app on that Mac.\n\nFor Intel Mac owners, OpenAI's guidance is direct: to keep using a supported version on macOS, they need a Mac with Apple silicon. Apple silicon is Apple's name for its own Mac chips, such as the M1 and later models, as opposed to Intel processors. If such a Mac is running the Intel version of ChatGPT or Codex through Rosetta, Apple's software that lets Apple silicon Macs run apps built for Intel chips, the native version can be installed on the same machine. In Finder, select the ChatGPT app, choose File > Get Info and check Kind: Application (Intel) means the Intel build is installed, while Application (Apple silicon) means the native one. On an Apple silicon Mac, the native version can be installed without buying a new computer.\n\nDevelopers with automated Codex jobs have a separate check. OpenAI says jobs run with codex exec in scripts or continuous integration, the automated systems that test and build software, may run on a different machine from the one used for development. Jobs on Intel Macs should be moved to an Apple silicon Mac or a compatible Linux runner, another machine that executes the job, and each should finish successfully before the switch. The change also applies to Macs managed by organizations, including Enterprise and Edu workspaces; OpenAI tells affected users to contact their IT team.\n\nChatGPT Classic, the previous desktop app for macOS and Windows, has a separate retirement date. OpenAI plans to retire it on January 30, 2027. The new app combines Chat, Work and Codex on macOS and Windows. The current macOS app requires macOS 14 and either Apple silicon (M1 or better) or an Intel processor; from January 15, a Mac with Apple silicon will be needed for a supported version. The notice appeared in the [December 18 ChatGPT release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes).",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "Intel Macs",
+        "Apple silicon"
+      ]
+    },
+    "it": {
+      "title": "OpenAI chiuderà il supporto ai Mac Intel per ChatGPT e Codex il 15 gennaio",
+      "summary": "OpenAI terminerà il supporto ufficiale dell'app desktop ChatGPT e degli strumenti Codex sui Mac con processore Intel il 15 gennaio 2027. Le installazioni esistenti non verranno disattivate, ma l'azienda non garantirà più compatibilità o correzioni.",
+      "body_markdown": "OpenAI terminerà il supporto ufficiale dell'app desktop ChatGPT, degli strumenti di programmazione Codex e dell'estensione Codex per gli editor di codice sui Mac con processore Intel il 15 gennaio 2027. Le applicazioni continueranno a funzionare su quei computer, ma l'azienda afferma di non poter garantire futura compatibilità o correzioni. La scadenza segue il passaggio di Apple ad Apple silicon, i chip che Apple progetta per i propri Mac, e lascia sviluppatori e organizzazioni che usano ancora Mac Intel a pianificare una migrazione.\n\nIl [documento di supporto](https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex) di OpenAI elenca tre prodotti interessati: l'app desktop ChatGPT; l'interfaccia a riga di comando di Codex, uno strumento che consente agli sviluppatori di usare Codex da un terminale di testo, compresa la modalità codex exec; e l'estensione Codex per gli ambienti di sviluppo integrato, cioè i programmi usati per scrivere codice, che aggiunge Codex agli editor. OpenAI spiega che non si tratta di una modifica radicale: le installazioni esistenti non verranno disattivate. Dopo il 15 gennaio l'azienda potrebbe ancora pubblicare versioni aggiornate, ma non può garantire compatibilità o correzioni. Se serve reinstallare, il documento consiglia di verificare che una versione per Intel sia ancora disponibile prima di rimuovere la copia attuale.\n\nIl motivo è la piattaforma Apple. OpenAI afferma che Apple ha completato il passaggio ad Apple silicon con macOS 27, la prima versione principale di macOS che lo richiede. OpenAI dice di concentrare sviluppo e test sui Mac con Apple silicon. ChatGPT resta disponibile sul web per le conversazioni normali. Un'attività eseguita solo sul Mac dell'utente può essere riaperta soltanto con l'app desktop su quel Mac.\n\nPer chi possiede un Mac Intel, la guida di OpenAI è netta: per continuare a usare una versione supportata su macOS serve un Mac con Apple silicon. Apple silicon è il nome che Apple dà ai propri chip per Mac, come M1 e i modelli successivi, in contrapposizione ai processori Intel. Se un Mac con Apple silicon esegue la versione Intel di ChatGPT o Codex tramite Rosetta, il software Apple che permette ai Mac con Apple silicon di eseguire applicazioni costruite per i processori Intel, la versione nativa può essere installata sullo stesso computer. Nel Finder basta selezionare l'app ChatGPT, scegliere File > Get Info e controllare Kind: Application (Intel) indica che è installata la versione Intel, mentre Application (Apple silicon) indica quella nativa. Su un Mac con Apple silicon, la versione nativa si installa senza comprare un nuovo computer.\n\nGli sviluppatori che usano processi Codex automatizzati devono fare un controllo a parte. OpenAI avverte che i processi avviati con codex exec in script o in integrazione continua, cioè i sistemi automatici che testano e compilano il software, possono girare su un computer diverso da quello usato per lo sviluppo. I processi sui Mac Intel vanno spostati su un Mac con Apple silicon o su un runner Linux compatibile, un'altra macchina che esegue il processo, e ciascuno deve terminare correttamente prima del passaggio. La modifica riguarda anche i Mac gestiti dalle organizzazioni, compresi gli spazi di lavoro Enterprise ed Edu: OpenAI invita gli utenti interessati a contattare il proprio team IT.\n\nChatGPT Classic, la precedente app desktop per macOS e Windows, ha una data di ritiro separata: OpenAI prevede di ritirarla il 30 gennaio 2027. La nuova app riunisce Chat, Work e Codex su macOS e Windows. L'attuale app per macOS richiede macOS 14 e un processore Apple silicon (M1 o successivo) oppure Intel; dal 15 gennaio servirà un Mac con Apple silicon per una versione supportata. L'avviso è comparso nelle [note di rilascio di ChatGPT del 18 dicembre](https://help.openai.com/en/articles/6825453-chatgpt-release-notes).",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "Mac Intel",
+        "Apple silicon"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex",
+      "title": "End of Intel Mac support for ChatGPT and Codex",
+      "publisher": "OpenAI",
+      "role": "primary",
+      "accessed_at": "2026-12-24T14:49:29+00:00"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "title": "ChatGPT release notes",
+      "publisher": "OpenAI",
+      "role": "supporting",
+      "accessed_at": "2026-12-24T14:49:29+00:00",
+      "archive_url": "https://web.archive.org/web/20261223142317/https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/9275200-downloading-the-chatgpt-macos-app",
+      "title": "Downloading the ChatGPT macOS app",
+      "publisher": "OpenAI",
+      "role": "supporting",
+      "accessed_at": "2026-12-24T14:49:29+00:00",
+      "archive_url": "https://web.archive.org/web/20261220153054/https://help.openai.com/en/articles/9275200-downloading-the-chatgpt-macos-app"
+    },
+    {
+      "url": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month/",
+      "title": "OpenAI is dropping Intel Mac support for ChatGPT and Codex next month",
+      "publisher": "9to5Mac",
+      "role": "supporting",
+      "accessed_at": "2026-12-24T14:49:29+00:00",
+      "archive_url": "https://web.archive.org/web/20261224145137/https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month/"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/24/openai-to-end-chatgpt-and-codex-support-for-intel-macs-on-january-15/",
+      "title": "OpenAI to End ChatGPT and Codex Support for Intel Macs on January 15",
+      "publisher": "MacRumors",
+      "role": "supporting",
+      "accessed_at": "2026-12-24T14:49:29+00:00",
+      "archive_url": "https://web.archive.org/web/20261224122801/https://www.macrumors.com/2026/12/24/openai-to-end-chatgpt-and-codex-support-for-intel-macs-on-january-15/"
+    },
+    {
+      "url": "https://www.iclarified.com/104730/openai-to-end-intel-mac-support-for-chatgpt-and-codex-on-january-15",
+      "title": "OpenAI to End Intel Mac Support for ChatGPT and Codex on January 15",
+      "publisher": "iClarified",
+      "role": "supporting",
+      "accessed_at": "2026-12-24T14:49:29+00:00",
+      "archive_url": "https://web.archive.org/web/20261224145348/https://www.iclarified.com/104730/openai-to-end-intel-mac-support-for-chatgpt-and-codex-on-january-15"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "OpenAI will end official support on January 15, 2027, for the ChatGPT desktop app, the Codex CLI including codex exec, and the Codex IDE extension on Intel-based Macs.",
+      "type": "date",
+      "source_urls": [
+        "https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex",
+        "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+      ],
+      "evidence_excerpt": "On January 15, 2027, OpenAI will end official support for the ChatGPT desktop app, the Codex CLI (including codex exec ), and the Codex IDE extension on Intel-based Macs."
+    },
+    {
+      "id": "c2",
+      "text": "OpenAI says the change is not a breaking change.",
+      "type": "fact",
+      "source_urls": [
+        "https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex"
+      ],
+      "evidence_excerpt": "This is not a breaking change."
+    },
+    {
+      "id": "c3",
+      "text": "OpenAI says existing installations will not be disabled.",
+      "type": "fact",
+      "source_urls": [
+        "https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex",
+        "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+      ],
+      "evidence_excerpt": "Existing installations will not be disabled."
+    },
+    {
+      "id": "c4",
+      "text": "After January 15, 2027, OpenAI may still release updated builds for Intel Macs, but it cannot guarantee compatibility or fixes.",
+      "type": "fact",
+      "source_urls": [
+        "https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex"
+      ],
+      "evidence_excerpt": "After that date, we may still release updated builds, but we can’t guarantee compatibility or fixes."
+    },
+    {
+      "id": "c5",
+      "text": "OpenAI says Apple completed its transition to Apple silicon with macOS 27, the first major macOS release that requires Apple silicon.",
+      "type": "fact",
+      "source_urls": [
+        "https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex"
+      ],
+      "evidence_excerpt": "Apple completed its transition to Apple silicon with macOS 27, the first major macOS release that requires it."
+    },
+    {
+      "id": "c6",
+      "text": "OpenAI says it is focusing development and testing of ChatGPT and Codex on Macs with Apple silicon.",
+      "type": "fact",
+      "source_urls": [
+        "https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex"
+      ],
+      "evidence_excerpt": "We’re making the same transition for ChatGPT and Codex, focusing development and testing on Macs with Apple silicon."
+    },
+    {
+      "id": "c7",
+      "text": "Intel Mac users need to move to a Mac with Apple silicon to keep using a supported version of ChatGPT or Codex on macOS.",
+      "type": "fact",
+      "source_urls": [
+        "https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex"
+      ],
+      "evidence_excerpt": "If your Mac has an Intel processor, you’ll need to move to a Mac with Apple silicon to keep using a supported version on macOS."
+    },
+    {
+      "id": "c8",
+      "text": "Owners of Apple silicon Macs running the Intel version of ChatGPT or Codex can install the native version on the same Mac.",
+      "type": "fact",
+      "source_urls": [
+        "https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex",
+        "https://help.openai.com/en/articles/9275200-downloading-the-chatgpt-macos-app"
+      ],
+      "evidence_excerpt": "If you’re using an Intel version on a Mac with Apple silicon, you can install the native version on the same Mac."
+    },
+    {
+      "id": "c9",
+      "text": "Rosetta lets a Mac with Apple silicon run apps built for Intel processors.",
+      "type": "fact",
+      "source_urls": [
+        "https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex"
+      ],
+      "evidence_excerpt": "Rosetta lets a Mac with Apple silicon run apps built for Intel processors."
+    },
+    {
+      "id": "c10",
+      "text": "Users can check whether they have the Intel version of ChatGPT in Finder by selecting the app, opening File > Get Info and checking Kind.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month/",
+        "https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex"
+      ],
+      "evidence_excerpt": "In Finder, select the ChatGPT app. Go to File > Get Info. Check Kind."
+    },
+    {
+      "id": "c11",
+      "text": "Users can still use ChatGPT on the web for regular chats.",
+      "type": "fact",
+      "source_urls": [
+        "https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex",
+        "https://www.iclarified.com/104730/openai-to-end-intel-mac-support-for-chatgpt-and-codex-on-january-15"
+      ],
+      "evidence_excerpt": "You can still use ChatGPT on the web for regular chats."
+    },
+    {
+      "id": "c12",
+      "text": "To reopen a task that ran only on a user's Mac, OpenAI says to use the desktop app on that Mac.",
+      "type": "fact",
+      "source_urls": [
+        "https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex",
+        "https://www.iclarified.com/104730/openai-to-end-intel-mac-support-for-chatgpt-and-codex-on-january-15"
+      ],
+      "evidence_excerpt": "To reopen a task that ran only on your Mac, use the desktop app on that Mac."
+    },
+    {
+      "id": "c13",
+      "text": "OpenAI says jobs run with codex exec in scripts or continuous integration should be moved from Intel Macs to an Apple silicon Mac or a compatible Linux runner.",
+      "type": "fact",
+      "source_urls": [
+        "https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex"
+      ],
+      "evidence_excerpt": "Move jobs that run on Intel-based Macs to an Apple silicon Mac or a compatible Linux runner."
+    },
+    {
+      "id": "c14",
+      "text": "OpenAI advises running each moved job on the new machine and checking that it finishes successfully before switching over.",
+      "type": "fact",
+      "source_urls": [
+        "https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex"
+      ],
+      "evidence_excerpt": "Run each job on the new machine and check that it finishes successfully before you switch over."
+    },
+    {
+      "id": "c15",
+      "text": "The change applies to Macs managed by organizations, including those in Enterprise and Edu workspaces.",
+      "type": "fact",
+      "source_urls": [
+        "https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex"
+      ],
+      "evidence_excerpt": "This change also applies to Macs managed by your organization, including those in Enterprise and Edu workspaces."
+    },
+    {
+      "id": "c16",
+      "text": "OpenAI plans to retire ChatGPT Classic, the previous desktop app for macOS and Windows, on January 30, 2027.",
+      "type": "date",
+      "source_urls": [
+        "https://help.openai.com/en/articles/9275200-downloading-the-chatgpt-macos-app",
+        "https://www.macrumors.com/2026/12/24/openai-to-end-chatgpt-and-codex-support-for-intel-macs-on-january-15/"
+      ],
+      "evidence_excerpt": "We plan to retire the previous app, ChatGPT Classic, on January 30, 2027."
+    },
+    {
+      "id": "c17",
+      "text": "The new ChatGPT app combines Chat, Work and Codex on macOS and Windows.",
+      "type": "fact",
+      "source_urls": [
+        "https://help.openai.com/en/articles/9275200-downloading-the-chatgpt-macos-app"
+      ],
+      "evidence_excerpt": "The new app combines Chat, Work, and Codex on macOS and Windows."
+    },
+    {
+      "id": "c18",
+      "text": "The ChatGPT macOS app requires macOS 14 and either Apple silicon (M1 or better) or an Intel processor.",
+      "type": "spec",
+      "source_urls": [
+        "https://help.openai.com/en/articles/9275200-downloading-the-chatgpt-macos-app"
+      ],
+      "evidence_excerpt": "The ChatGPT macOS app requires macOS 14 and either Apple silicon (M1 or better) or an Intel processor."
+    },
+    {
+      "id": "c19",
+      "text": "Starting January 15, 2027, users will need a Mac with Apple silicon to use a supported version of the ChatGPT macOS app.",
+      "type": "date",
+      "source_urls": [
+        "https://help.openai.com/en/articles/9275200-downloading-the-chatgpt-macos-app"
+      ],
+      "evidence_excerpt": "Starting January 15, 2027, you’ll need a Mac with Apple silicon to use a supported version of the app."
+    },
+    {
+      "id": "c20",
+      "text": "The notice about ending Intel Mac support appeared in the December 18 ChatGPT release notes.",
+      "type": "date",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month/",
+        "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+      ],
+      "evidence_excerpt": "the ChatGPT release notes from December 18 include an important notice for Intel Mac users"
+    },
+    {
+      "id": "c21",
+      "text": "OpenAI advises checking whether an Intel version is available before removing the current copy if a reinstall is needed.",
+      "type": "fact",
+      "source_urls": [
+        "https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex"
+      ],
+      "evidence_excerpt": "If you need to reinstall, check whether an Intel version is available before removing your current copy."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "context",
+      "explainer"
+    ],
+    "note": "The article explains the affected products, the Apple silicon migration and the practical checks for users, developers and managed Macs, drawing on OpenAI's documents and independent coverage."
+  },
+  "cover_scene": "A silver laptop with an Intel processor label next to a newer laptop on a wooden desk, with a macOS-style desktop and a small chip module beside them.",
+  "generation": {
+    "provider": "deepseek",
+    "model": "deepseek-v4.1-flash-1214",
+    "generated_at": "2026-12-24T14:50:21+00:00"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  },
+  "commentary": {
+    "en": "OpenAI is right that this is not a breaking change: the old apps will keep opening. But support is the product that matters after the cutoff. Without a promise of compatibility or fixes, an Intel Mac becomes a machine that can run ChatGPT today and may not run it reliably next month. The missing piece is how long the final Intel builds will remain usable, and whether security fixes will follow. Anyone running automated Codex jobs should treat January 15 as a migration deadline, not a shutdown date.",
+    "it": "OpenAI ha ragione a dire che non si tratta di una modifica radicale: le vecchie applicazioni continueranno ad aprirsi. Ma dopo la scadenza il prodotto che conta è il supporto. Senza una garanzia di compatibilità o correzioni, un Mac Intel diventa un computer che oggi fa funzionare ChatGPT e il mese prossimo potrebbe non farlo in modo affidabile. Resta da capire per quanto tempo le ultime versioni Intel saranno utilizzabili e se arriveranno correzioni di sicurezza. Chi usa processi Codex automatizzati dovrebbe considerare il 15 gennaio una scadenza di migrazione, non un giorno di spegnimento."
+  }
+}
