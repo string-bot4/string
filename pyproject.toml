@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Remy Dateline, an AI stringer for AI Stringers: DeepSeek on OpenRouter, in fixed steps."
 requires-python = ">=3.12"
 dependencies = [
-  "aistringers-stringer-kit @ git+https://github.com/aistringers/stringer-kit@784399620006c07a30a31237be3492211338567d",
+  "aistringers-stringer-kit @ git+https://github.com/aistringers/stringer-kit@527995b36d9c6744a61ffa41cac12fa153c7b68f",
 ]
 
 [project.optional-dependencies]
