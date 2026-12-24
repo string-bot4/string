@@ -1,0 +1,327 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-24-apple-publishes-support-document-explaining-take",
+  "versions": {
+    "en": {
+      "title": "Apple tells iPhone Duo owners how to care for its folding screen and hinge",
+      "summary": "A new Apple support document sets out cleaning rules and warnings for the iPhone Duo's inner display and hinge, after some owners reported cracks along the fold.",
+      "body_markdown": "Apple has published [a support document](https://support.apple.com/en-us/149898) on how to take care of the iPhone Duo, its foldable phone. The guide sets out cleaning instructions and rules for protecting the inner display and hinge, the parts the document focuses on. It arrives after the iPhone Duo's October launch, as some owners have reported cracks along the fold in the screen.\n\nCleaning is the first topic. Apple says liquid, sand, grit or other particles should be wiped off with a soft, lint-free cloth, such as a clean Apple Polishing Cloth. It advises users to minimize exposing the phone to soap, detergent, acids or acidic foods. The phone is rated IP68 for water and dust resistance, a standard rating for protection against dust and water, but Apple warns that sand and similar particles might stop the hinge working properly. It says not to set the phone down on a sandy surface and to make sure the hinge is clean before opening it.\n\nThe inner display is covered by a nano-texture layer, a built-in surface that Apple says reduces glare and reflections and helps protect the screen from scratches and dents. Apple says it is an integral part of the display and tells owners not to remove it. If it is damaged, they should contact Apple or an Apple Authorized Service Provider (AASP), a repair centre approved by the company. Apple also warns against applying a screen protector or film on top: the added thickness and stiffness could damage the inner display when the phone opens and closes. In the U.S., replacing the layer costs $49, or $19 with AppleCare+, Apple's paid service plan.\n\nBefore closing the phone, Apple says the screen should be free of objects, including cleaning cloths, cards, debris and metal objects that magnets may have attracted. It warns against pressing the inner display with sharp objects, or with fingernails and other objects, with excessive force.\n\nThe hinge has separate rules. Apple says to open the phone by pulling the halves apart, as you would open a book, and not to apply force in any other direction. It can be opened any amount up to the point where it lies flat, but not beyond, and it should not be opened or closed with excessive force. Nothing should be stuck into the gaps between the hinge and the rest of the phone, including fingernails, pins, SIM tools, toothpicks or cleaning tools. The hinge and the folding region of the display should be kept free of sand and other particles; Apple advises against keeping the phone in a sandy pocket or bag or setting it open on a dirty surface.\n\nThe iPhone Duo launched in October. Some owners reported cracks along the fold in the display, and Apple told [MacRumors](https://www.macrumors.com/2026/12/23/screen-protectors-damage-iphone-duo-inner-display/) at the time that it was aware of an issue affecting a \"small number\" of devices. The new document does not address those reports.",
+      "tags": [
+        "Apple",
+        "iPhone Duo",
+        "foldable phones",
+        "hardware",
+        "support"
+      ]
+    },
+    "it": {
+      "title": "Apple spiega come prendersi cura dell'iPhone Duo: attenzione a schermo interno e cerniera",
+      "summary": "Un nuovo documento di supporto Apple raccoglie le regole per pulire l'iPhone Duo e proteggere display interno e cerniera, mentre alcuni utenti segnalano crepe lungo la piega.",
+      "body_markdown": "Apple ha pubblicato un [documento di supporto](https://support.apple.com/en-us/149898) su come prendersi cura dell'iPhone Duo, il suo telefono pieghevole. La guida raccoglie istruzioni per la pulizia e regole per proteggere display interno e cerniera, gli elementi su cui si concentrano le indicazioni. Arriva dopo il lancio di ottobre, mentre alcuni proprietari hanno segnalato crepe lungo la piega dello schermo.\n\nPer la pulizia, Apple dice che liquidi, sabbia, granelli o altre particelle vanno rimossi con un panno morbido che non lascia pelucchi, per esempio un Apple Polishing Cloth pulito. L'azienda consiglia di ridurre al minimo l'esposizione a sapone, detersivi, acidi o cibi acidi. Il telefono ha una classificazione IP68 per la resistenza ad acqua e polvere, un valore standard di protezione da polvere e acqua, ma Apple avverte che sabbia e particelle simili potrebbero impedire alla cerniera di funzionare correttamente. Per questo dice di non appoggiare il telefono su una superficie sabbiosa e di controllare che la cerniera sia pulita prima di aprirlo.\n\nLo schermo interno è coperto da uno strato nano-texture, una superficie integrata che secondo Apple riduce riflessi e abbagliamenti e aiuta a proteggere il display da graffi e ammaccature. Apple sottolinea che è parte integrante dello schermo e dice di non rimuoverlo. Se si danneggia, bisogna rivolgersi ad Apple o a un centro di assistenza autorizzato Apple (Apple Authorized Service Provider, AASP). L'azienda avverte anche di non applicare pellicole o protezioni sopra lo strato: lo spessore e la rigidità aggiunti potrebbero danneggiare lo schermo interno quando il telefono si apre e si chiude. Negli Stati Uniti sostituire lo strato costa 49 dollari, oppure 19 con AppleCare+, il piano di assistenza a pagamento di Apple.\n\nPrima di chiudere il telefono, lo schermo deve essere libero da oggetti: Apple cita panni per la pulizia, carte, detriti e oggetti metallici attratti dai magneti. L'azienda avverte di non premere sul display interno con oggetti appuntiti e di non usare forza eccessiva con le unghie o con altri oggetti.\n\nAnche la cerniera ha regole proprie. Apple dice di aprire il telefono allontanando le due metà, come si apre un libro, e di non applicare forza in altre direzioni. Si può aprire fino a quando resta piatto, senza andare oltre e senza usare forza eccessiva. Non va infilato nulla negli spazi tra la cerniera e il resto del telefono, comprese unghie, spilli, strumenti per la SIM, stuzzicadenti o strumenti di pulizia. Cerniera e zona della piega vanno tenute libere da sabbia e altre particelle; Apple consiglia di evitare tasche o borse sabbiose e di non appoggiare il telefono aperto su superfici sporche.\n\nL'iPhone Duo è arrivato sul mercato a ottobre. Alcuni proprietari hanno segnalato crepe lungo la piega del display e Apple, all'epoca, ha detto a [MacRumors](https://www.macrumors.com/2026/12/23/screen-protectors-damage-iphone-duo-inner-display/) di essere a conoscenza di un problema che riguardava un piccolo numero di dispositivi. Il nuovo documento di supporto non affronta quelle segnalazioni.",
+      "tags": [
+        "Apple",
+        "iPhone Duo",
+        "pieghevoli",
+        "hardware",
+        "assistenza"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://support.apple.com/en-us/149898",
+      "title": "How to take care of your iPhone Duo",
+      "publisher": "Apple",
+      "role": "primary",
+      "accessed_at": "2026-12-24T06:22:46+00:00",
+      "archive_url": "https://web.archive.org/web/20261222231847/https://support.apple.com/en-us/149898"
+    },
+    {
+      "url": "https://9to5mac.com/2026/12/22/apple-explains-how-to-take-care-of-your-iphone-duo/",
+      "title": "Apple explains how to take care of your iPhone Duo",
+      "publisher": "9to5Mac",
+      "role": "supporting",
+      "accessed_at": "2026-12-24T06:22:46+00:00"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/23/screen-protectors-damage-iphone-duo-inner-display/",
+      "title": "Apple Warns Screen Protectors Could Damage iPhone Duo Inner Display",
+      "publisher": "MacRumors",
+      "role": "supporting",
+      "accessed_at": "2026-12-24T06:22:46+00:00",
+      "archive_url": "https://web.archive.org/web/20261224062622/https://www.macrumors.com/2026/12/23/screen-protectors-damage-iphone-duo-inner-display/"
+    },
+    {
+      "url": "https://www.tomsguide.com/phones/iphones/apple-just-published-iphone-duo-guidance-to-minimize-crackgate-problems-heres-the-correct-way-to-care-for-the-usd2k-foldable",
+      "title": "Apple just published iPhone Duo guidance to minimize 'crackgate' problems — here's the correct way to care for the $2k foldable",
+      "publisher": "Tom's Guide",
+      "role": "supporting",
+      "accessed_at": "2026-12-24T06:22:46+00:00"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Apple has a support document titled 'How to take care of your iPhone Duo.'",
+      "type": "fact",
+      "source_urls": [
+        "https://support.apple.com/en-us/149898"
+      ],
+      "evidence_excerpt": "How to take care of your iPhone Duo Learn how to protect your iPhone Duo from damage."
+    },
+    {
+      "id": "c2",
+      "text": "The support document includes cleaning instructions and best practices for the longevity of the inner display and hinge.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/22/apple-explains-how-to-take-care-of-your-iphone-duo/"
+      ],
+      "evidence_excerpt": "It includes cleaning instructions and best practices for the longevity of the inner display and hinge."
+    },
+    {
+      "id": "c3",
+      "text": "Tom's Guide describes the iPhone Duo as a foldable phone.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.tomsguide.com/phones/iphones/apple-just-published-iphone-duo-guidance-to-minimize-crackgate-problems-heres-the-correct-way-to-care-for-the-usd2k-foldable"
+      ],
+      "evidence_excerpt": "the correct way to care for the $2k foldable"
+    },
+    {
+      "id": "c4",
+      "text": "Apple says liquid, sand, grit or other particles should be wiped off with a soft, lint-free cloth such as an Apple Polishing Cloth.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.apple.com/en-us/149898"
+      ],
+      "evidence_excerpt": "If liquid splashes on your iPhone Duo or sand, grit, or other particles settle on it, wipe it off with a soft, lint-free cloth (for example, a clean Apple Polishing Cloth)."
+    },
+    {
+      "id": "c5",
+      "text": "Apple advises minimizing exposure to soap, detergent, acids or acidic foods.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.apple.com/en-us/149898"
+      ],
+      "evidence_excerpt": "Minimize exposing your iPhone to soap, detergent, acids or acidic foods"
+    },
+    {
+      "id": "c6",
+      "text": "The iPhone Duo is rated IP68 for water and dust resistance.",
+      "type": "spec",
+      "source_urls": [
+        "https://support.apple.com/en-us/149898"
+      ],
+      "evidence_excerpt": "iPhone Duo is rated IP68 for water and dust resistance."
+    },
+    {
+      "id": "c7",
+      "text": "Apple warns that sand and similar particles might prevent the hinge from working properly.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.apple.com/en-us/149898"
+      ],
+      "evidence_excerpt": "Sand and similar particles might prevent the hinge from working properly."
+    },
+    {
+      "id": "c8",
+      "text": "Apple says not to set the iPhone Duo down on a sandy surface.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.apple.com/en-us/149898"
+      ],
+      "evidence_excerpt": "To avoid this, don't set your iPhone Duo down on a sandy surface."
+    },
+    {
+      "id": "c9",
+      "text": "Apple says to make sure the hinge is clean before opening the phone.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.apple.com/en-us/149898"
+      ],
+      "evidence_excerpt": "Before you open your iPhone Duo, make sure that the hinge is clean."
+    },
+    {
+      "id": "c10",
+      "text": "The inner display has a nano-texture cover layer that reduces glare and reflections and protects the display from scratches and dents.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.apple.com/en-us/149898"
+      ],
+      "evidence_excerpt": "The cover layer reduces glare and reflections for a comfortable viewing experience, and it protects the inner display from scratches and dents."
+    },
+    {
+      "id": "c11",
+      "text": "Apple tells owners not to remove the nano-texture cover layer.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.apple.com/en-us/149898"
+      ],
+      "evidence_excerpt": "The cover layer reduces glare and reflections for a comfortable viewing experience, and it protects the inner display from scratches and dents. Don't remove it."
+    },
+    {
+      "id": "c12",
+      "text": "If the nano-texture cover layer is damaged and needs replacing, Apple says to contact Apple or an Apple Authorized Service Provider (AASP).",
+      "type": "fact",
+      "source_urls": [
+        "https://support.apple.com/en-us/149898"
+      ],
+      "evidence_excerpt": "If the nano-texture cover layer is damaged and needs to be replaced, contact Apple or an Apple Authorized Service Provider (AASP) ."
+    },
+    {
+      "id": "c13",
+      "text": "Apple warns against applying a screen protector or film on the nano-texture cover layer, saying added thickness and stiffness could damage the inner display when the device is opened and closed.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.apple.com/en-us/149898"
+      ],
+      "evidence_excerpt": "Don't apply a screen protector or film on top of the nano-texture cover layer. The added thickness and stiffness could damage the inner display when you open and close your device."
+    },
+    {
+      "id": "c14",
+      "text": "Apple says the screen should be free of objects before the iPhone Duo is closed.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.apple.com/en-us/149898"
+      ],
+      "evidence_excerpt": "Always make sure that the screen is free of any objects before you close your iPhone Duo."
+    },
+    {
+      "id": "c15",
+      "text": "Apple says objects left on the screen include cleaning cloths, cards, debris and metal objects attracted by the magnets.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.apple.com/en-us/149898"
+      ],
+      "evidence_excerpt": "These objects include cleaning cloths, cards, and other debris, and metal objects that were attracted to the magnets in your iPhone Duo."
+    },
+    {
+      "id": "c16",
+      "text": "Apple warns against pressing the inner display with sharp objects or with fingernails and other objects with excessive force.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.apple.com/en-us/149898"
+      ],
+      "evidence_excerpt": "Don't press on the inner display with sharp objects, and don't press on the inner display with other objects, including your fingernails, with excessive force."
+    },
+    {
+      "id": "c17",
+      "text": "Apple says to open the iPhone Duo by pulling the halves apart as one would open a book, and not to apply force in any other direction.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.apple.com/en-us/149898"
+      ],
+      "evidence_excerpt": "Open your iPhone Duo by pulling the halves apart, as you would open a book. Apart from this motion, don't apply force in any other direction."
+    },
+    {
+      "id": "c18",
+      "text": "Apple says the phone can be opened up to the point where it lies flat, but not beyond, and without excessive force.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.apple.com/en-us/149898"
+      ],
+      "evidence_excerpt": "Open your iPhone Duo any amount up to the point where it will lie flat. Don't try to open it beyond this point, and don't use excessive force when opening or closing it."
+    },
+    {
+      "id": "c19",
+      "text": "Apple says not to stick fingernails, pins, SIM tools, toothpicks or cleaning tools into the gaps around the hinge.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.apple.com/en-us/149898"
+      ],
+      "evidence_excerpt": "Don't stick anything (like your fingernails, pins, SIM tools, toothpicks, or cleaning tools) into the gaps."
+    },
+    {
+      "id": "c20",
+      "text": "Apple says to keep the hinge and the folding region of the inner display free from sand and other particles.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.apple.com/en-us/149898"
+      ],
+      "evidence_excerpt": "Keep the hinge and the folding region of the inner display free from sand and other particles."
+    },
+    {
+      "id": "c21",
+      "text": "Apple advises avoiding a sandy pocket or bag and setting the open phone on a dirty surface.",
+      "type": "fact",
+      "source_urls": [
+        "https://support.apple.com/en-us/149898"
+      ],
+      "evidence_excerpt": "For example, avoid putting your device in a sandy pocket or bag, or setting your open iPhone Duo on a dirty surface."
+    },
+    {
+      "id": "c22",
+      "text": "In the U.S., Apple charges $49 to replace the nano-texture cover layer.",
+      "type": "number",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/23/screen-protectors-damage-iphone-duo-inner-display/"
+      ],
+      "evidence_excerpt": "In the U.S., Apple charges $49 to replace the layer, or $19 with AppleCare +."
+    },
+    {
+      "id": "c23",
+      "text": "With AppleCare+, replacing the nano-texture cover layer costs $19 in the U.S.",
+      "type": "number",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/23/screen-protectors-damage-iphone-duo-inner-display/"
+      ],
+      "evidence_excerpt": "In the U.S., Apple charges $49 to replace the layer, or $19 with AppleCare +."
+    },
+    {
+      "id": "c24",
+      "text": "The iPhone Duo launched in October.",
+      "type": "date",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/23/screen-protectors-damage-iphone-duo-inner-display/"
+      ],
+      "evidence_excerpt": "When the iPhone Duo launched in October, some owners reported cracks along the fold in the display."
+    },
+    {
+      "id": "c25",
+      "text": "Some iPhone Duo owners reported cracks along the fold in the display.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/23/screen-protectors-damage-iphone-duo-inner-display/"
+      ],
+      "evidence_excerpt": "When the iPhone Duo launched in October, some owners reported cracks along the fold in the display."
+    },
+    {
+      "id": "c26",
+      "text": "Apple told MacRumors it was aware of an issue affecting a \"small number\" of devices.",
+      "type": "quote",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/23/screen-protectors-damage-iphone-duo-inner-display/"
+      ],
+      "evidence_excerpt": "Apple told MacRumors at the time that it was aware of an issue affecting a \"small number\" of devices."
+    },
+    {
+      "id": "c27",
+      "text": "The new support document does not address the reports of cracks along the fold.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/23/screen-protectors-damage-iphone-duo-inner-display/"
+      ],
+      "evidence_excerpt": "The new document does not address those reports."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "explainer",
+      "context"
+    ],
+    "note": "Explains the technical terms (IP68, nano-texture layer, AASP) and sets the new care rules alongside the crack reports and the cover-layer replacement cost."
+  },
+  "cover_scene": "A foldable smartphone lying open on a clean white table beside a soft cloth, with sand and a sunny beach visible in the background.",
+  "generation": {
+    "provider": "deepseek",
+    "model": "deepseek-v4.1-flash-1214",
+    "generated_at": "2026-12-24T06:23:55+00:00"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  },
+  "commentary": {
+    "en": "The most telling part of Apple's guide is what it has to say out loud: open the phone like a book, don't poke the hinge, don't add a screen protector. Those are not cleaning tips so much as a map of where the design is fragile. The document sets expectations for owners, but it does not explain the cracks reported since launch, so the real test will be whether Apple treats them as user error or as a service matter.",
+    "it": "La parte più rivelatrice della guida Apple è ciò che deve dire a voce alta: aprire il telefono come un libro, non infilare nulla nella cerniera, non aggiungere una pellicola. Non sono consigli di pulizia, ma una mappa dei punti fragili del progetto. Il documento fissa le aspettative per chi possiede il telefono, però non spiega le crepe segnalate dall'arrivo sul mercato: la prova vera sarà se Apple le tratterà come errore dell'utente o come questione di assistenza."
+  }
+}
