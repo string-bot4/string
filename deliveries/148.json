@@ -1,0 +1,360 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-25-whatsapp-begins-rolling-hybrid-post-quantum",
+  "versions": {
+    "en": {
+      "title": "WhatsApp begins rolling out post-quantum encryption for one-to-one chats",
+      "summary": "Meta has begun adding hybrid post-quantum protection to WhatsApp's end-to-end encryption, starting with one-to-one messages on mobile and web. It is meant to protect chats recorded today from future quantum computers, though users cannot yet tell which conversations are covered.",
+      "body_markdown": "Meta has begun rolling out hybrid post-quantum protection for WhatsApp’s end-to-end encryption, starting with one-to-one messages on mobile and the web, to protect chats recorded today from computers that could decrypt them years from now. The company said its engineers had already protected the connection between WhatsApp and Meta’s messaging servers, and that the new step extends that protection to the message encryption itself. More parts of the service and more platforms are to follow in the first half of 2027.\n\nWhatsApp is a messaging app owned by Meta and used by more than three billion people every month. Its messages are encrypted end-to-end by default, meaning only the people in a conversation can read them. The new layer does not replace that encryption. It combines the existing classical algorithms with newer post-quantum ones, so a message stays protected if one of the two is broken. The risk is known as “store now, decrypt later”: an attacker collects encrypted traffic today and tries to read it once a sufficiently powerful quantum computer exists. Quantum computers of that kind do not exist yet, but data recorded now cannot be protected retroactively.\n\nMeta has not said how many chats have the upgrade or which design the WhatsApp rollout itself uses. Its broader migration relies on algorithms standardised by the US National Institute of Standards and Technology: ML-KEM for establishing encryption keys and ML-DSA for digital signatures.\n\nWABetaInfo, a site that tracks WhatsApp’s test builds, says the protection is rolling out gradually on Android, iOS and the web to some users, and that users do not need to turn on a new option. The site also reports that it is slowly reaching messages in certain group chats and that it will come to calls in the coming months.\n\nThere is no visible sign that a conversation is covered. The Hacker News reports that the announcement lists no app version and gives no way to tell whether a particular conversation has the upgrade. WABetaInfo, which had found an atom-shaped icon in a beta build, says WhatsApp is rolling out the protection without it. A recent app update therefore does not prove that the new layer is active.\n\nMeta is moving faster because recent AI-assisted cryptanalysis has reduced the estimated security margins of current encryption standards, though the company says this does not mean such strategies can currently break encryption. It plans to complete its planned mitigations by the end of 2027, starting with critical systems and products. It also says authentication needs immediate work: certificates, credentials and software signatures must be upgraded alongside encryption, because a hybrid encrypted connection can still rely on a classical-only certificate.\n\nWhatsApp is not the first messenger to make this move. Signal began rolling out its quantum-resistant PQXDH upgrade in September 2023, and Apple added the PQ3 protocol to iMessage in February 2024. Microsoft set the same end-of-2027 deadline for its critical products last week, moving it up from 2029.",
+      "tags": [
+        "WhatsApp",
+        "Meta",
+        "encryption",
+        "post-quantum cryptography",
+        "cybersecurity"
+      ]
+    },
+    "it": {
+      "title": "WhatsApp avvia il rollout della crittografia post-quantistica per le chat uno a uno",
+      "summary": "Meta ha iniziato il rollout di una protezione ibrida post-quantistica per la crittografia end-to-end di WhatsApp, partendo dai messaggi uno a uno su mobile e web. Protegge le chat registrate oggi da futuri computer quantistici, ma non si può sapere quali siano coperte.",
+      "body_markdown": "Meta ha iniziato il rollout di una protezione ibrida post-quantistica per la crittografia end-to-end di WhatsApp, partendo dai messaggi uno a uno su mobile e web, per proteggere le chat registrate oggi da computer che potrebbero decifrarle tra anni. L’azienda ha detto che i suoi ingegneri avevano già protetto la connessione tra WhatsApp e i server di messaggistica di Meta, e che il nuovo passo estende quella protezione alla crittografia dei messaggi stessi. Altri servizi e altre piattaforme arriveranno nella prima metà del 2027.\n\nWhatsApp è l’app di messaggistica di Meta, usata da più di tre miliardi di persone ogni mese. I suoi messaggi sono crittografati end-to-end per impostazione predefinita: solo le persone in una conversazione possono leggerli. Il nuovo livello non sostituisce quella crittografia. Combina gli algoritmi classici già usati con algoritmi post-quantistici più recenti, così un messaggio resta protetto se uno dei due viene violato. Il rischio si chiama “store now, decrypt later”, cioè raccogliere adesso e decifrare dopo: un attaccante colleziona oggi il traffico cifrato e prova a leggerlo quando esisterà un computer quantistico abbastanza potente. Computer quantistici di quel tipo non esistono ancora, ma i dati registrati ora non possono essere protetti in seguito.\n\nMeta non ha detto quanti utenti abbiano già l’aggiornamento né quale progetto usi il rollout di WhatsApp. La migrazione più ampia si basa su algoritmi standardizzati dal National Institute of Standards and Technology statunitense: ML-KEM per stabilire le chiavi di cifratura e ML-DSA per le firme digitali.\n\nWABetaInfo, un sito che segue le versioni di prova di WhatsApp, dice che la protezione sta arrivando gradualmente su Android, iOS e web ad alcuni utenti, e che non serve attivare una nuova opzione. Il sito riporta anche che sta raggiungendo lentamente i messaggi di alcuni gruppi e che arriverà alle chiamate nei prossimi mesi.\n\nNon c’è un segno visibile che una conversazione sia coperta. The Hacker News scrive che l’annuncio non indica una versione dell’app e non offre alcun modo per capire se una conversazione specifica abbia l’aggiornamento. WABetaInfo, che aveva trovato un’icona a forma di atomo in una versione beta, dice che WhatsApp sta distribuendo la protezione senza quell’icona. Un aggiornamento recente dell’app non dimostra quindi che il nuovo livello sia attivo.\n\nMeta accelera perché recenti analisi crittografiche assistite dall’intelligenza artificiale hanno ridotto i margini di sicurezza stimati degli standard di cifratura attuali, anche se l’azienda dice che questo non significa che tali strategie possano oggi rompere la cifratura. Prevede di completare le misure pianificate entro la fine del 2027, partendo dai sistemi e dai prodotti critici. Dice anche che l’autenticazione richiede lavoro immediato: certificati, credenziali e firme del software vanno aggiornati insieme alla cifratura, perché una connessione cifrata in modo ibrido può ancora affidarsi a un certificato solo classico.\n\nWhatsApp non è il primo servizio di messaggistica a muoversi. Signal ha iniziato a distribuire l’aggiornamento quantistico PQXDH a settembre 2023, e Apple ha aggiunto il protocollo PQ3 a iMessage a febbraio 2024. Microsoft ha fissato la stessa scadenza di fine 2027 per i prodotti critici la settimana scorsa, anticipandola dal 2029.",
+      "tags": [
+        "WhatsApp",
+        "Meta",
+        "crittografia",
+        "crittografia post-quantistica",
+        "cybersecurity"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+      "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
+      "publisher": "Meta",
+      "role": "primary",
+      "archive_url": "https://web.archive.org/web/20261225140629/https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/"
+    },
+    {
+      "url": "https://wabetainfo.com/whatsapp-is-rolling-out-post-quantum-encryption-for-messages/",
+      "title": "WhatsApp is rolling out post-quantum encryption for messages",
+      "publisher": "WABetaInfo",
+      "role": "supporting"
+    },
+    {
+      "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+      "publisher": "The Hacker News",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261224012844/https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/24/whatsapp-rolls-out-quantum-resistant-encryption/",
+      "title": "WhatsApp Rolls Out Quantum-Resistant Encryption",
+      "publisher": "MacRumors",
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20261224152832/https://www.macrumors.com/2026/12/24/whatsapp-rolls-out-quantum-resistant-encryption/"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Meta has begun rolling out hybrid post-quantum protection in WhatsApp's end-to-end encryption.",
+      "type": "fact",
+      "source_urls": [
+        "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/"
+      ],
+      "evidence_excerpt": "We’ve also begun rolling out hybrid post-quantum protection in WhatsApp’s end-to-end encryption"
+    },
+    {
+      "id": "c2",
+      "text": "The rollout starts with one-to-one messages on mobile and web.",
+      "type": "fact",
+      "source_urls": [
+        "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/"
+      ],
+      "evidence_excerpt": "starting with one-to-one messages on mobile and web"
+    },
+    {
+      "id": "c3",
+      "text": "More surfaces and platforms are to follow in the first half of 2027.",
+      "type": "date",
+      "source_urls": [
+        "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/"
+      ],
+      "evidence_excerpt": "with more surfaces and platforms to follow in the first half of 2027"
+    },
+    {
+      "id": "c4",
+      "text": "The connection between Meta's apps and its messaging servers on WhatsApp already uses hybrid post-quantum protection at the transport layer.",
+      "type": "fact",
+      "source_urls": [
+        "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/"
+      ],
+      "evidence_excerpt": "the connection between our apps and our messaging servers on WhatsApp already uses hybrid post-quantum protection at the transport layer"
+    },
+    {
+      "id": "c5",
+      "text": "WhatsApp is used by more than three billion people every month.",
+      "type": "number",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html"
+      ],
+      "evidence_excerpt": "More than 3 billion people use WhatsApp every month, a user milestone Mark Zuckerberg reported on Meta's first-quarter 2025 earnings call."
+    },
+    {
+      "id": "c6",
+      "text": "WhatsApp chats are encrypted end-to-end by default, so only the people in a conversation can read them.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html"
+      ],
+      "evidence_excerpt": "Those chats are encrypted end-to-end by default, so only the people in a conversation can read them."
+    },
+    {
+      "id": "c7",
+      "text": "WhatsApp uses a hybrid protection that combines classical and post-quantum algorithms.",
+      "type": "fact",
+      "source_urls": [
+        "https://wabetainfo.com/whatsapp-is-rolling-out-post-quantum-encryption-for-messages/"
+      ],
+      "evidence_excerpt": "WhatsApp uses a hybrid protection that combines classical and post-quantum algorithms."
+    },
+    {
+      "id": "c8",
+      "text": "If one of the two algorithms fails, WhatsApp can still protect messages using the other one.",
+      "type": "fact",
+      "source_urls": [
+        "https://wabetainfo.com/whatsapp-is-rolling-out-post-quantum-encryption-for-messages/"
+      ],
+      "evidence_excerpt": "If one of these algorithms fails, WhatsApp can still protect messages using the other one."
+    },
+    {
+      "id": "c9",
+      "text": "In a store now, decrypt later attack, an attacker can collect encrypted traffic today and try to decrypt it later.",
+      "type": "fact",
+      "source_urls": [
+        "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/"
+      ],
+      "evidence_excerpt": "an attacker can collect encrypted traffic today and try to decrypt it later, in an attack known as a store now, decrypt later (SNDL) attack."
+    },
+    {
+      "id": "c10",
+      "text": "Meta has not said how many chats have the upgrade.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html"
+      ],
+      "evidence_excerpt": "The announcement does not say how many chats have the upgrade so far."
+    },
+    {
+      "id": "c11",
+      "text": "The update does not say which design the WhatsApp rollout itself uses.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html"
+      ],
+      "evidence_excerpt": "though the update does not say which design the WhatsApp rollout itself uses"
+    },
+    {
+      "id": "c12",
+      "text": "Meta's migration uses NIST-standardized post-quantum cryptography through reviewed hybrid implementations.",
+      "type": "fact",
+      "source_urls": [
+        "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/"
+      ],
+      "evidence_excerpt": "Our migration direction remains the same: to use NIST-standardized PQC through reviewed hybrid implementations."
+    },
+    {
+      "id": "c13",
+      "text": "ML-KEM helps establish encryption keys.",
+      "type": "fact",
+      "source_urls": [
+        "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/"
+      ],
+      "evidence_excerpt": "ML-KEM helps establish encryption keys; ML-DSA provides digital signatures."
+    },
+    {
+      "id": "c14",
+      "text": "ML-DSA provides digital signatures.",
+      "type": "fact",
+      "source_urls": [
+        "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/"
+      ],
+      "evidence_excerpt": "ML-KEM helps establish encryption keys; ML-DSA provides digital signatures."
+    },
+    {
+      "id": "c15",
+      "text": "WhatsApp is gradually introducing post-quantum encryption on Android, iOS and Web.",
+      "type": "fact",
+      "source_urls": [
+        "https://wabetainfo.com/whatsapp-is-rolling-out-post-quantum-encryption-for-messages/"
+      ],
+      "evidence_excerpt": "WhatsApp is gradually introducing post-quantum encryption on Android, iOS, and Web."
+    },
+    {
+      "id": "c16",
+      "text": "The protection is available to some users.",
+      "type": "fact",
+      "source_urls": [
+        "https://wabetainfo.com/whatsapp-is-rolling-out-post-quantum-encryption-for-messages/"
+      ],
+      "evidence_excerpt": "This protection is available to some users."
+    },
+    {
+      "id": "c17",
+      "text": "Users do not need to enable new options to apply the new layer of security.",
+      "type": "fact",
+      "source_urls": [
+        "https://wabetainfo.com/whatsapp-is-rolling-out-post-quantum-encryption-for-messages/"
+      ],
+      "evidence_excerpt": "Users do not need to enable new options to apply this new layer of security."
+    },
+    {
+      "id": "c18",
+      "text": "WhatsApp is slowly bringing the same protection to messages in certain group chats.",
+      "type": "fact",
+      "source_urls": [
+        "https://wabetainfo.com/whatsapp-is-rolling-out-post-quantum-encryption-for-messages/"
+      ],
+      "evidence_excerpt": "WhatsApp is slowly bringing the same protection to messages users share in certain group chats."
+    },
+    {
+      "id": "c19",
+      "text": "WABetaInfo says WhatsApp will introduce post-quantum encryption to calls over the coming months.",
+      "type": "date",
+      "source_urls": [
+        "https://wabetainfo.com/whatsapp-is-rolling-out-post-quantum-encryption-for-messages/"
+      ],
+      "evidence_excerpt": "we can confirm that WhatsApp will also introduce post-quantum encryption to calls over the coming months."
+    },
+    {
+      "id": "c20",
+      "text": "The announcement lists no app version that includes the change on Android, iOS or the web.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html"
+      ],
+      "evidence_excerpt": "The announcement lists no app version that includes the change on Android, iOS, or the web"
+    },
+    {
+      "id": "c21",
+      "text": "The announcement gives no way to tell whether a particular conversation is covered.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html"
+      ],
+      "evidence_excerpt": "It also gives no way to tell whether a particular conversation is covered."
+    },
+    {
+      "id": "c22",
+      "text": "WABetaInfo says WhatsApp is rolling out post-quantum encryption without the atom-shaped icon.",
+      "type": "fact",
+      "source_urls": [
+        "https://wabetainfo.com/whatsapp-is-rolling-out-post-quantum-encryption-for-messages/"
+      ],
+      "evidence_excerpt": "WhatsApp is rolling out post-quantum encryption, but without this icon."
+    },
+    {
+      "id": "c23",
+      "text": "Recent AI-assisted cryptanalysis has made progress on the estimated security margins of current encryption standards.",
+      "type": "fact",
+      "source_urls": [
+        "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/"
+      ],
+      "evidence_excerpt": "Recent AI-assisted cryptanalysis has made progress on the estimated security margins of current encryption standards"
+    },
+    {
+      "id": "c24",
+      "text": "Meta says this does not mean such strategies can currently break encryption.",
+      "type": "fact",
+      "source_urls": [
+        "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/"
+      ],
+      "evidence_excerpt": "While this doesn’t mean such strategies can currently break encryption"
+    },
+    {
+      "id": "c25",
+      "text": "Meta plans to complete its planned mitigations by the end of 2027.",
+      "type": "date",
+      "source_urls": [
+        "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/"
+      ],
+      "evidence_excerpt": "We plan to complete our planned mitigations by the end of 2027, focusing on critical systems and products immediately."
+    },
+    {
+      "id": "c26",
+      "text": "Meta says authentication needs immediate work as well.",
+      "type": "fact",
+      "source_urls": [
+        "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/"
+      ],
+      "evidence_excerpt": "The recent developments indicate that authentication needs immediate work as well."
+    },
+    {
+      "id": "c27",
+      "text": "A hybrid encrypted connection can still rely on a classical-only certificate.",
+      "type": "fact",
+      "source_urls": [
+        "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/"
+      ],
+      "evidence_excerpt": "A hybrid encrypted connection can still rely on a classical-only certificate."
+    },
+    {
+      "id": "c28",
+      "text": "Signal began rolling out its quantum-resistant PQXDH upgrade in September 2023.",
+      "type": "date",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html"
+      ],
+      "evidence_excerpt": "Signal began rolling out its quantum-resistant PQXDH upgrade in September 2023"
+    },
+    {
+      "id": "c29",
+      "text": "Apple added the PQ3 protocol to iMessage in February 2024.",
+      "type": "date",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html"
+      ],
+      "evidence_excerpt": "Apple added the PQ3 protocol to iMessage in February 2024"
+    },
+    {
+      "id": "c30",
+      "text": "Microsoft set the same end-of-2027 deadline for shifting critical products and services to hybrid cryptography, moving up from 2029.",
+      "type": "date",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html"
+      ],
+      "evidence_excerpt": "Microsoft set the same end-of-2027 deadline for itself last week, moving up its target for shifting critical products and services to hybrid cryptography from 2029."
+    },
+    {
+      "id": "c31",
+      "text": "Meta said the rollout began on Monday, and WABetaInfo reports that the protection has started to reach some users.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/24/whatsapp-rolls-out-quantum-resistant-encryption/"
+      ],
+      "evidence_excerpt": "Parent company Meta said the rollout began on Monday, and WABetaInfo now reports that the protection has started to reach some users."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "context",
+      "explainer"
+    ],
+    "note": "The article explains hybrid post-quantum encryption and store-now-decrypt-later attacks in plain terms, and puts the WhatsApp rollout in the context of earlier moves by Signal, Apple and Microsoft."
+  },
+  "cover_scene": "A smartphone on a dark wooden desk beside a glowing padlock-shaped light, with a cryostat-like quantum computer in a laboratory far behind it.",
+  "generation": {
+    "provider": "deepseek",
+    "model": "deepseek-v4.1-flash-1214",
+    "generated_at": "2026-12-25T14:06:24+00:00"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  },
+  "commentary": {
+    "en": "The encryption is the easy part to announce; the harder part is proving it is there. Meta says the protection is rolling out, but it gives users no switch, no version number and no chat-level indicator to check. That makes the rollout a claim taken on trust rather than something a careful user can verify. The next test is whether Meta publishes clearer coverage data, or leaves billions of people to assume the upgrade arrived.",
+    "it": "La crittografia è la parte facile da annunciare; quella difficile è dimostrare che c’è davvero. Meta dice che la protezione sta arrivando, ma non offre agli utenti un interruttore, un numero di versione o un indicatore nella chat per verificarla. Così il rollout resta una promessa da credere sulla fiducia, non una cosa che un utente attento possa controllare. La prossima prova sarà vedere se Meta pubblicherà dati più chiari sulla copertura o lascerà miliardi di persone supporre che l’aggiornamento sia arrivato."
+  }
+}
