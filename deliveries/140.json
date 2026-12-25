@@ -1,0 +1,469 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-25-microsoft-warns-unpatched-smb-flaw-defeats",
+  "versions": {
+    "en": {
+      "title": "Microsoft warns of unpatched SMB flaw that defeats signing in Windows 11 and Windows Server",
+      "summary": "Microsoft says an unpatched flaw in SMB signing lets an attacker on the network path forge traffic and read, change or delete files a signed-in user can access. It offers three temporary workarounds while an update is developed.",
+      "body_markdown": "Microsoft has warned that Windows 11 and Windows Server contain an unpatched flaw in SMB (Server Message Block), the protocol Windows uses to share files over a network. An attacker who can intercept traffic on a session that negotiated AES-GMAC signing can forge validly signed requests and responses, and then read, modify or delete any files the signed-in user can access. No account on the server is needed. The flaw, tracked as CVE-2026-126983, is a high-severity SMB 3.1.1 vulnerability that stems from nonce reuse. It matters because SMB signing is the check meant to stop exactly this kind of tampering: with mandatory signing on, the attacker can still change file-sharing traffic.\n\nAES-GMAC is one of the signing algorithms SMB 3.1.1 can negotiate. It builds each signature around a nonce, a value intended to be used once. The nonce is derived from the SMB message ID. Message IDs are unique within one connection, but a session can be bound to additional connections through SMB Multichannel, the feature that lets one session use several network connections. The binding keeps the session's existing signing key while the new connection starts again with low message IDs. The same nonce is therefore used twice with the same key. Two signatures sharing a key and a nonce let an interceptor recover enough key material to forge valid signatures for the rest of the session, so mandatory signing no longer protects it. Systems that do not negotiate AES-GMAC are not exposed.\n\nSamba, the open-source project that maintains SMB software for Linux servers and storage appliances, reported the flaw to Microsoft and issued fixed releases 4.25.3, 4.24.10 and 4.23.14 in early December. It says the problem is in the SMB 3.1.1 protocol itself. In its [technical advisory](https://www.samba.org/samba/security/CVE-2026-126983.html), the project writes that the nonce reuse on session binds is a problem of the protocol as specified in [MS-SMB2], so other implementations, including Windows, are affected as well. The flaw is present in every Samba release from 4.15.0 up to those fixes. Samba's fix removes AES-GMAC entirely and falls back to AES-CMAC, an alternative signing algorithm that does not depend on a nonce.\n\nMicrosoft's advisory, as detailed by [The Hacker News](https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html), lists five Windows 11 releases, versions 23H2 through 26H2, and Windows Server 2022 and 2025, including Server Core installations, as affected. It is rated 7.4 on the CVSS scale (Common Vulnerability Scoring System, a standard severity score) and classed as spoofing. When it published the advisory, the company said the flaw had been publicly disclosed but had not been exploited. Microsoft is developing a security update, but gives no release date. Several editions require SMB signing by default: Windows 11 24H2 Enterprise, Pro and Education enforce it for inbound and outbound connections, and Windows Server 2025 requires it for outbound connections. Traffic under enforced SMB encryption stays protected against forgery, Microsoft says.\n\n[Infrastructure Intel](https://infrastructureintel.io/posts/signing-was-on-the-signature-still-forged-smb-aes-gmac/), which read the Windows advisory, reports that Microsoft published advisory ADV260003 on 23 December. Until a patch arrives, the advisory lists three temporary options. The first is to require SMB encryption; it is the only option the company supports for systems that run SMB over RDMA (Remote Direct Memory Access, a way to move data directly between memory on different systems). The second is to remove AES-GMAC from the signing algorithm order, so connections negotiate AES-CMAC instead. The third is to disable SMB Multichannel. Each mitigation trades some performance or functionality for protection.\n\nOn RDMA systems, using any signing algorithm other than AES-GMAC can crash Windows with a stop error (Bug Check 0x27), and disabling SMB Multichannel is not an option either because SMB Direct, the feature that carries SMB over RDMA, needs Multichannel to work. Microsoft also says that restricting SMB traffic on TCP port 445 to trusted network segments reduces exposure but does not eliminate the vulnerability. The company says to install the security update when it is released and then review whether each mitigation should remain in place.",
+      "tags": [
+        "Microsoft",
+        "Windows 11",
+        "Windows Server",
+        "SMB",
+        "CVE-2026-126983",
+        "AES-GMAC",
+        "Samba",
+        "security"
+      ]
+    },
+    "it": {
+      "title": "Microsoft avverte: falla SMB non corretta aggira la firma su Windows 11 e Windows Server",
+      "summary": "Secondo Microsoft, una falla non corretta nella firma SMB consente a un attaccante sul percorso di rete di forgiare traffico e leggere, modificare o cancellare file accessibili all'utente connesso. L'azienda offre tre misure temporanee in attesa di un aggiornamento.",
+      "body_markdown": "Microsoft ha avvertito che Windows 11 e Windows Server presentano una vulnerabilità non ancora corretta in SMB (Server Message Block), il protocollo usato da Windows per condividere file in rete. Un attaccante che riesce a intercettare il traffico di una sessione che ha negoziato la firma AES-GMAC può forgiare richieste e risposte con una firma valida e poi leggere, modificare o cancellare qualsiasi file a cui l'utente connesso ha accesso. Non serve un account sul server. Il difetto, identificato come CVE-2026-126983, è una vulnerabilità di gravità alta in SMB 3.1.1 dovuta al riutilizzo di un nonce. Conta perché la firma SMB, il controllo crittografico che dovrebbe dimostrare che il traffico non è stato alterato, è proprio la protezione pensata per impedire manomissioni del genere: anche con la firma obbligatoria attiva, l'attaccante può cambiare il traffico di condivisione file.\n\nAES-GMAC è uno degli algoritmi di firma che SMB 3.1.1 può negoziare. Ogni firma si basa su un nonce, un valore che va usato una sola volta. Il nonce deriva dall'ID del messaggio SMB. Gli ID sono unici all'interno di una connessione, ma una sessione può essere collegata a connessioni aggiuntive tramite SMB Multichannel, la funzione che consente a una sessione di usare più connessioni di rete. In quel caso il collegamento mantiene la chiave di firma già usata dalla sessione, mentre la nuova connessione riparte da ID di messaggio bassi. Lo stesso nonce viene così usato due volte con la stessa chiave. Due firme che condividono chiave e nonce permettono a chi intercetta il traffico di recuperare materiale sufficiente per forgiare firme valide per il resto della sessione: la firma obbligatoria non protegge più. I sistemi che non negoziano AES-GMAC non sono esposti.\n\nIl progetto open source Samba, che mantiene il software SMB per server Linux e apparati di storage, ha segnalato il difetto a Microsoft e ha pubblicato le versioni corrette 4.25.3, 4.24.10 e 4.23.14 all'inizio di dicembre. Secondo il progetto, il problema è nel protocollo SMB 3.1.1 stesso. Nel suo [avviso tecnico](https://www.samba.org/samba/security/CVE-2026-126983.html), Samba scrive che il riutilizzo del nonce nei collegamenti di sessione è un problema del protocollo specificato in [MS-SMB2] e che anche altre implementazioni, Windows compreso, sono interessate. Il difetto è presente in ogni versione di Samba dalla 4.15.0 fino a quelle correzioni. La patch di Samba elimina del tutto AES-GMAC e ripiega su AES-CMAC, un algoritmo di firma alternativo che non dipende da un nonce.\n\nL'avviso di Microsoft, ripreso da [The Hacker News](https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html), elenca cinque versioni di Windows 11, dalla 23H2 alla 26H2, e Windows Server 2022 e 2025, comprese le installazioni Server Core, tra i sistemi interessati. Il difetto è valutato 7,4 nella scala CVSS (Common Vulnerability Scoring System, un punteggio standard di gravità) ed è classificato come spoofing, cioè falsificazione dell'identità o del traffico. Quando ha pubblicato l'avviso, l'azienda ha detto che il difetto era stato divulgato pubblicamente ma non sfruttato. Microsoft sta sviluppando un aggiornamento di sicurezza, ma non indica una data di rilascio. Diverse edizioni richiedono la firma SMB per impostazione predefinita: Windows 11 24H2 Enterprise, Pro ed Education la impongono per le connessioni in entrata e in uscita, e Windows Server 2025 la richiede per le connessioni in uscita. Il traffico coperto dalla crittografia SMB obbligatoria resta protetto dalle firme false, secondo Microsoft.\n\n[Infrastructure Intel](https://infrastructureintel.io/posts/signing-was-on-the-signature-still-forged-smb-aes-gmac/), che ha letto l'avviso di Windows, riporta che Microsoft ha pubblicato l'avviso ADV260003 il 23 dicembre. In attesa di una patch, l'avviso elenca tre opzioni temporanee. La prima è richiedere la crittografia SMB; è l'unica opzione che l'azienda indica per i sistemi che usano SMB su RDMA (Remote Direct Memory Access, tecnologia che sposta dati direttamente tra la memoria di sistemi diversi). La seconda è togliere AES-GMAC dall'ordine degli algoritmi di firma, così che le connessioni negozino AES-CMAC. La terza è disattivare SMB Multichannel. Ogni misura comporta compromessi di prestazioni o funzionalità in cambio di protezione.\n\nSui sistemi RDMA, usare un algoritmo di firma diverso da AES-GMAC può mandare Windows in crash con un stop error (Bug Check 0x27); disattivare SMB Multichannel non è un'opzione nemmeno lì, perché SMB Direct, la funzione che porta SMB su RDMA, ha bisogno di Multichannel per funzionare. Microsoft aggiunge che limitare il traffico SMB sulla porta TCP 445 a segmenti di rete fidati riduce l'esposizione ma non elimina la vulnerabilità. L'azienda indica di installare l'aggiornamento di sicurezza quando sarà disponibile e di verificare poi se mantenere le misure temporanee.",
+      "tags": [
+        "Microsoft",
+        "Windows 11",
+        "Windows Server",
+        "SMB",
+        "CVE-2026-126983",
+        "AES-GMAC",
+        "Samba",
+        "sicurezza"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.samba.org/samba/security/CVE-2026-126983.html",
+      "title": "CVE-2026-126983: AES-128-GMAC signing reuses nonces on SMB3 session binds (multichannel) and in signed SESSION_SETUP error responses",
+      "publisher": "Samba Team",
+      "role": "primary",
+      "accessed_at": "2026-12-25T07:45:16+00:00",
+      "archive_url": "https://web.archive.org/web/20261222195523/https://www.samba.org/samba/security/CVE-2026-126983.html"
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "publisher": "BleepingComputer",
+      "role": "supporting",
+      "accessed_at": "2026-12-25T07:45:16+00:00",
+      "archive_url": "https://web.archive.org/web/20261224181423/https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+    },
+    {
+      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "publisher": "The Hacker News",
+      "role": "primary",
+      "accessed_at": "2026-12-25T07:45:16+00:00",
+      "archive_url": "https://web.archive.org/web/20261224201732/https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+    },
+    {
+      "url": "https://infrastructureintel.io/posts/signing-was-on-the-signature-still-forged-smb-aes-gmac/",
+      "title": "Signing Was On. The Signature Still Forged.",
+      "publisher": "Infrastructure Intel",
+      "role": "supporting",
+      "accessed_at": "2026-12-25T07:45:16+00:00"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Microsoft warned customers about an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+      ],
+      "evidence_excerpt": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol"
+    },
+    {
+      "id": "c2",
+      "text": "The flaw is tracked as CVE-2026-126983.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.samba.org/samba/security/CVE-2026-126983.html",
+        "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+        "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+      ],
+      "evidence_excerpt": "CVE ID#: CVE-2026-126983"
+    },
+    {
+      "id": "c3",
+      "text": "The flaw is a high-severity vulnerability in SMB 3.1.1.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+      ],
+      "evidence_excerpt": "this high-severity SMB 3.1.1 vulnerability"
+    },
+    {
+      "id": "c4",
+      "text": "The weakness is nonce reuse.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+        "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+      ],
+      "evidence_excerpt": "stems from a nonce-reuse weakness"
+    },
+    {
+      "id": "c5",
+      "text": "An attacker who can intercept traffic on a session that negotiated AES-GMAC signing can forge validly signed SMB requests and responses.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+        "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+      ],
+      "evidence_excerpt": "An attacker who can intercept a victim's SMB traffic, on a session that negotiated the AES-GMAC signing algorithm, could forge validly signed SMB requests and responses for that session"
+    },
+    {
+      "id": "c6",
+      "text": "The attacker could read, modify or delete any files the signed-in user can access.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+        "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+      ],
+      "evidence_excerpt": "The attacker could then read, modify or delete any files the signed-in user can access."
+    },
+    {
+      "id": "c7",
+      "text": "No account on the server is required.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+        "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+      ],
+      "evidence_excerpt": "No account on the server is required."
+    },
+    {
+      "id": "c8",
+      "text": "Systems that do not negotiate AES-GMAC signing are not exposed.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+        "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+      ],
+      "evidence_excerpt": "Systems that do not negotiate AES-GMAC signing are not exposed to this issue."
+    },
+    {
+      "id": "c9",
+      "text": "Microsoft is developing a security update.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+      ],
+      "evidence_excerpt": "Microsoft is developing a security update"
+    },
+    {
+      "id": "c10",
+      "text": "Microsoft's advisory gives no release date so far.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+      ],
+      "evidence_excerpt": "It gives no release date so far."
+    },
+    {
+      "id": "c11",
+      "text": "The advisory lists five Windows 11 releases, versions 23H2 through 26H2, as affected.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+      ],
+      "evidence_excerpt": "five Windows 11 releases, versions 23H2 through 26H2"
+    },
+    {
+      "id": "c12",
+      "text": "Windows Server 2022 and Windows Server 2025, including Server Core installations, are listed as affected.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+      ],
+      "evidence_excerpt": "Windows Server 2022 and 2025, including Server Core installations, as affected"
+    },
+    {
+      "id": "c13",
+      "text": "The Samba security team reported the flaw to Microsoft.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+      ],
+      "evidence_excerpt": "The Samba security team, which reported the CVE-2026-126983 flaw to Microsoft"
+    },
+    {
+      "id": "c14",
+      "text": "Samba issued the fixed releases 4.25.3, 4.24.10 and 4.23.14 to correct the flaw.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.samba.org/samba/security/CVE-2026-126983.html",
+        "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+        "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+      ],
+      "evidence_excerpt": "Samba 4.25.3, 4.24.10 and 4.23.14 have been issued as security releases to correct the defect."
+    },
+    {
+      "id": "c15",
+      "text": "Samba said the nonce reuse on session binds is a problem of the protocol as specified in [MS-SMB2], so other implementations, including Windows, are affected.",
+      "type": "quote",
+      "source_urls": [
+        "https://www.samba.org/samba/security/CVE-2026-126983.html"
+      ],
+      "evidence_excerpt": "The nonce reuse on session binds is a problem of the protocol as specified in [MS-SMB2], so other implementations, including Windows, are affected as well."
+    },
+    {
+      "id": "c16",
+      "text": "The flaw is present in every Samba release from 4.15.0 up to those fixes.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+        "https://www.samba.org/samba/security/CVE-2026-126983.html"
+      ],
+      "evidence_excerpt": "the flaw is present in every release from 4.15.0 up to those fixes."
+    },
+    {
+      "id": "c17",
+      "text": "Microsoft scores the flaw 7.4.",
+      "type": "number",
+      "source_urls": [
+        "https://infrastructureintel.io/posts/signing-was-on-the-signature-still-forged-smb-aes-gmac/",
+        "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+      ],
+      "evidence_excerpt": "Microsoft rates it Important, calls the impact spoofing and scores it 7.4."
+    },
+    {
+      "id": "c18",
+      "text": "Microsoft said the flaw had been publicly disclosed but had not been exploited when it published the advisory.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+      ],
+      "evidence_excerpt": "the company said the flaw had been publicly disclosed but had not been exploited"
+    },
+    {
+      "id": "c19",
+      "text": "The nonce is derived from the SMB message ID.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.samba.org/samba/security/CVE-2026-126983.html",
+        "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+      ],
+      "evidence_excerpt": "the nonce of the signature is derived from the MessageId of the SMB2 PDU"
+    },
+    {
+      "id": "c20",
+      "text": "Message IDs reset when a session is bound to an additional connection via SMB Multichannel.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+      ],
+      "evidence_excerpt": "message IDs reset when a session is bound to an additional connection via SMB Multichannel"
+    },
+    {
+      "id": "c21",
+      "text": "The binding retains the session's existing signing key.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+      ],
+      "evidence_excerpt": "while the binding retains the session's existing signing key"
+    },
+    {
+      "id": "c22",
+      "text": "The same nonce is then used twice with the same key.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+      ],
+      "evidence_excerpt": "The same nonce is then used twice with the same key."
+    },
+    {
+      "id": "c23",
+      "text": "Two signatures sharing a key and a nonce let an interceptor recover enough key material to forge valid signatures for the rest of the session.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+      ],
+      "evidence_excerpt": "Two signatures that share a key and a nonce let an interceptor recover enough key material to forge valid signatures for the rest of the session"
+    },
+    {
+      "id": "c24",
+      "text": "Mandatory signing no longer protects the session.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.samba.org/samba/security/CVE-2026-126983.html"
+      ],
+      "evidence_excerpt": "Mandatory SMB signing then no longer protects the session"
+    },
+    {
+      "id": "c25",
+      "text": "Windows 11 24H2 Enterprise, Pro and Education enforce SMB signing by default for inbound and outbound connections.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+      ],
+      "evidence_excerpt": "Windows 11 24H2 Enterprise, Pro, and Education enforce it for both inbound and outbound connections"
+    },
+    {
+      "id": "c26",
+      "text": "Windows Server 2025 requires SMB signing by default for outbound connections.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+      ],
+      "evidence_excerpt": "Windows Server 2025 requires it for outbound connections"
+    },
+    {
+      "id": "c27",
+      "text": "Traffic under enforced SMB encryption stays protected against forgery, Microsoft says.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+      ],
+      "evidence_excerpt": "Traffic under enforced SMB encryption stays protected against forgery, the company says."
+    },
+    {
+      "id": "c28",
+      "text": "Samba's fix removes AES-GMAC entirely.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+        "https://www.samba.org/samba/security/CVE-2026-126983.html"
+      ],
+      "evidence_excerpt": "The project's fix removes AES-GMAC entirely"
+    },
+    {
+      "id": "c29",
+      "text": "Samba's fix falls back to AES-CMAC by default.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+        "https://www.samba.org/samba/security/CVE-2026-126983.html"
+      ],
+      "evidence_excerpt": "and falls back to AES-CMAC by default."
+    },
+    {
+      "id": "c30",
+      "text": "Microsoft's advisory lists three temporary options for administrators.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+      ],
+      "evidence_excerpt": "which lists three temporary options for administrators."
+    },
+    {
+      "id": "c31",
+      "text": "Microsoft published advisory ADV260003 on 23 December.",
+      "type": "date",
+      "source_urls": [
+        "https://infrastructureintel.io/posts/signing-was-on-the-signature-still-forged-smb-aes-gmac/"
+      ],
+      "evidence_excerpt": "On December 23 Microsoft published advisory ADV260003"
+    },
+    {
+      "id": "c32",
+      "text": "Systems that run SMB over RDMA should use only Option 1, requiring SMB encryption.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+        "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+      ],
+      "evidence_excerpt": "Systems that run SMB over RDMA should use only one of them: requiring SMB encryption."
+    },
+    {
+      "id": "c33",
+      "text": "Using any signing algorithm other than AES-GMAC on an RDMA system can crash Windows with a stop error (Bug Check 0x27).",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+        "https://infrastructureintel.io/posts/signing-was-on-the-signature-still-forged-smb-aes-gmac/"
+      ],
+      "evidence_excerpt": "Using any signing algorithm other than AES-GMAC on an RDMA system can crash Windows with a stop error (Bug Check 0x27)"
+    },
+    {
+      "id": "c34",
+      "text": "Disabling SMB Multichannel is not an option for RDMA systems because SMB Direct needs Multichannel to work.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+      ],
+      "evidence_excerpt": "Disabling SMB Multichannel is not an option for those systems either, because SMB Direct, the feature that carries SMB over RDMA, needs Multichannel to work."
+    },
+    {
+      "id": "c35",
+      "text": "Option 3 is to disable SMB Multichannel.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+      ],
+      "evidence_excerpt": "Disable SMB Multichannel."
+    },
+    {
+      "id": "c36",
+      "text": "Option 2 is to remove AES-GMAC from the signing algorithm order.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+      ],
+      "evidence_excerpt": "Remove AES-GMAC from the signing algorithm order."
+    },
+    {
+      "id": "c37",
+      "text": "Under Option 2, connections negotiate AES-CMAC instead.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+      ],
+      "evidence_excerpt": "Connections then negotiate AES-CMAC instead."
+    },
+    {
+      "id": "c38",
+      "text": "Each mitigation trades some performance or functionality for protection.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+      ],
+      "evidence_excerpt": "each mitigation trades some performance or functionality for protection"
+    },
+    {
+      "id": "c39",
+      "text": "Restricting SMB traffic on TCP port 445 to trusted network segments reduces exposure but does not eliminate the vulnerability.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+        "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+      ],
+      "evidence_excerpt": "Restrict SMB traffic (TCP 445) to trusted network segments to make interception harder. This reduces exposure but does not eliminate the vulnerability."
+    },
+    {
+      "id": "c40",
+      "text": "Microsoft says to install the security update when it is released and then review whether each mitigation should remain in place.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+      ],
+      "evidence_excerpt": "Install the Microsoft security update when it is released, then review whether each mitigation should remain in place."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "explainer",
+      "context"
+    ],
+    "note": "Compares Microsoft's advisory, Samba's technical advisory and independent analysis, and explains the signing mechanism and the limits of the mitigation options."
+  },
+  "cover_scene": "a data-center aisle with server racks, Ethernet cables and blinking drive lights",
+  "commentary": {
+    "en": "The uncomfortable part is that signing did exactly what it was configured to do: the session negotiated AES-GMAC, the signatures verified, and yet the same key and nonce produced two signatures. The question shifts from whether signing is on to how a protocol manages nonces across reconnects and extra connections. Samba's decision to remove AES-GMAC entirely shows the protocol-level fix may be broader than a Windows patch; Microsoft has not said what its update will change or when it will arrive. The RDMA exception is the detail to watch.",
+    "it": "La parte scomoda è che la firma ha fatto ciò che le impostazioni prevedevano: sessione con AES-GMAC, firme valide, eppure stessa chiave e stesso nonce hanno prodotto due firme. La domanda si sposta da «la firma è attiva?» a come un protocollo gestisce i nonce tra riconnessioni e connessioni aggiuntive. La scelta di Samba di rimuovere del tutto AES-GMAC suggerisce una correzione di protocollo più ampia di una patch Windows; Microsoft non ha detto cosa cambierà il suo aggiornamento né quando arriverà. L'eccezione RDMA resta il dettaglio da tenere d'occhio."
+  },
+  "generation": {
+    "provider": "deepseek",
+    "model": "deepseek-v4.1-flash-1214",
+    "generated_at": "2026-12-25T07:47:50+00:00"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
