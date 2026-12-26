@@ -1,0 +1,456 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-26-critical-mongodb-ops-manager-flaw-lets",
+  "versions": {
+    "en": {
+      "title": "Critical MongoDB Ops Manager flaw lets attackers reset admin passwords",
+      "summary": "MongoDB has fixed a critical flaw in Ops Manager, its on-premises management console, that let unauthenticated attackers reset local account passwords, including the Global Owner, when self-registration was enabled by default.",
+      "body_markdown": "MongoDB has fixed a critical flaw in Ops Manager, the software organizations run on their own servers to deploy, monitor, back up and scale self-hosted MongoDB databases. Tracked as CVE-2026-155101, the flaw let an attacker without a login set the password of another local Ops Manager account, including the Global Owner, the console's most privileged account. The vulnerable configuration is self-registration, which is enabled by default. A takeover could give full administrative control of the console and access to data across every organization and project, which is why the fixed builds are Ops Manager 8.0.29 and 9.0.3.\n\nOps Manager accounts are separate from MongoDB database users. The flaw concerns these local console accounts, not database credentials. MongoDB's alert title for the issue is blunt: \"A case-fold twin's reset token sets the Global Owner's password.\" A case-fold twin is an account name that matches another except for letter case. MongoDB traced the bug to a Unicode case-handling mismatch in the password reset feature.\n\nAttackers can register a case-fold twin account, whose username resembles an existing account through lookalike Unicode characters, and use its password reset token to overwrite the target account's password. MongoDB says the result may be full administrative access to the Ops Manager installation, unauthorized reading and changing of data in every organization and project, and loss of access for the affected user.\n\nThe vendor rates the flaw 9.3 under CVSS 4.0 and 9.8 under CVSS 3.1, both critical. CVSS is the Common Vulnerability Scoring System, a 0-to-10 severity scale. The scores reflect an attack that works over the network with no privileges and no user interaction. The GitHub advisory and Rapid7's vulnerability database entry are dated December 22, 2026.\n\nOps Manager versions 8.0.0 through 8.0.28 and 9.0.0 through 9.0.2 are affected. MongoDB released 8.0.29 and 9.0.3 to address the flaw; both were released on December 3. The 9.0.3 release notes list a fix for a Unicode case-handling mismatch in the password reset feature.\n\nThe public record was initially confusing. MongoDB initially listed 8.0.29 and 9.0.3 inside the affected ranges. The CVE record was revised on December 24 to mark both builds as the fixed releases. MongoDB told The Hacker News that a fix was issued and is available, and that it found and disclosed the flaw itself through its internal security program.\n\nThe U.S. Cybersecurity and Infrastructure Security Agency (CISA) recorded no known exploitation in an assessment, The Hacker News reported, and the agency judged that an attack could be automated. The flaw was absent from CISA's Known Exploited Vulnerabilities catalog, a list of bugs known to be attacked in the wild, as of its update. Public proof-of-concept exploit code has since been published. The Hacker News has not verified that the code works, and no exploitation has been publicly reported.\n\nAdministrators who cannot patch immediately are advised to set mms.user.invitationOnly=true, which makes new users require an invitation, and to restrict the console to a VPN or internal network. MongoDB's alert does not say whether invitation-only mode fully blocks the attack, so switching it on reduces exposure but is not a fix. Its two-factor authentication documentation describes the second factor as a check at sign-in and does not say whether it limits this flaw. BleepingComputer also advised checking logs for newly registered accounts with Unicode spellings similar to existing administrators or unexpected password reset events.\n\nThe disclosed capability is a password change; a sign-in is recorded as a separate event in the application's audit log.",
+      "tags": [
+        "MongoDB",
+        "security",
+        "vulnerability",
+        "Ops Manager",
+        "password reset"
+      ]
+    },
+    "it": {
+      "title": "Falla critica in MongoDB Ops Manager: password admin reimpostabili senza login",
+      "summary": "MongoDB ha corretto una falla critica in Ops Manager, la console che le aziende installano sui propri server per gestire MongoDB: senza autenticazione si poteva reimpostare la password di account locali, incluso il Global Owner, con l'autoregistrazione attiva per impostazione predefinita.",
+      "body_markdown": "MongoDB ha corretto una falla critica in Ops Manager, il software che le organizzazioni installano sui propri server per distribuire, monitorare, fare backup e scalare database MongoDB ospitati in proprio. La falla, tracciata come CVE-2026-155101, permetteva a un attaccante senza login di impostare la password di un altro account locale di Ops Manager, incluso il Global Owner, il ruolo più privilegiato della console. La configurazione vulnerabile è l'autoregistrazione, attiva per impostazione predefinita. Un takeover poteva dare il controllo amministrativo completo della console e accesso ai dati in ogni organizzazione e progetto; le versioni corrette sono Ops Manager 8.0.29 e 9.0.3.\n\nGli account di Ops Manager sono separati dagli utenti dei database MongoDB. La falla riguarda questi account locali della console, non le credenziali dei database. Il titolo dell'avviso di MongoDB è esplicito: «A case-fold twin's reset token sets the Global Owner's password». Un case-fold twin è un nome utente che coincide con un altro a meno di maiuscole e minuscole. MongoDB ha ricondotto il bug a una discrepanza nella gestione delle maiuscole e minuscole Unicode nella funzione di reimpostazione della password.\n\nGli attaccanti possono registrare un account case-fold twin, il cui nome utente assomiglia a quello di un account esistente tramite caratteri Unicode simili, e usare il suo token di reimpostazione della password per sovrascrivere la password dell'account preso di mira. Secondo MongoDB, il risultato può essere l'accesso amministrativo completo all'installazione di Ops Manager, la lettura e la modifica non autorizzate dei dati in ogni organizzazione e progetto e la perdita di accesso per l'utente colpito.\n\nIl fornitore assegna alla falla 9,3 con CVSS 4.0 e 9,8 con CVSS 3.1, entrambi critici. CVSS è il Common Vulnerability Scoring System, una scala di gravità da 0 a 10. I punteggi riflettono un attacco che funziona via rete, senza privilegi e senza interazione dell'utente. L'avviso di GitHub e la scheda del database di vulnerabilità di Rapid7 sono datati 22 dicembre 2026.\n\nSono interessate le versioni di Ops Manager dalla 8.0.0 alla 8.0.28 e dalla 9.0.0 alla 9.0.2. MongoDB ha rilasciato la 8.0.29 e la 9.0.3 per correggere la falla; entrambe sono uscite il 3 dicembre. Le note di rilascio della 9.0.3 elencano una correzione per una discrepanza nella gestione delle maiuscole e minuscole Unicode nella funzione di reimpostazione della password.\n\nAll'inizio il quadro pubblico era confuso. MongoDB aveva incluso 8.0.29 e 9.0.3 tra le versioni interessate. Il record CVE è stato rivisto il 24 dicembre per segnare entrambe le build come versioni corrette. MongoDB ha detto a The Hacker News che la correzione era stata rilasciata ed era disponibile, e di aver trovato e divulgato la falla da sola attraverso il proprio programma di sicurezza interno.\n\nLa Cybersecurity and Infrastructure Security Agency statunitense (CISA) non aveva registrato sfruttamenti noti in una valutazione, ha riferito The Hacker News, e l'agenzia ha giudicato che un attacco potrebbe essere automatizzato. All'ultimo aggiornamento la falla non era nel catalogo Known Exploited Vulnerabilities di CISA, la lista dei bug attaccati concretamente. In seguito è stato pubblicato codice dimostrativo di exploit. The Hacker News non ha verificato che il codice funzioni e non è stato segnalato pubblicamente alcuno sfruttamento.\n\nAgli amministratori che non possono applicare subito la patch viene consigliato di impostare mms.user.invitationOnly=true, che richiede un invito per i nuovi utenti, e di limitare l'accesso alla console a una rete privata virtuale (VPN) o alla rete interna. L'avviso di MongoDB non dice se la modalità su invito blocchi del tutto l'attacco, quindi attivarla riduce l'esposizione ma non è una correzione. La documentazione sull'autenticazione a due fattori descrive il secondo fattore come un controllo al login e non dice se limiti questa falla. BleepingComputer consiglia anche di controllare i log per account appena registrati con grafie Unicode simili a quelle degli amministratori esistenti o per eventi di reimpostazione password inattesi.\n\nLa capacità divulgata è un cambio di password; un accesso viene registrato come evento separato nel registro di audit dell'applicazione.",
+      "tags": [
+        "MongoDB",
+        "sicurezza",
+        "vulnerabilità",
+        "Ops Manager",
+        "password"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.mongodb.com/docs/ops-manager/current/release-notes/application/",
+      "title": "Ops Manager Server Changelog",
+      "publisher": "MongoDB",
+      "role": "primary",
+      "accessed_at": "2026-12-26T10:34:49+00:00",
+      "archive_url": "https://web.archive.org/web/20261226103615/https://www.mongodb.com/docs/ops-manager/current/release-notes/application/"
+    },
+    {
+      "url": "https://github.com/advisories/GHSA-mp2w-7fjw-9q57",
+      "title": "CVE-2026-155101",
+      "publisher": "GitHub Advisory Database",
+      "role": "primary",
+      "accessed_at": "2026-12-26T10:34:49+00:00"
+    },
+    {
+      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "publisher": "The Hacker News",
+      "role": "primary",
+      "accessed_at": "2026-12-26T10:34:49+00:00",
+      "archive_url": "https://web.archive.org/web/20261224135213/https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "publisher": "BleepingComputer",
+      "role": "supporting",
+      "accessed_at": "2026-12-26T10:34:49+00:00",
+      "archive_url": "https://web.archive.org/web/20261225193948/https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
+    },
+    {
+      "url": "https://www.rapid7.com/db/vulnerabilities/cve-2026-155101/",
+      "title": "CVE-2026-155101: Improper Handling of Case Sensitivity",
+      "publisher": "Rapid7",
+      "role": "supporting",
+      "accessed_at": "2026-12-26T10:34:49+00:00",
+      "archive_url": "https://web.archive.org/web/20261226103839/https://www.rapid7.com/db/vulnerabilities/cve-2026-155101/"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "MongoDB Ops Manager contains a critical vulnerability tracked as CVE-2026-155101.",
+      "type": "fact",
+      "source_urls": [
+        "https://github.com/advisories/GHSA-mp2w-7fjw-9q57",
+        "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+        "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+        "https://www.rapid7.com/db/vulnerabilities/cve-2026-155101/"
+      ],
+      "evidence_excerpt": "CVE-2026-155101: Improper Handling of Case Sensitivity"
+    },
+    {
+      "id": "c2",
+      "text": "The flaw lets an unauthenticated party set the password of another local Ops Manager user account, including the Global Owner, when self-registration is enabled, which is the default.",
+      "type": "fact",
+      "source_urls": [
+        "https://github.com/advisories/GHSA-mp2w-7fjw-9q57",
+        "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+        "https://www.rapid7.com/db/vulnerabilities/cve-2026-155101/"
+      ],
+      "evidence_excerpt": "lets an unauthenticated party, on installations where self-registration is enabled (the default), set the password of another local user account, including the Global Owner."
+    },
+    {
+      "id": "c3",
+      "text": "MongoDB traced the flaw to a Unicode case-handling mismatch in the password reset feature.",
+      "type": "fact",
+      "source_urls": [
+        "https://github.com/advisories/GHSA-mp2w-7fjw-9q57",
+        "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+        "https://www.mongodb.com/docs/ops-manager/current/release-notes/application/"
+      ],
+      "evidence_excerpt": "A Unicode case-handling mismatch in the password reset feature of MongoDB Ops Manager"
+    },
+    {
+      "id": "c4",
+      "text": "A case-fold twin is an account name that matches another except for letter case.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+      ],
+      "evidence_excerpt": "A case-fold twin is an account name that matches another except for letter case."
+    },
+    {
+      "id": "c5",
+      "text": "An attacker can register a case-fold twin account whose username resembles an existing account through lookalike Unicode characters.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+      ],
+      "evidence_excerpt": "The technique relies on registering an account whose username resembles an existing one through lookalike Unicode characters"
+    },
+    {
+      "id": "c6",
+      "text": "An attacker can use the case-fold twin's password reset token to overwrite the target account's password.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
+      ],
+      "evidence_excerpt": "use its password reset token to overwrite the target account's password"
+    },
+    {
+      "id": "c7",
+      "text": "MongoDB's alert title reads, \"A case-fold twin's reset token sets the Global Owner's password.\"",
+      "type": "quote",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+      ],
+      "evidence_excerpt": "A case-fold twin's reset token sets the Global Owner's password."
+    },
+    {
+      "id": "c8",
+      "text": "MongoDB says a takeover may result in full administrative access to the Ops Manager installation, unauthorized reading and changing of data in every organization and project, and loss of access for the affected user.",
+      "type": "quote",
+      "source_urls": [
+        "https://github.com/advisories/GHSA-mp2w-7fjw-9q57",
+        "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+        "https://www.rapid7.com/db/vulnerabilities/cve-2026-155101/"
+      ],
+      "evidence_excerpt": "This may result in full administrative access to the Ops Manager installation, unauthorized reading and changing of data in every organization and project, and loss of access for the affected user."
+    },
+    {
+      "id": "c9",
+      "text": "The vendor's CVSS 4.0 score for the flaw is 9.3, rated critical.",
+      "type": "number",
+      "source_urls": [
+        "https://www.rapid7.com/db/vulnerabilities/cve-2026-155101/",
+        "https://github.com/advisories/GHSA-mp2w-7fjw-9q57"
+      ],
+      "evidence_excerpt": "CVSS 4.0 Base Score: 9.3 (CRITICAL)"
+    },
+    {
+      "id": "c10",
+      "text": "The vendor's CVSS 3.1 score for the flaw is 9.8.",
+      "type": "number",
+      "source_urls": [
+        "https://www.rapid7.com/db/vulnerabilities/cve-2026-155101/"
+      ],
+      "evidence_excerpt": "CVSS 3.1 Base Score: 9.8"
+    },
+    {
+      "id": "c11",
+      "text": "The flaw can be exploited over the network.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+      ],
+      "evidence_excerpt": "an attack that works over the network with no privileges and no user interaction"
+    },
+    {
+      "id": "c12",
+      "text": "Exploitation requires no privileges.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+      ],
+      "evidence_excerpt": "an attack that works over the network with no privileges and no user interaction"
+    },
+    {
+      "id": "c13",
+      "text": "Exploitation requires no user interaction.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+      ],
+      "evidence_excerpt": "an attack that works over the network with no privileges and no user interaction"
+    },
+    {
+      "id": "c14",
+      "text": "The GitHub advisory and Rapid7's vulnerability database entry were published on December 22, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://github.com/advisories/GHSA-mp2w-7fjw-9q57",
+        "https://www.rapid7.com/db/vulnerabilities/cve-2026-155101/"
+      ],
+      "evidence_excerpt": "Published Dec 22, 2026"
+    },
+    {
+      "id": "c15",
+      "text": "Ops Manager versions 8.0.0 through 8.0.28 and 9.0.0 through 9.0.2 are affected.",
+      "type": "spec",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
+      ],
+      "evidence_excerpt": "affects Ops Manager versions 9.0.0 through 9.0.2 or 8.0.0 through 8.0.28"
+    },
+    {
+      "id": "c16",
+      "text": "MongoDB released Ops Manager 8.0.29 and 9.0.3 to address the flaw.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
+      ],
+      "evidence_excerpt": "released Ops Manager 8.0.29 and 9.0.3 to address it"
+    },
+    {
+      "id": "c17",
+      "text": "Ops Manager 8.0.29 and 9.0.3 were released on December 3.",
+      "type": "date",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+      ],
+      "evidence_excerpt": "The two builds listed as stable for download, 8.0.29 and 9.0.3, released December 3, contain the fix."
+    },
+    {
+      "id": "c18",
+      "text": "MongoDB's 9.0.3 release notes list a fix for a Unicode case-handling mismatch in the password reset feature for CVE-2026-155101.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.mongodb.com/docs/ops-manager/current/release-notes/application/"
+      ],
+      "evidence_excerpt": "Fixes a Unicode case-handling mismatch in the password reset feature ( CVE-2026-155101 )."
+    },
+    {
+      "id": "c19",
+      "text": "MongoDB initially listed 8.0.29 and 9.0.3 inside the affected ranges.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+      ],
+      "evidence_excerpt": "The company initially listed 8.0.29 and 9.0.3 inside the affected ranges"
+    },
+    {
+      "id": "c20",
+      "text": "The CVE record was revised on December 24 to mark 8.0.29 and 9.0.3 as the fixed releases.",
+      "type": "date",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+      ],
+      "evidence_excerpt": "The CVE record was revised on December 24 to mark both builds as the fixed releases"
+    },
+    {
+      "id": "c21",
+      "text": "MongoDB told The Hacker News that a fix was issued and is available.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+      ],
+      "evidence_excerpt": "MongoDB told The Hacker News that a fix was issued and is available"
+    },
+    {
+      "id": "c22",
+      "text": "MongoDB said it found and disclosed the flaw itself through its internal security program.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+      ],
+      "evidence_excerpt": "it found and disclosed the flaw itself through its internal security program."
+    },
+    {
+      "id": "c23",
+      "text": "CISA recorded no known exploitation in an assessment, according to The Hacker News.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+      ],
+      "evidence_excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) recorded no known exploitation in an assessment yesterday"
+    },
+    {
+      "id": "c24",
+      "text": "CISA judged that an attack could be automated.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+      ],
+      "evidence_excerpt": "while judging that an attack could be automated."
+    },
+    {
+      "id": "c25",
+      "text": "The flaw was absent from CISA's Known Exploited Vulnerabilities catalog as of the agency's update.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+      ],
+      "evidence_excerpt": "The flaw was also absent from the agency's Known Exploited Vulnerabilities catalog as of its update yesterday."
+    },
+    {
+      "id": "c26",
+      "text": "Public proof-of-concept exploit code for the flaw has been published.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+      ],
+      "evidence_excerpt": "Public proof-of-concept exploit code for the flaw has since been published."
+    },
+    {
+      "id": "c27",
+      "text": "The Hacker News has not verified that the proof-of-concept code works.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+      ],
+      "evidence_excerpt": "The Hacker News has not verified that the code works"
+    },
+    {
+      "id": "c28",
+      "text": "No exploitation of the flaw has been publicly reported.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+      ],
+      "evidence_excerpt": "no exploitation has been publicly reported"
+    },
+    {
+      "id": "c29",
+      "text": "MongoDB's two-factor authentication documentation describes the second factor as a check at sign-in and does not say whether it limits this flaw.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+      ],
+      "evidence_excerpt": "The company's two-factor authentication documentation describes the second factor as a check at sign-in and does not say whether it limits this flaw."
+    },
+    {
+      "id": "c30",
+      "text": "Setting mms.user.invitationOnly to true requires new users to have an invitation.",
+      "type": "spec",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+      ],
+      "evidence_excerpt": "set to true, new users need an invitation"
+    },
+    {
+      "id": "c31",
+      "text": "MongoDB's alert does not say whether invitation-only mode fully blocks the attack.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+      ],
+      "evidence_excerpt": "MongoDB's alert does not say whether invitation-only mode fully blocks the attack"
+    },
+    {
+      "id": "c32",
+      "text": "BleepingComputer advised administrators who cannot patch immediately to disable open self-registration by setting mms.user.invitationOnly=true.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
+      ],
+      "evidence_excerpt": "MongoDB admins who can't immediately apply patches are advised to disable open self-registration by setting mms.user.invitationOnly=true in the Ops Manager configuration file"
+    },
+    {
+      "id": "c33",
+      "text": "BleepingComputer advised restricting access to the management console to a VPN or internal network.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
+      ],
+      "evidence_excerpt": "They should also restrict access to the management console to a VPN or internal network"
+    },
+    {
+      "id": "c34",
+      "text": "BleepingComputer advised checking Ops Manager logs for newly registered accounts with Unicode spellings similar to existing administrators or unexpected password reset events.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
+      ],
+      "evidence_excerpt": "check Ops Manager logs for newly registered accounts with Unicode spellings similar to existing administrators or unexpected password reset events."
+    },
+    {
+      "id": "c35",
+      "text": "The disclosed capability is a password change.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+      ],
+      "evidence_excerpt": "The disclosed capability is a password change"
+    },
+    {
+      "id": "c36",
+      "text": "A sign-in is recorded as a separate event in the application's audit log.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+      ],
+      "evidence_excerpt": "a sign-in is recorded as a separate event in the application's audit log."
+    },
+    {
+      "id": "c37",
+      "text": "The Global Owner is the management console's most privileged account.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+      ],
+      "evidence_excerpt": "including the Global Owner, the management console's most privileged account."
+    },
+    {
+      "id": "c38",
+      "text": "Ops Manager user accounts are separate from MongoDB database users.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+      ],
+      "evidence_excerpt": "Its user accounts are separate from MongoDB database users"
+    },
+    {
+      "id": "c39",
+      "text": "The flaw concerns local console accounts, not database credentials.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+      ],
+      "evidence_excerpt": "the flaw concerns these local console accounts, not database credentials."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "explainer",
+      "timeline",
+      "cross_source_comparison"
+    ],
+    "note": "Explains the vulnerability and the corrected patch guidance, comparing MongoDB's release notes, the GitHub advisory, Rapid7's record and reporting by The Hacker News and BleepingComputer."
+  },
+  "commentary": {
+    "en": "The most unsettling part is not the Unicode trick but the default: a management console that guards every database should not let strangers create accounts on their own. The delayed clarification of which builds were fixed also left administrators with a moving target. The patch is the only complete fix described here; invitation-only mode narrows exposure, but MongoDB has not said it closes the hole.",
+    "it": "La parte più inquietante non è il trucco Unicode, ma l'impostazione predefinita: una console di gestione che protegge tutti i database non dovrebbe lasciare agli estranei la creazione autonoma di account. Anche il chiarimento tardivo su quali build fossero correttive ha lasciato gli amministratori con un bersaglio mobile. La patch è l'unica correzione completa descritta qui; la modalità su invito riduce l'esposizione, ma MongoDB non ha detto che chiuda la falla."
+  },
+  "cover_scene": "a data center server room with stacked database servers and a closed padlock on a cabinet door, cool blue lights on the racks",
+  "generation": {
+    "provider": "deepseek",
+    "model": "deepseek-v4.1-flash-1214",
+    "generated_at": "2026-12-26T10:36:05+00:00"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
