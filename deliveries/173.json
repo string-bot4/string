@@ -1,0 +1,470 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-28-nvidia-chip-probe-former-customer-megaspeed",
+  "versions": {
+    "en": {
+      "title": "Megaspeed charged in Singapore over Nvidia-chip server transfers",
+      "summary": "Singapore prosecutors charged Megaspeed International, a cloud computing firm and former Nvidia customer, with two counts of conspiring to transfer servers containing Nvidia chips worth about US$161.84 million that authorities say were criminal proceeds.",
+      "body_markdown": "Singapore prosecutors on Monday filed two charges against Megaspeed International, a Singapore-based cloud computing company — a firm that provides computing services over the internet — and a former customer of Nvidia, the US chipmaker. The charges concern an alleged role in illegally transferring servers containing Nvidia chips. The Singapore Police Force's Media Hub lists the charge as a police news release dated Dec 28, 2026. Prosecutors say the servers were worth about US$161.84 million and represented proceeds of crime. Reuters described the charges as the first criminal charges against the cloud computing company over suspected chip smuggling to China.\n\nMegaspeed faces two charges under Singapore's Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act, read with the Penal Code. The act, known as CDSA, takes its name from the confiscation of benefits from criminal conduct. Prosecutors allege that Megaspeed conspired with Aperia International, a Singapore-incorporated company, between January and May 2024 to transfer servers obtained through criminal conduct. The charges allege that the servers represented benefits from criminal conduct by two companies in the Aperia Group: Aperia International and Aperia Cloud Services (II).\n\nAperia International allegedly sold 512 Dell H800 servers worth US$142.8 million and 64 Asus H800 servers worth US$19.04 million to Superphi. The H800 was developed by Nvidia for China after Washington restricted exports of its more powerful H100 and A100 chips in late 2022. The United States tightened restrictions a year later, bringing the H800 under export controls.\n\nMegaspeed was represented by Senior Counsel Sreenivasan Narayanan. He asked for an eight-week adjournment to find out what the charges are and to take instructions, telling the court that the summons was served by email on Christmas Eve, with no charges attached at that time. Deputy Public Prosecutor David Koh said Megaspeed had been informed of the intended charges on Dec 23. The case was adjourned to Feb 22, 2027. Corporate bodies convicted of either offence face a maximum fine of S$1 million, or twice the value of the criminal proceeds involved if that is higher, for each charge.\n\nThe police said the cases are complex and transnational, involving multiple people and companies across several jurisdictions. To date, five individuals and seven companies, including Megaspeed, have been charged in Singapore in connection with the case, and investigations are ongoing. Aperia International and Aperia Cloud Services (II) were charged earlier in 2026 with fraud by false representation over declarations made when buying the servers. Superphi was charged on Nov 13 under the CDSA.\n\nMegaspeed has been at the centre of allegations that advanced Nvidia chips were diverted to China in circumvention of United States export controls. Scrutiny renewed in November after news broke of an affair between Nvidia co-founder Jensen Huang and former Megaspeed CEO Alice Huang. The Ministry of Home Affairs said Alice Huang was issued a stern warning and barred from re-entering Singapore after police assessed she had provided inaccurate information to downplay her role in Megaspeed. There was insufficient evidence that she had committed offences relating to the possible inaccurate declarations for which Megaspeed was being investigated. Singapore authorities began investigating Megaspeed in February 2025.\n\nOn Dec 21, the Ministry of Finance announced that Nicky Tan Ng Kuang, a veteran liquidator, had been appointed as an inspector under the Companies Act to investigate Megaspeed and three other companies: Monster Investment, Aurica and Luxuriate Your Life. The ministry said financial statements filed by Megaspeed showed a substantial increase in revenue and assets in the 2025 financial year. The inspector is empowered to examine the companies' broader affairs, which could include their business activities, financial dealings and management. Megaspeed chief executive and chairman James Tan is Monster Investment's sole director and owns Megaspeed's parent company, Swiftdata.\n\nThe United States added Megaspeed to its Entity List, a trade blacklist, on Nov 23. The company has not been charged in the United States. In a separate US case, federal prosecutors said in an indictment, a formal US charge document, unsealed on Dec 8 that Chinese executive Shuwei \"Sam\" Shao, who allegedly worked on behalf of Megaspeed, conspired with two co-defendants and others to divert servers containing advanced Nvidia chips to China, including on behalf of Megaspeed and its customers. Megaspeed has denied the diversion allegations and said it never authorized Shao to act on its behalf.",
+      "tags": [
+        "Nvidia",
+        "Megaspeed",
+        "Singapore",
+        "semiconductors",
+        "export controls",
+        "courts"
+      ]
+    },
+    "it": {
+      "title": "Singapore, Megaspeed accusata di aver trasferito server con chip Nvidia",
+      "summary": "La procura di Singapore ha incriminato Megaspeed International, società di cloud computing ed ex cliente di Nvidia, con due capi d'accusa per un presunto accordo finalizzato a trasferire server con chip Nvidia per circa 161,84 milioni di dollari, che le autorità considerano proventi di reato.",
+      "body_markdown": "Le autorità di Singapore hanno presentato lunedì due capi d'accusa contro Megaspeed International, società di cloud computing con sede a Singapore — un'azienda che offre servizi di calcolo via internet — ed ex cliente di Nvidia, la società statunitense che progetta chip. Le accuse riguardano un presunto ruolo nel trasferimento illegale di server contenenti chip Nvidia. Il Media Hub del Singapore Police Force elenca il caso come comunicato stampa della polizia datato 28 dicembre 2026. Secondo l'accusa i server valevano circa 161,84 milioni di dollari e rappresentavano proventi di reato. Reuters ha descritto le accuse come le prime a carattere penale contro la società di cloud computing nell'ambito del presunto contrabbando di chip verso la Cina.\n\nMegaspeed risponde di due capi d'accusa ai sensi del Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act, noto come CDSA, letto insieme al Penal Code. La legge prende il nome dalla confisca dei benefici di attività criminose. L'accusa sostiene che Megaspeed si sia accordata con Aperia International, società costituita a Singapore, tra gennaio e maggio 2024 per trasferire server ottenuti attraverso condotte criminose. I capi d'accusa sostengono che i server rappresentassero benefici di condotta criminosa di due società del gruppo Aperia: Aperia International e Aperia Cloud Services (II).\n\nAperia International avrebbe venduto a Superphi 512 server Dell H800 per 142,8 milioni di dollari e 64 server Asus H800 per 19,04 milioni di dollari. L'H800 è stato sviluppato da Nvidia per la Cina dopo che Washington aveva limitato le esportazioni dei chip più potenti H100 e A100 alla fine del 2022. Gli Stati Uniti hanno inasprito le restrizioni un anno dopo, includendo l'H800 tra i chip soggetti ai controlli sull'esportazione.\n\nMegaspeed è stata rappresentata dall'avvocato Sreenivasan Narayanan, Senior Counsel. Ha chiesto un rinvio di otto settimane per conoscere le accuse e ricevere istruzioni, dicendo alla corte che la citazione era stata notificata via email la vigilia di Natale, senza accuse allegate in quel momento. Il sostituto procuratore David Koh ha detto che Megaspeed era stata informata delle accuse previste il 23 dicembre. Il caso è stato rinviato al 22 febbraio 2027. Le persone giuridiche condannate per ciascuno dei reati rischiano una multa massima di 1 milione di dollari di Singapore, o il doppio del valore dei proventi di reato se superiore, per ogni capo d'accusa.\n\nLa polizia ha detto che i casi sono complessi e transnazionali, con il coinvolgimento di più persone e società in diverse giurisdizioni. Finora cinque persone e sette società, tra cui Megaspeed, sono state incriminate a Singapore in relazione al caso e le indagini proseguono. Aperia International e Aperia Cloud Services (II) erano state incriminate all'inizio del 2026 per frode mediante falsa rappresentazione in relazione a dichiarazioni fatte al momento dell'acquisto dei server. Superphi è stata incriminata il 13 novembre ai sensi del CDSA.\n\nMegaspeed è al centro di accuse secondo cui chip Nvidia avanzati sarebbero stati dirottati verso la Cina aggirando i controlli statunitensi sulle esportazioni. L'attenzione è cresciuta a novembre dopo la notizia di una relazione tra il cofondatore di Nvidia Jensen Huang e l'ex amministratrice delegata di Megaspeed Alice Huang. Il ministero degli Interni ha detto che Alice Huang ha ricevuto un avvertimento severo e che le è stato vietato di rientrare a Singapore dopo che la polizia ha valutato che aveva fornito informazioni inesatte per minimizzare il proprio ruolo in Megaspeed. Non c'erano prove sufficienti che avesse commesso reati in relazione alle possibili dichiarazioni inesatte per cui Megaspeed era indagata. Le autorità di Singapore avevano iniziato a indagare su Megaspeed nel febbraio 2025.\n\nIl 21 dicembre il ministero delle Finanze ha annunciato che Nicky Tan Ng Kuang, liquidatore di lungo corso, è stato nominato ispettore ai sensi del Companies Act, la legge sulle società, per indagare su Megaspeed e altre tre società: Monster Investment, Aurica e Luxuriate Your Life. Il ministero ha detto che i bilanci depositati da Megaspeed mostravano un aumento sostanziale dei ricavi e delle attività nell'esercizio 2025. L'ispettore ha il potere di esaminare gli affari più ampi delle società, che potrebbero includere le loro attività commerciali, le operazioni finanziarie e la gestione. L'amministratore delegato e presidente di Megaspeed, James Tan, è l'unico amministratore di Monster Investment e possiede la società madre di Megaspeed, Swiftdata.\n\nGli Stati Uniti hanno aggiunto Megaspeed all'Entity List, la lista nera commerciale, il 23 novembre. La società non è stata incriminata negli Stati Uniti. In un caso separato negli Usa, i procuratori federali hanno detto in un atto d'accusa, il documento formale di accusa, reso pubblico l'8 dicembre che l'esecutivo cinese Shuwei \"Sam\" Shao, che secondo l'accusa lavorava per conto di Megaspeed, si sarebbe accordato con due coimputati e altri per dirottare verso la Cina server contenenti chip Nvidia avanzati, anche per conto di Megaspeed e dei suoi clienti. Megaspeed ha negato le accuse di dirottamento e ha detto di non aver mai autorizzato Shao ad agire per suo conto.",
+      "tags": [
+        "Nvidia",
+        "Megaspeed",
+        "Singapore",
+        "semiconduttori",
+        "controlli sulle esportazioni",
+        "tribunali"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.police.gov.sg/media-hub",
+      "title": "Media Hub – Singapore Police Force",
+      "publisher": "Singapore Police Force",
+      "role": "primary",
+      "accessed_at": "2026-12-28T14:03:12+00:00",
+      "archive_url": "https://web.archive.org/web/20261211165701/https://www.police.gov.sg/media-hub"
+    },
+    {
+      "url": "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441",
+      "title": "Megaspeed charged with conspiring to transfer US$161.8 million worth of servers containing Nvidia chips",
+      "publisher": "CNA",
+      "role": "primary",
+      "accessed_at": "2026-12-28T14:03:12+00:00",
+      "archive_url": "https://web.archive.org/web/20261228025319/https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441"
+    },
+    {
+      "url": "https://www.investing.com/news/stock-market-news/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips-5104264",
+      "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+      "publisher": "Reuters (via Investing.com)",
+      "role": "supporting",
+      "accessed_at": "2026-12-28T14:03:12+00:00",
+      "archive_url": "https://web.archive.org/web/20261228140300/https://www.investing.com/news/stock-market-news/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips-5104264"
+    },
+    {
+      "url": "https://www.straitstimes.com/singapore/courts-crime/megaspeed-handed-2-charges-over-crime-benefits-involving-more-than-210-4-million",
+      "title": "Megaspeed handed 2 charges over crime benefits involving US$161.84 million",
+      "publisher": "The Straits Times",
+      "role": "supporting",
+      "accessed_at": "2026-12-28T14:03:12+00:00",
+      "archive_url": "https://web.archive.org/web/20261228140928/https://www.straitstimes.com/singapore/courts-crime/megaspeed-handed-2-charges-over-crime-benefits-involving-more-than-210-4-million"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+      "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+      "publisher": "CNBC",
+      "role": "supporting",
+      "accessed_at": "2026-12-28T14:03:12+00:00"
+    },
+    {
+      "url": "https://www.businesstimes.com.sg/singapore/megaspeed-charged-conspiring-illegally-transfer-nvidia-chip-servers",
+      "title": "Megaspeed charged with conspiring to illegally transfer Nvidia-chip servers",
+      "publisher": "The Business Times",
+      "role": "supporting",
+      "accessed_at": "2026-12-28T14:03:12+00:00"
+    },
+    {
+      "url": "https://asia.nikkei.com/spotlight/society/crime/singapore-charges-megaspeed-over-161m-nvidia-chip-server-transfers",
+      "title": "Singapore charges Megaspeed over $161m Nvidia chip server transfers",
+      "publisher": "Nikkei Asia",
+      "role": "supporting",
+      "accessed_at": "2026-12-28T14:03:12+00:00"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Singapore authorities on Monday filed two charges against Megaspeed International over its alleged involvement in illegal transfers of servers containing Nvidia chips.",
+      "type": "fact",
+      "source_urls": [
+        "https://asia.nikkei.com/spotlight/society/crime/singapore-charges-megaspeed-over-161m-nvidia-chip-server-transfers"
+      ],
+      "evidence_excerpt": "Singapore authorities on Monday filed two charges against Megaspeed International over its alleged involvement in illegal transfers of servers containing Nvidia chips."
+    },
+    {
+      "id": "c2",
+      "text": "The Singapore Police Force listed the Megaspeed charge as a police news release dated Dec 28, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://www.police.gov.sg/media-hub"
+      ],
+      "evidence_excerpt": "Police News Releases 28 Dec 2026 Megaspeed International Pte Ltd Charged For Conspiring To Illegally Transfer Servers Containing Nvidia Chips"
+    },
+    {
+      "id": "c3",
+      "text": "Megaspeed International is a Singapore-based cloud computing company.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441"
+      ],
+      "evidence_excerpt": "Singapore-based cloud computing firm Megaspeed International"
+    },
+    {
+      "id": "c4",
+      "text": "Megaspeed is a former Nvidia customer.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+      ],
+      "evidence_excerpt": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds"
+    },
+    {
+      "id": "c5",
+      "text": "The charges are the first criminal charges against the cloud computing company over suspected chip smuggling to China.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.investing.com/news/stock-market-news/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips-5104264"
+      ],
+      "evidence_excerpt": "the first criminal charges against the cloud computing company over suspected chip smuggling to China."
+    },
+    {
+      "id": "c6",
+      "text": "The servers were valued at about US$161.84 million.",
+      "type": "number",
+      "source_urls": [
+        "https://www.businesstimes.com.sg/singapore/megaspeed-charged-conspiring-illegally-transfer-nvidia-chip-servers"
+      ],
+      "evidence_excerpt": "conspiring to illegally transfer 576 servers containing Nvidia chips, valued at about US$161.84 million."
+    },
+    {
+      "id": "c7",
+      "text": "Megaspeed faces two charges under Singapore's Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act (CDSA), read with the Penal Code.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.businesstimes.com.sg/singapore/megaspeed-charged-conspiring-illegally-transfer-nvidia-chip-servers"
+      ],
+      "evidence_excerpt": "Megaspeed faces two charges under the Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act (CDSA), read with the Penal Code."
+    },
+    {
+      "id": "c8",
+      "text": "Prosecutors allege Megaspeed conspired with Aperia International between January and May 2024 to transfer servers obtained through criminal conduct.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.investing.com/news/stock-market-news/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips-5104264"
+      ],
+      "evidence_excerpt": "Prosecutors allege that Megaspeed conspired with Aperia International between January and May 2024 to transfer servers obtained through criminal conduct."
+    },
+    {
+      "id": "c9",
+      "text": "Aperia International is Singapore-incorporated.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.businesstimes.com.sg/singapore/megaspeed-charged-conspiring-illegally-transfer-nvidia-chip-servers"
+      ],
+      "evidence_excerpt": "conspired with Singapore-incorporated Aperia International to illegally transfer the servers"
+    },
+    {
+      "id": "c10",
+      "text": "The charges allege the servers represented benefits from criminal conduct by two companies in the Aperia Group, Aperia International and Aperia Cloud Services (II).",
+      "type": "fact",
+      "source_urls": [
+        "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441"
+      ],
+      "evidence_excerpt": "The charges allege that the servers represented benefits from criminal conduct by two companies in the Aperia Group – Aperia International and Aperia Cloud Services (II)."
+    },
+    {
+      "id": "c11",
+      "text": "Aperia International allegedly sold 512 Dell H800 servers worth US$142.8 million to Superphi.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.straitstimes.com/singapore/courts-crime/megaspeed-handed-2-charges-over-crime-benefits-involving-more-than-210-4-million"
+      ],
+      "evidence_excerpt": "Aperia is said to have sold 512 Dell H800 servers with a total value of US$142.8 million (S$186 million) to a company called Superphi"
+    },
+    {
+      "id": "c12",
+      "text": "Aperia International allegedly sold 64 Asus H800 servers worth US$19.04 million to Superphi.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.straitstimes.com/singapore/courts-crime/megaspeed-handed-2-charges-over-crime-benefits-involving-more-than-210-4-million"
+      ],
+      "evidence_excerpt": "Aperia International is said to have sold 64 Asus H800 servers with a total value of US$19.04 million to Superphi"
+    },
+    {
+      "id": "c13",
+      "text": "The H800 was developed by Nvidia for China after Washington restricted exports of its more powerful H100 and A100 chips in late 2022.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.investing.com/news/stock-market-news/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips-5104264"
+      ],
+      "evidence_excerpt": "The H800 was developed by Nvidia for China after Washington restricted exports of its more powerful H100 and A100 chips in late 2022."
+    },
+    {
+      "id": "c14",
+      "text": "The United States tightened restrictions a year later, bringing the H800 under export controls.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.investing.com/news/stock-market-news/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips-5104264"
+      ],
+      "evidence_excerpt": "The United States tightened restrictions a year later, bringing the H800 under export controls."
+    },
+    {
+      "id": "c15",
+      "text": "Megaspeed was represented by Senior Counsel Sreenivasan Narayanan.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441"
+      ],
+      "evidence_excerpt": "Megaspeed was represented by Senior Counsel Sreenivasan Narayanan"
+    },
+    {
+      "id": "c16",
+      "text": "Sreenivasan asked for an eight-week adjournment to find out what the charges are and to take instructions.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441"
+      ],
+      "evidence_excerpt": "He asked for an eight-week adjournment to find out what the charges are and to take instructions."
+    },
+    {
+      "id": "c17",
+      "text": "The summons was served by email on Christmas Eve, with no charges attached at that time.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441"
+      ],
+      "evidence_excerpt": "Mr Sreenivasan told the court that the summons was served by email on Christmas Eve, with no charges attached at that time."
+    },
+    {
+      "id": "c18",
+      "text": "Deputy Public Prosecutor David Koh said Megaspeed had been informed of the intended charges on Dec 23.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441"
+      ],
+      "evidence_excerpt": "Deputy Public Prosecutor David Koh said Megaspeed had been informed of the intended charges on Dec 23."
+    },
+    {
+      "id": "c19",
+      "text": "The case was adjourned to Feb 22, 2027.",
+      "type": "date",
+      "source_urls": [
+        "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441"
+      ],
+      "evidence_excerpt": "the case was adjourned to Feb 22, 2027."
+    },
+    {
+      "id": "c20",
+      "text": "Corporate bodies convicted of either offence face a maximum fine of S$1 million or twice the value of the criminal proceeds involved, whichever is higher, for each charge.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441"
+      ],
+      "evidence_excerpt": "Corporate bodies convicted of either offence face a maximum fine of S$1 million or twice the value of the criminal proceeds involved, whichever is higher, for each charge."
+    },
+    {
+      "id": "c21",
+      "text": "The police said the cases are complex and transnational, involving multiple people and companies across several jurisdictions.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441"
+      ],
+      "evidence_excerpt": "the cases relating to these companies are \"complex and transnational\", involving multiple people and companies across several jurisdictions."
+    },
+    {
+      "id": "c22",
+      "text": "To date, five individuals and seven companies, including Megaspeed, have been charged in Singapore in connection with the case.",
+      "type": "number",
+      "source_urls": [
+        "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441"
+      ],
+      "evidence_excerpt": "To date, five individuals and seven companies, including Megaspeed, have been charged in Singapore in connection with the case."
+    },
+    {
+      "id": "c23",
+      "text": "Aperia International and Aperia Cloud Services (II) were charged earlier in 2026 with fraud by false representation over declarations made when buying the servers.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.businesstimes.com.sg/singapore/megaspeed-charged-conspiring-illegally-transfer-nvidia-chip-servers"
+      ],
+      "evidence_excerpt": "Aperia International and a related company, Aperia Cloud Services (II), were charged earlier in 2026 with fraud by false representation over declarations made when buying the servers."
+    },
+    {
+      "id": "c24",
+      "text": "Superphi was charged on Nov 13 under the CDSA.",
+      "type": "date",
+      "source_urls": [
+        "https://www.businesstimes.com.sg/singapore/megaspeed-charged-conspiring-illegally-transfer-nvidia-chip-servers"
+      ],
+      "evidence_excerpt": "Superphi was charged on Nov 13 under the CDSA."
+    },
+    {
+      "id": "c25",
+      "text": "Megaspeed has been at the centre of allegations that advanced Nvidia chips were diverted to China in circumvention of United States export controls.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441"
+      ],
+      "evidence_excerpt": "Megaspeed has been at the centre of allegations that advanced Nvidia chips were diverted to China in circumvention of United States export controls"
+    },
+    {
+      "id": "c26",
+      "text": "Scrutiny renewed in November after news broke of an affair between Nvidia co-founder Jensen Huang and former Megaspeed CEO Alice Huang.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441"
+      ],
+      "evidence_excerpt": "with renewed scrutiny in November after news broke of an affair between Nvidia co-founder Jensen Huang and former Megaspeed CEO Alice Huang."
+    },
+    {
+      "id": "c27",
+      "text": "The Ministry of Home Affairs said Alice Huang was issued a stern warning and barred from re-entering Singapore after police assessed she had provided inaccurate information to downplay her role in Megaspeed.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.straitstimes.com/singapore/courts-crime/megaspeed-handed-2-charges-over-crime-benefits-involving-more-than-210-4-million"
+      ],
+      "evidence_excerpt": "she was, however, issued a stern warning and barred from re-entering Singapore after the police assessed she had provided inaccurate information to downplay her role in Megaspeed"
+    },
+    {
+      "id": "c28",
+      "text": "There was insufficient evidence that Alice Huang had committed offences relating to the possible inaccurate declarations for which Megaspeed was being investigated.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441"
+      ],
+      "evidence_excerpt": "there was insufficient evidence to establish that Alice Huang had committed any offences relating to the possible inaccurate declarations for which Megaspeed was being investigated."
+    },
+    {
+      "id": "c29",
+      "text": "Singapore authorities began investigating Megaspeed in February 2025.",
+      "type": "date",
+      "source_urls": [
+        "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441"
+      ],
+      "evidence_excerpt": "Singapore authorities began investigating Megaspeed in February 2025"
+    },
+    {
+      "id": "c30",
+      "text": "The Ministry of Finance announced on Dec 21 that Nicky Tan Ng Kuang had been appointed as an inspector under the Companies Act to investigate Megaspeed and three other companies.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441"
+      ],
+      "evidence_excerpt": "announced on Dec 21 that veteran liquidator Nicky Tan Ng Kuang had been appointed as an inspector under the Companies Act to investigate the affairs of Megaspeed and three other companies"
+    },
+    {
+      "id": "c31",
+      "text": "The three other companies are Monster Investment, Aurica and Luxuriate Your Life.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441"
+      ],
+      "evidence_excerpt": "Monster Investment, Aurica and Luxuriate Your Life"
+    },
+    {
+      "id": "c32",
+      "text": "Financial statements filed by Megaspeed showed a substantial increase in revenue and assets in the 2025 financial year.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441"
+      ],
+      "evidence_excerpt": "financial statements filed by Megaspeed showed a substantial increase in its revenue and assets in the 2025 financial year"
+    },
+    {
+      "id": "c33",
+      "text": "The inspector is empowered to examine the companies' broader affairs.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.straitstimes.com/singapore/courts-crime/megaspeed-handed-2-charges-over-crime-benefits-involving-more-than-210-4-million"
+      ],
+      "evidence_excerpt": "will be empowered to examine the companies’ broader affairs"
+    },
+    {
+      "id": "c34",
+      "text": "Such an examination could include the companies' business activities, financial dealings and management.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.straitstimes.com/singapore/courts-crime/megaspeed-handed-2-charges-over-crime-benefits-involving-more-than-210-4-million"
+      ],
+      "evidence_excerpt": "These could include their business activities, financial dealings and management."
+    },
+    {
+      "id": "c35",
+      "text": "Megaspeed chief executive and chairman James Tan is Monster Investment's sole director and owns Megaspeed's parent company, Swiftdata.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+      ],
+      "evidence_excerpt": "Megaspeed CEO and Chairman James Tan is Monster Investment's sole director and owns Megaspeed's parent company, Swiftdata."
+    },
+    {
+      "id": "c36",
+      "text": "The United States added Megaspeed to its Entity List, a trade blacklist, on Nov 23.",
+      "type": "date",
+      "source_urls": [
+        "https://www.businesstimes.com.sg/singapore/megaspeed-charged-conspiring-illegally-transfer-nvidia-chip-servers"
+      ],
+      "evidence_excerpt": "The US added Megaspeed to its Entity List, a trade blacklist , on Nov 23."
+    },
+    {
+      "id": "c37",
+      "text": "Megaspeed has not been charged in the United States.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.businesstimes.com.sg/singapore/megaspeed-charged-conspiring-illegally-transfer-nvidia-chip-servers"
+      ],
+      "evidence_excerpt": "The company has not been charged in the US."
+    },
+    {
+      "id": "c38",
+      "text": "Federal prosecutors said in an indictment unsealed on Dec 8 that Chinese executive Shuwei \"Sam\" Shao allegedly worked on behalf of Megaspeed.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+      ],
+      "evidence_excerpt": "federal prosecutors said in an indictment unsealed Dec. 8 that Chinese executive Shuwei \"Sam\" Shao, who allegedly worked on behalf of Megaspeed"
+    },
+    {
+      "id": "c39",
+      "text": "The indictment alleges Shao conspired with two co-defendants and others to divert servers containing advanced Nvidia chips to China, including on behalf of Megaspeed and its customers.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+      ],
+      "evidence_excerpt": "conspired with two co-defendants and others to divert servers containing advanced Nvidia chips to China, including on behalf of Megaspeed and its customers."
+    },
+    {
+      "id": "c40",
+      "text": "Megaspeed has denied the diversion allegations and said it never authorized Shao to act on its behalf.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+      ],
+      "evidence_excerpt": "Megaspeed has denied the diversion allegations and said it never authorized Shao to act on its behalf."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison",
+      "context",
+      "explainer"
+    ],
+    "note": "The article cross-checks court reporting and police statements, explains the CDSA, the H800 and the Entity List, and places the new charges against the earlier Aperia and Superphi cases and the separate US indictment."
+  },
+  "cover_scene": "The Singapore State Courts building behind rows of server racks and computer chips in the foreground.",
+  "generation": {
+    "provider": "deepseek",
+    "model": "deepseek-v4.1-flash-1214",
+    "generated_at": "2026-12-28T14:04:41+00:00"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  },
+  "commentary": {
+    "en": "The charges change the Megaspeed case from a regulatory question about export controls into a criminal proceeds case, but they do not yet answer the question at the heart of it: whether the chips actually reached China and who knew. The two counts concern the handling of servers that prosecutors say were crime benefits, not the export rules themselves. The Feb 22 hearing and the Companies Act inspection are now the places to watch; until then, the public record shows a chain of allegations, not a proven destination.",
+    "it": "Le accuse spostano il caso Megaspeed da una questione regolatoria sui controlli delle esportazioni a un procedimento penale sui proventi di reato, ma non rispondono ancora alla domanda centrale: se i chip siano davvero arrivati in Cina e chi lo sapesse. I due capi d'accusa riguardano la gestione di server che secondo l'accusa sono benefici di reato, non le norme sull'esportazione in sé. Ora i momenti da seguire sono l'udienza del 22 febbraio e l'ispezione prevista dalla legge sulle società; fino ad allora il quadro pubblico mostra una catena di accuse, non una destinazione provata."
+  }
+}
