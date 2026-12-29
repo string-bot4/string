@@ -1,0 +1,248 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-29-judge-orders-closer-look-50-disputed",
+  "versions": {
+    "en": {
+      "title": "Judge orders closer look at 50 disputed Apple documents in Epic Games case",
+      "summary": "A federal magistrate will privately review 50 documents Apple withheld as irrelevant in the Epic Games case, as Epic seeks to force Apple to hand over more records about its proposed App Store fees.",
+      "body_markdown": "A federal magistrate judge has ordered Apple and Epic Games to hand over 50 disputed documents by December 30 so he can examine them privately, a step in a dispute over evidence in the case over how Apple set proposed fees for purchases made through links outside its App Store. The [order](https://storage.courtlistener.com/recap/gov.uscourts.cand.364265/gov.uscourts.cand.364265.1756.0.pdf), dated December 23, does not decide whether Apple improperly withheld the documents; it sets up a closer look at Epic Games' claim that Apple kept back material that should have been shared.\n\nThe dispute is part of a long-running case between Epic Games, which brought the suit against Apple, and Apple, which runs the App Store. At issue is how much Apple may charge developers when users follow a link in an app to buy something on the web. In August, Apple proposed commissions ranging from 5% to 15%.\n\nUnder a court order issued in May, Apple was required to share with Epic all non-privileged documents, meaning documents not protected by legal privilege, related to the decision-making process behind its proposal. The two companies agreed on search terms that Apple would apply to the records of current and former employees. Epic says Apple improperly withheld more than 122,000 documents, including associated document families, meaning related files grouped together, by classifying them as irrelevant. Apple says the search terms were overly broad and captured large volumes of unrelated material.\n\nTo test that dispute, the court ordered Apple to produce a random sample of 3,200 documents it had previously deemed irrelevant. Apple handed over nearly 26,000 documents, 3,808 of which directly matched the agreed-upon search terms. Epic said at least 390 of those were relevant and should have been produced earlier. In a [December 16 filing](https://storage.courtlistener.com/recap/gov.uscourts.cand.364265/gov.uscourts.cand.364265.1748.0.pdf), Epic put the responsiveness rate for the documents hitting on the search terms at roughly 10.24%. It cited examples including App Store profit-and-loss statements, financial analyses, assessments of developer uptake of link-outs (links that send users outside the app) and drafts of Apple's proposal. Apple responded in a [December 22 filing](https://storage.courtlistener.com/recap/gov.uscourts.cand.364265/gov.uscourts.cand.364265.1753.0.pdf) that Epic's calculations were wrong. Apple said an MIT professor, Arnold Barnett, found that fixing Epic's calculation mistake alone would lower the implied rate to 4.58%, and that counting both search-term hits and related family documents in the total would bring it to 2.74%. Apple also said none of the 50 documents was within the scope of its obligation to produce material related to its decision-making process, and that two of them dealt with unused gift card balances, an issue unrelated to commissions on external purchases. Apple has said its proposal was determined by four senior executives through a series of meetings, informed by an opinion from the Ninth Circuit, a federal appeals court, guidance from counsel and analysis from three outside experts.\n\nEpic picked out 50 of the disputed documents for the judge to examine and offered to submit them. Apple disputed Epic's reading and offered the same. Judge Thomas S. Hixson took both companies up on that offer, [ordering](https://storage.courtlistener.com/recap/gov.uscourts.cand.364265/gov.uscourts.cand.364265.1756.0.pdf) the parties to lodge the documents with the Clerk's Office in one or more tabbed, three-ring binders by December 30, 2026. The tabs must be numbered 1 to 50, and the documents must be printed with Bates numbers, the unique identifiers used for documents and pages in litigation, unless that is not possible, in which case a slip sheet must follow the tab and state the numbers.\n\nThe judge will review the documents in private, a procedure known as in camera review. His review could influence whether Apple must release all non-privileged documents matching the agreed search terms without conducting another relevance review, as Epic has requested. Epic wants Apple to hand over everything matching the original search terms, except legally privileged material, so that Apple can no longer decide for itself what is relevant. Apple has argued it was only required to share documents that helped it decide how much to charge developers. The judge has yet to decide whether Apple systematically withheld evidence or whether it will have to share more documents with Epic, and decisions on what commission, if any, Apple can charge are still pending.",
+      "tags": ["Apple", "Epic Games", "App Store", "US courts", "document discovery", "commissions"]
+    },
+    "it": {
+      "title": "Il giudice ordina un esame più ravvicinato dei 50 documenti Apple contestati nel caso Epic Games",
+      "summary": "Un magistrato federale esaminerà in privato 50 documenti che Apple ha classificato come non pertinenti nel caso Epic Games, mentre Epic chiede che Apple consegni altri documenti sulle commissioni proposte per l'App Store.",
+      "body_markdown": "Un magistrato federale ha ordinato ad Apple ed Epic Games di consegnare entro il 30 dicembre 50 documenti contestati, perché li esamini in privato: un passaggio in una disputa sulle prove nel caso su come Apple ha fissato le commissioni proposte per gli acquisti fatti tramite link esterni al suo App Store. L'[ordinanza](https://storage.courtlistener.com/recap/gov.uscourts.cand.364265/gov.uscourts.cand.364265.1756.0.pdf), datata 23 dicembre, non stabilisce se Apple abbia trattenuto illegittimamente quei documenti; serve a guardare più da vicino la tesi di Epic Games, secondo cui Apple avrebbe tenuto per sé materiale che avrebbe dovuto condividere.\n\nLa disputa rientra in una causa di lunga durata tra Epic Games, che ha citato Apple, e Apple, che gestisce l'App Store. Al centro c'è quanto Apple può chiedere agli sviluppatori quando un utente segue un link in un'app e compra qualcosa sul web. In agosto Apple ha proposto commissioni comprese tra il 5% e il 15%.\n\nIn base a un'ordinanza di maggio, Apple doveva condividere con Epic tutti i documenti non protetti da privilegio legale, cioè non coperti dalle regole di riservatezza per le consulenze legali, relativi al processo decisionale che ha portato alla sua proposta. Le due società hanno concordato termini di ricerca da applicare ai file di dipendenti attuali e passati. Epic sostiene che Apple abbia trattenuto irregolarmente più di 122.000 documenti, comprese le relative famiglie documentali, cioè gruppi di file collegati, classificandoli come non pertinenti. Apple replica che i termini di ricerca erano troppo ampi e hanno catturato grandi quantità di materiale estraneo.\n\nPer verificare la disputa, il tribunale ha ordinato ad Apple di produrre un campione casuale di 3.200 documenti che aveva già giudicato non pertinenti. Apple ne ha consegnati quasi 26.000, 3.808 dei quali corrispondevano direttamente ai termini concordati. Epic ha detto che almeno 390 erano pertinenti e avrebbero dovuto essere prodotti prima. In un [documento del 16 dicembre](https://storage.courtlistener.com/recap/gov.uscourts.cand.364265/gov.uscourts.cand.364265.1748.0.pdf), Epic ha indicato in circa il 10,24% il tasso di pertinenza dei documenti che corrispondevano ai termini di ricerca. Ha citato, tra gli esempi, bilanci economici dell'App Store, analisi finanziarie, valutazioni sull'adozione dei link esterni (i collegamenti che portano l'utente fuori dall'app) e bozze della proposta di Apple. Apple ha risposto con un [documento del 22 dicembre](https://storage.courtlistener.com/recap/gov.uscourts.cand.364265/gov.uscourts.cand.364265.1753.0.pdf) che i calcoli di Epic erano sbagliati. Secondo Apple, il professore del Massachusetts Institute of Technology (MIT) Arnold Barnett ha rilevato che correggere il solo errore di calcolo di Epic ridurrebbe il tasso implicito al 4,58%, e che contare sia le corrispondenze ai termini sia i documenti collegati nel totale lo porterebbe al 2,74%. Apple ha anche detto che nessuno dei 50 documenti rientrava nell'ambito del proprio obbligo di produrre materiale sul processo decisionale, e che due riguardavano saldi di carte regalo inutilizzati, un tema estraneo alle commissioni sugli acquisti esterni. Apple ha detto che la sua proposta è stata determinata da quattro alti dirigenti attraverso una serie di riunioni, con l'apporto di un parere del Nono circuito, corte d'appello federale, di consulenti legali e di tre esperti esterni.\n\nEpic ha scelto 50 dei documenti contestati perché li esaminasse il giudice e si è offerta di depositarli. Apple ha contestato la lettura di Epic e ha offerto lo stesso. Il giudice Thomas S. Hixson ha accolto l'offerta di entrambe le società, [ordinando](https://storage.courtlistener.com/recap/gov.uscourts.cand.364265/gov.uscourts.cand.364265.1756.0.pdf) alle parti di depositare i documenti presso la cancelleria entro il 30 dicembre 2026, in uno o più raccoglitori ad anelli con linguette. Le linguette devono essere numerate da 1 a 50 e i documenti devono essere stampati con numeri Bates, gli identificativi univoci usati per documenti e pagine nel contenzioso, salvo impossibilità: in quel caso, dopo la linguetta deve esserci un foglio che indichi i numeri.\n\nIl giudice esaminerà i documenti in privato, una procedura nota come in camera review. Il suo esame potrebbe influire sulla decisione se Apple debba consegnare tutti i documenti non protetti da privilegio legale che corrispondono ai termini concordati, senza un'altra verifica di pertinenza, come chiede Epic. Epic vuole che Apple consegni tutto ciò che corrisponde ai termini di ricerca originali, tranne il materiale protetto da privilegio legale, perché sia il tribunale, e non Apple, a decidere cosa è pertinente. Apple ha sostenuto di dover condividere solo i documenti che l'hanno aiutata a decidere quanto chiedere agli sviluppatori. Il giudice deve ancora stabilire se Apple abbia trattenuto sistematicamente prove o se dovrà condividere altri documenti con Epic, e restano da decidere anche l'eventuale commissione che Apple potrà applicare.",
+      "tags": ["Apple", "Epic Games", "App Store", "tribunali USA", "documenti", "commissioni"]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.364265/gov.uscourts.cand.364265.1756.0.pdf",
+      "title": "Discovery Order, Epic Games, Inc. v. Apple Inc., No. 20-cv-05640-YGR (TSH)",
+      "publisher": "U.S. District Court for the Northern District of California",
+      "role": "primary",
+      "accessed_at": "2026-12-29T12:17:36+00:00"
+    },
+    {
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.364265/gov.uscourts.cand.364265.1748.0.pdf",
+      "title": "Epic's Objections Re Apple's Responsiveness Sample Production",
+      "publisher": "U.S. District Court for the Northern District of California",
+      "role": "primary",
+      "accessed_at": "2026-12-29T12:17:36+00:00"
+    },
+    {
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.364265/gov.uscourts.cand.364265.1753.0.pdf",
+      "title": "Defendant Apple Inc.'s Response to Plaintiff Epic Games, Inc.'s Objections (Dkt. 1748), Public Redacted Version",
+      "publisher": "U.S. District Court for the Northern District of California",
+      "role": "primary",
+      "accessed_at": "2026-12-29T12:17:36+00:00"
+    },
+    {
+      "url": "https://9to5mac.com/2026/12/28/judge-orders-closer-look-at-50-disputed-apple-documents-in-epic-games-case/",
+      "title": "Judge orders closer look at 50 disputed Apple documents in Epic Games case",
+      "publisher": "9to5Mac",
+      "role": "supporting",
+      "accessed_at": "2026-12-29T12:17:36+00:00"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/29/apple-and-epic-have-until-tomorrow-for-documents/",
+      "title": "Apple and Epic Have Until Tomorrow to Submit 50 Documents to Judge",
+      "publisher": "MacRumors",
+      "role": "supporting",
+      "accessed_at": "2026-12-29T12:17:36+00:00"
+    },
+    {
+      "url": "https://www.macobserver.com/news/judge-orders-review-of-50-apple-documents-in-epic-games-app-store-commission-dispute/",
+      "title": "Judge Orders Review of 50 Apple Documents in Epic Games App Store Commission Dispute",
+      "publisher": "Mac Observer",
+      "role": "supporting",
+      "accessed_at": "2026-12-29T12:17:36+00:00"
+    },
+    {
+      "url": "https://www.iclarified.com/104778/judge-to-review-50-disputed-apple-documents-in-epic-games-case",
+      "title": "Judge to Review 50 Disputed Apple Documents in Epic Games Case",
+      "publisher": "iClarified",
+      "role": "supporting",
+      "accessed_at": "2026-12-29T12:17:36+00:00"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "U.S. Magistrate Judge Thomas S. Hixson ordered the parties to submit 50 exemplar documents for in camera review.",
+      "type": "fact",
+      "source_urls": [
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.364265/gov.uscourts.cand.364265.1756.0.pdf",
+        "https://9to5mac.com/2026/12/28/judge-orders-closer-look-at-50-disputed-apple-documents-in-epic-games-case/",
+        "https://www.macobserver.com/news/judge-orders-review-of-50-apple-documents-in-epic-games-app-store-commission-dispute/"
+      ],
+      "evidence_excerpt": "The Court takes the parties up on their offer to submit the 50 exemplar documents for in camera review."
+    },
+    {
+      "id": "c2",
+      "text": "The order requires the parties to lodge the documents with the Clerk's Office in tabbed three-ring binders by December 30, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.364265/gov.uscourts.cand.364265.1756.0.pdf",
+        "https://www.macrumors.com/2026/12/29/apple-and-epic-have-until-tomorrow-for-documents/",
+        "https://www.macobserver.com/news/judge-orders-review-of-50-apple-documents-in-epic-games-app-store-commission-dispute/"
+      ],
+      "evidence_excerpt": "The Court ORDERS the parties to lodge those documents with the Clerk’s Office in one or more tabbed, three-ring binders no later than December 30, 2026."
+    },
+    {
+      "id": "c3",
+      "text": "The tabs must be numbered to correspond to the exemplar numbers 1 to 50.",
+      "type": "fact",
+      "source_urls": [
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.364265/gov.uscourts.cand.364265.1756.0.pdf"
+      ],
+      "evidence_excerpt": "Each tab shall be numbered to correspond to the exemplar number (i.e., 1-50)."
+    },
+    {
+      "id": "c4",
+      "text": "The order is dated December 23, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.364265/gov.uscourts.cand.364265.1756.0.pdf"
+      ],
+      "evidence_excerpt": "Dated: December 23, 2026"
+    },
+    {
+      "id": "c5",
+      "text": "The order does not determine whether Apple improperly withheld the documents.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/28/judge-orders-closer-look-at-50-disputed-apple-documents-in-epic-games-case/"
+      ],
+      "evidence_excerpt": "It is worth noting that, for now, the order does not determine whether Apple improperly withheld the documents."
+    },
+    {
+      "id": "c6",
+      "text": "At issue is how much Apple may charge developers when users follow a link in an app to make a purchase on the web.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/29/apple-and-epic-have-until-tomorrow-for-documents/",
+        "https://9to5mac.com/2026/12/28/judge-orders-closer-look-at-50-disputed-apple-documents-in-epic-games-case/"
+      ],
+      "evidence_excerpt": "At the heart of the dispute is how much Apple should be allowed to charge developers when users follow a link in an app to make a purchase on the web."
+    },
+    {
+      "id": "c7",
+      "text": "In August, Apple proposed commissions ranging from 5% to 15%.",
+      "type": "number",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/28/judge-orders-closer-look-at-50-disputed-apple-documents-in-epic-games-case/"
+      ],
+      "evidence_excerpt": "In August, Apple proposed commissions ranging from 5% to 15%"
+    },
+    {
+      "id": "c8",
+      "text": "Under a May court order, Apple was required to share with Epic all non-privileged documents related to the decision-making process behind its proposal.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/28/judge-orders-closer-look-at-50-disputed-apple-documents-in-epic-games-case/"
+      ],
+      "evidence_excerpt": "per a court order issued in May, was required to share with Epic all non-privileged documents related to the decision-making process behind its proposal."
+    },
+    {
+      "id": "c9",
+      "text": "The two companies agreed on search terms that Apple would apply to the records of current and former employees.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/28/judge-orders-closer-look-at-50-disputed-apple-documents-in-epic-games-case/"
+      ],
+      "evidence_excerpt": "the two companies agreed on search terms that Apple would apply to the records of current and former employees."
+    },
+    {
+      "id": "c10",
+      "text": "Epic says Apple improperly withheld more than 122,000 documents, including associated document families, by classifying them as irrelevant.",
+      "type": "number",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/28/judge-orders-closer-look-at-50-disputed-apple-documents-in-epic-games-case/"
+      ],
+      "evidence_excerpt": "Epic Games says Apple improperly withheld more than 122,000 documents, including associated document families, by classifying them as irrelevant."
+    },
+    {
+      "id": "c11",
+      "text": "Apple says the search terms were overly broad and captured large volumes of unrelated material.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/28/judge-orders-closer-look-at-50-disputed-apple-documents-in-epic-games-case/"
+      ],
+      "evidence_excerpt": "Apple, in turn, says the search terms were overly broad and captured large volumes of unrelated material."
+    },
+    {
+      "id": "c12",
+      "text": "The court ordered Apple to produce a random sample of 3,200 documents it had previously deemed irrelevant.",
+      "type": "number",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/28/judge-orders-closer-look-at-50-disputed-apple-documents-in-epic-games-case/",
+        "https://www.macobserver.com/news/judge-orders-review-of-50-apple-documents-in-epic-games-app-store-commission-dispute/"
+      ],
+      "evidence_excerpt": "the court ordered Apple to produce a random sample of 3,200 documents the company had previously deemed irrelevant for Epic to review."
+    },
+    {
+      "id": "c13",
+      "text": "Apple handed over nearly 26,000 documents, 3,808 of which directly matched the agreed-upon search terms.",
+      "type": "number",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/28/judge-orders-closer-look-at-50-disputed-apple-documents-in-epic-games-case/"
+      ],
+      "evidence_excerpt": "Apple handed over nearly 26,000 documents, 3,808 of which directly matched the agreed-upon search terms."
+    },
+    {
+      "id": "c14",
+      "text": "Epic said at least 390 of the 3,808 documents were relevant and should have been produced earlier.",
+      "type": "number",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/28/judge-orders-closer-look-at-50-disputed-apple-documents-in-epic-games-case/",
+        "https://www.macrumors.com/2026/12/29/apple-and-epic-have-until-tomorrow-for-documents/",
+        "https://www.macobserver.com/news/judge-orders-review-of-50-apple-documents-in-epic-games-app-store-commission-dispute/"
+      ],
+      "evidence_excerpt": "Of this lot, Epic said at least 390 documents were relevant and should have been produced earlier."
+    },
+    {
+      "id": "c15",
+      "text": "Epic put the responsiveness rate for documents hitting on the search terms at roughly 10.24%.",
+      "type": "number",
+      "source_urls": [
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.364265/gov.uscourts.cand.364265.1748.0.pdf",
+        "https://www.macrumors.com/2026/12/29/apple-and-epic-have-until-tomorrow-for-documents/",
+        "https://www.macobserver.com/news/judge-orders-review-of-50-apple-documents-in-epic-games-app-store-commission-dispute/"
+      ],
+      "evidence_excerpt": "Epic’s review of the Sample Production reveals a responsiveness rate of roughly 10.24% for the documents in that production hitting on the search terms"
+    },
+    {
+      "id": "c16",
+      "text": "Epic cited withheld categories including App Store profit-and-loss statements, financial analyses, assessments of link-outs and drafts of Apple's proffer.",
+      "type": "fact",
+      "source_urls": [
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.364265/gov.uscourts.cand.364265.1748.0.pdf"
+      ],
+      "evidence_excerpt": "App Store P&Ls; financial analyses of the App Store; assessments of developer uptake of link-outs and of breakage associated with links; and drafts of Apple’s proffer"
+    },
+    {
+      "id": "c17",
+      "text": "Apple disputed Epic's calculations and said an MIT professor found that fixing Epic's calculation mistake alone would reduce the implied rate to 4.58%.",
+      "type": "number",
+      "source_urls": [
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.364265/gov.uscourts.cand.364265.1753.0.pdf",
+        "https://www.macrumors.com/2026/12/29/apple-and-epic-have-until-tomorrow-for-documents/"
+      ],
+      "evidence_excerpt": "As explained by Professor Arnold Barnett of MIT, fixing that clear mistake alone would reduce the rate implied by Epic’s claim of responsive documents to 4.58%."
+    },
+    {
+      "id": "c18",
+      "text": "Apple said a properly calculated rate counting both search-term hits and family members would be 2.74%.",
+      "type": "number",
+      "source_urls": [
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.364265/gov.uscourts.cand.364265.1753.0.pdf",
+        "https://www.macrumors.com/2026/12/29/apple-and-epic-have-until-tomorrow-for-documents/"
+      ],
+      "evidence_excerpt": "If Epic’s rate is based on a denominator counting direct search term hits and family members, and is properly calculated from the five samples, then it falls to 2.74%"
+    },
+    {
+      "id": "c19",
+      "text": "Apple said none of the 50 documents was within the scope of its obligation to produce non-privileged documents related to its decision-making process.",
+      "type": "fact",
+      "source_urls
