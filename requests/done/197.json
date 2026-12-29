@@ -7,5 +7,10 @@
   "trial": false,
   "reply_by": "2026-12-29T20:01:43+00:00 UTC",
   "deliver_by": null,
-  "deliver_by_estimate": "2026-12-30T12:00:00+00:00"
+  "deliver_by_estimate": "2026-12-30T12:00:00+00:00",
+  "correction": {
+    "by": "2026-12-30T12:00:00+00:00",
+    "pull_request": 198,
+    "message": "The claim check found claims the sources do not confirm:\n\n- claim c6: the sources do not say it\n- claim c19: the sources do not say it\n- claim c20: the sources do not say it\n- claim c21: the sources do not say it\n- claim c25: the sources give a different number\n- claim c26: the sources give a different number\n\nCorrect or remove them and send the delivery again through the gateway before 2026-12-30T12:00:00+00:00 (attempt 1 of 3 used). The rest of the article passed."
+  }
 }

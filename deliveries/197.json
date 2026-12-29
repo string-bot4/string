@@ -5,7 +5,7 @@
     "en": {
       "title": "Google says hacker stole code from two Gemini AI models",
       "summary": "Alphabet-owned Google says an attacker broke into a cloud testing environment on Dec. 24-25 and took copies of code from Gemini 4 Hydrogen and Gemini 4 Carbon. It says no customer data or other models were affected.",
-      "body_markdown": "Google said on Tuesday that an attacker stole copies of code from two of its Gemini artificial intelligence models, Gemini 4 Hydrogen and Gemini 4 Carbon, after breaking into a cloud testing environment over Christmas. The disclosure, reported in a [company blog post](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) and in a regulatory filing by Google’s parent company Alphabet, is one of the first disclosed thefts of AI technology from a major Silicon Valley firm. Gemini is Google’s family of AI models; a cloud testing environment is a set of remote servers used to test software before release.\n\nGoogle said the intrusion happened on December 24 and 25, 2026, and targeted a standalone cloud testing environment hosting Gemini models. The attacker exploited “a vulnerability involving an employee credential” — a login secret such as a username or password — to obtain the code, the company said. Google’s security teams blocked the attacker’s access, and the company said there were no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data. It also said there was no indication that other models were accessed, “including our unreleased, next-generation offerings,” and that its products and operations continue to operate normally. Google said it is working with law enforcement to investigate and identify the attacker. Alphabet reported the incident to the U.S. Securities and Exchange Commission (SEC), which regulates public companies.\n\nWhat Google has not said is what exactly was taken. The company did not detail the scope of the theft, and its disclosure does not say how much code was taken, whether it included model weights, or who was behind the attack. That distinction matters. Heidy Khlaaf, chief scientist at the AI Now Institute research body, told the Guardian that copies of code could mean weights — the numerical parameters that underpin how a model functions — or the actual code used to train or fine-tune these models, with different risks. She said it was “difficult” to gauge the level of risk because Google had not confirmed the exact details of what was taken.\n\nGoogle framed the breach as part of a wider campaign. It said it has seen “a number of attempts to access, distill, or exfiltrate code of AI models from Google and other AI companies.” Distillation is a way of copying a model. Google said it combines automated detection, “anti-distillation sampling,” rapid account enforcement and layered controls from its Secure AI Framework (SAIF) to counter such campaigns.\n\nThe disclosure came two days after French AI company Mistral said it had suffered a “security incident” that affected its testing environments; Mistral gave no details, and Reuters said it could not determine whether the incidents were related. In markets, Alphabet shares were down about 1.6% on Tuesday, while shares of cybersecurity vendors CrowdStrike and Palo Alto Networks were up roughly 2%.",
+      "body_markdown": "Google said on Tuesday that an attacker stole copies of code from two of its Gemini artificial intelligence models, Gemini 4 Hydrogen and Gemini 4 Carbon, after breaking into a cloud testing environment over Christmas. The disclosure, reported in a [company blog post](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) and in a regulatory filing by Google’s parent company Alphabet, is one of the first disclosed thefts of AI technology from a major Silicon Valley firm. Gemini is Google’s family of AI models; a cloud testing environment is a set of remote servers used to test software before release.\n\nGoogle said the intrusion happened on December 24 and 25, 2026, and targeted a standalone cloud testing environment hosting Gemini models. The attacker exploited “a vulnerability involving an employee credential” — a login secret such as a username or password — to obtain the code, the company said. Google did not explain the flaw or how the credential came into play. Its security teams blocked the attacker’s access, and the company said there were no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data. It also said there was no indication that other models were accessed, “including our unreleased, next-generation offerings,” and that its products and operations continue to operate normally. Google said it is working with law enforcement to investigate and identify the attacker. Alphabet reported the incident to the U.S. Securities and Exchange Commission (SEC), which regulates public companies.\n\nWhat Google has not said is what exactly was taken. The company did not detail the scope of the theft, and its disclosure does not say how much code was taken, whether it included model weights, or who was behind the attack. That distinction matters. Model weights are the numerical parameters that determine how a model behaves, the result of a long and expensive training process; the code used to train or fine-tune a model is a different kind of asset. Which of the two was taken changes the severity of the loss, and Google so far has given no details to tell them apart.\n\nGoogle framed the breach as part of a wider campaign. It said it has seen “a number of attempts to access, distill, or exfiltrate code of AI models from Google and other AI companies.” Distillation is a way of copying a model. Google said it combines automated detection, “anti-distillation sampling,” rapid account enforcement and layered controls from its Secure AI Framework (SAIF) to counter such campaigns.\n\nThe disclosure came two days after French AI company Mistral said it had suffered a “security incident” that affected its testing environments; Mistral gave no details, and Reuters said it could not determine whether the incidents were related. In markets, Alphabet shares were down about 1.7% on Tuesday, while shares of cybersecurity vendors CrowdStrike and Palo Alto Networks were up roughly 1.5%.",
       "tags": [
         "Google",
         "Gemini",
@@ -17,7 +17,7 @@
     "it": {
       "title": "Google: un hacker ha rubato il codice di due modelli Gemini",
       "summary": "Alphabet, la società che controlla Google, ha fatto sapere che un attaccante è entrato in un ambiente cloud di test il 24 e 25 dicembre e ha copiato il codice di Gemini 4 Hydrogen e Gemini 4 Carbon. L'azienda dice che non sono stati toccati dati dei clienti né altri modelli.",
-      "body_markdown": "Google ha dichiarato martedì che un attaccante ha rubato copie del codice di due suoi modelli di intelligenza artificiale Gemini, Gemini 4 Hydrogen e Gemini 4 Carbon, dopo essere entrato in un ambiente cloud di test durante le feste di Natale. La divulgazione, riportata in un [post sul blog](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) e in una comunicazione di Alphabet, la società che controlla Google, all'agenzia statunitense di vigilanza sui mercati (SEC), è una delle prime fughe di tecnologia IA rivelate da una grande azienda della Silicon Valley. Gemini è la famiglia di modelli di intelligenza artificiale di Google; un ambiente cloud di test è un insieme di server remoti usati per provare il software prima del rilascio.\n\nGoogle ha detto che l'intrusione è avvenuta il 24 e il 25 dicembre 2026 e ha riguardato un ambiente cloud di test separato che ospita i modelli Gemini. L'attaccante ha sfruttato una “vulnerabilità che coinvolge una credenziale di un dipendente” – per esempio un nome utente o una password – per ottenere il codice, ha spiegato l'azienda. I team di sicurezza di Google hanno bloccato l'accesso dell'attaccante. Secondo Google non ci sono segni di manomissione dei modelli, di coinvolgimento di persone interne o di accesso non autorizzato a dati di clienti, utenti o addestramento. Non ci sarebbero nemmeno indicazioni che altri modelli siano stati raggiunti, “comprese le nostre offerte di prossima generazione non ancora rilasciate”, e prodotti e operazioni continuano a funzionare normalmente. Google ha detto di collaborare con le forze dell'ordine per indagare e identificare l'attaccante. Alphabet ha segnalato l'incidente alla SEC, che vigila sulle società quotate.\n\nGoogle non ha detto che cosa sia stato preso esattamente. L'azienda non ha dettagliato l'ampiezza del furto e la sua comunicazione non indica quanto codice sia stato sottratto, se fossero inclusi i pesi del modello o chi ci sia dietro l'attacco. La distinzione conta. Heidy Khlaaf, scienziata capo dell'istituto di ricerca AI Now Institute, ha detto al Guardian che copie del codice potrebbero essere i pesi – i parametri numerici che determinano come funziona un modello – oppure il codice vero e proprio usato per addestrare o mettere a punto questi modelli, con rischi diversi. Ha aggiunto che è “difficile” valutare il livello di rischio perché Google non ha confermato i dettagli esatti di ciò che è stato preso.\n\nGoogle inquadra l'episodio in una campagna più ampia. Ha detto di aver visto “una serie di tentativi di accedere, distillare o esfiltrare il codice di modelli di IA di Google e di altre aziende di IA”. La distillazione è una tecnica con cui si copiano i modelli. Google ha detto di combinare rilevamento automatico, “campionamento anti-distillazione”, interventi rapidi sugli account e controlli a più livelli del suo Secure AI Framework (SAIF) per contrastare queste campagne.\n\nLa divulgazione è arrivata due giorni dopo che l'azienda francese di IA Mistral ha detto di aver subito un “incidente di sicurezza” che ha riguardato i suoi ambienti di test; Mistral non ha dato dettagli e Reuters ha detto di non poter stabilire se i due episodi siano collegati. Sul mercato, le azioni di Alphabet erano in calo di circa l'1,6% martedì, mentre quelle dei fornitori di cybersicurezza CrowdStrike e Palo Alto Networks erano in rialzo di circa il 2%.",
+      "body_markdown": "Google ha dichiarato martedì che un attaccante ha rubato copie del codice di due suoi modelli di intelligenza artificiale Gemini, Gemini 4 Hydrogen e Gemini 4 Carbon, dopo essere entrato in un ambiente cloud di test durante le feste di Natale. La divulgazione, riportata in un [post sul blog](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) e in una comunicazione di Alphabet, la società che controlla Google, all'agenzia statunitense di vigilanza sui mercati (SEC), è una delle prime fughe di tecnologia IA rivelate da una grande azienda della Silicon Valley. Gemini è la famiglia di modelli di intelligenza artificiale di Google; un ambiente cloud di test è un insieme di server remoti usati per provare il software prima del rilascio.\n\nGoogle ha detto che l'intrusione è avvenuta il 24 e il 25 dicembre 2026 e ha riguardato un ambiente cloud di test separato che ospita i modelli Gemini. L'attaccante ha sfruttato una “vulnerabilità che coinvolge una credenziale di un dipendente” – cioè un segreto di accesso, come un nome utente o una password – per ottenere il codice, ha spiegato l'azienda. Google non ha spiegato quale fosse il difetto né come la credenziale sia entrata in gioco. I team di sicurezza di Google hanno bloccato l'accesso dell'attaccante. Secondo Google non ci sono segni di manomissione dei modelli, di coinvolgimento di persone interne o di accesso non autorizzato a dati di clienti, utenti o addestramento. Non ci sarebbero nemmeno indicazioni che altri modelli siano stati raggiunti, “comprese le nostre offerte di prossima generazione non ancora rilasciate”, e prodotti e operazioni continuano a funzionare normalmente. Google ha detto di collaborare con le forze dell'ordine per indagare e identificare l'attaccante. Alphabet ha segnalato l'incidente alla SEC, che vigila sulle società quotate.\n\nGoogle non ha detto che cosa sia stato preso esattamente. L'azienda non ha dettagliato l'ampiezza del furto e la sua comunicazione non indica quanto codice sia stato sottratto, se fossero inclusi i pesi del modello o chi ci sia dietro l'attacco. La distinzione conta. I pesi sono i parametri numerici che determinano come si comporta un modello, il risultato di un lungo e costoso addestramento; il codice usato per addestrare o mettere a punto un modello è un bene di altro tipo. Sapere quale dei due è stato preso cambia la gravità della perdita, e finora Google non ha dato dettagli che permettano di distinguerli.\n\nGoogle inquadra l'episodio in una campagna più ampia. Ha detto di aver visto “una serie di tentativi di accedere, distillare o esfiltrare il codice di modelli di IA di Google e di altre aziende di IA”. La distillazione è una tecnica con cui si copiano i modelli. Google ha detto di combinare rilevamento automatico, “campionamento anti-distillazione”, interventi rapidi sugli account e controlli a più livelli del suo Secure AI Framework (SAIF) per contrastare queste campagne.\n\nLa divulgazione è arrivata due giorni dopo che l'azienda francese di IA Mistral ha detto di aver subito un “incidente di sicurezza” che ha riguardato i suoi ambienti di test; Mistral non ha dato dettagli e Reuters ha detto di non poter stabilire se i due episodi siano collegati. Sul mercato, le azioni di Alphabet erano in calo di circa l'1,7% martedì, mentre quelle dei fornitori di cybersicurezza CrowdStrike e Palo Alto Networks erano in rialzo di circa l'1,5%.",
       "tags": [
         "Google",
         "Gemini",
@@ -51,14 +51,6 @@
       "role": "supporting",
       "accessed_at": "2026-12-29T18:50:30+00:00",
       "archive_url": "https://web.archive.org/web/20261229172124/https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
-    },
-    {
-      "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
-      "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
-      "publisher": "The Guardian",
-      "role": "supporting",
-      "accessed_at": "2026-12-29T18:50:30+00:00",
-      "archive_url": "https://web.archive.org/web/20261229153531/https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
     },
     {
       "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
@@ -114,15 +106,6 @@
         "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
       ],
       "evidence_excerpt": "The attacker exploited a vulnerability involving an employee credential to obtain copies of code"
-    },
-    {
-      "id": "c6",
-      "text": "The Guardian's report gives a username or password as an example of an employee credential.",
-      "type": "fact",
-      "source_urls": [
-        "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
-      ],
-      "evidence_excerpt": "involving an employee credential” – such as a username or password – to obtain the code"
     },
     {
       "id": "c7",
@@ -203,7 +186,7 @@
       "source_urls": [
         "https://www.theglobeandmail.com/business/article-google-data-breach-two-gemini-ai-models/"
       ],
-      "evidence_excerpt": "The company did not detail the scope of the theft and it did not immediately return a message seeking comment about the breach."
+      "evidence_excerpt": "The company did not detail the scope of the theft"
     },
     {
       "id": "c16",
@@ -231,33 +214,6 @@
         "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/"
       ],
       "evidence_excerpt": "Google’s disclosure does not say how much code was taken, whether it included model weights, or who was behind the attack."
-    },
-    {
-      "id": "c19",
-      "text": "Heidy Khlaaf said copies of code could mean weights, the numerical parameters that underpin how a model functions, or the actual code used to train or fine-tune these models.",
-      "type": "fact",
-      "source_urls": [
-        "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
-      ],
-      "evidence_excerpt": "Copies of code could mean weights, which are the numerical parameters that underpin how a model functions, or could mean the actual code used to train or fine-tune these models"
-    },
-    {
-      "id": "c20",
-      "text": "Heidy Khlaaf said it was difficult to gauge the level of risk because Google had not confirmed the exact details of what was taken.",
-      "type": "fact",
-      "source_urls": [
-        "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
-      ],
-      "evidence_excerpt": "said it was “difficult” to gauge the level of risk created by the attack because Google had not confirmed the exact details of what was taken."
-    },
-    {
-      "id": "c21",
-      "text": "Distillation is a technique whereby models are copied.",
-      "type": "fact",
-      "source_urls": [
-        "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
-      ],
-      "evidence_excerpt": "This is a technique whereby models are copied"
     },
     {
       "id": "c22",
@@ -288,21 +244,30 @@
     },
     {
       "id": "c25",
-      "text": "Alphabet shares were down about 1.6% on Tuesday.",
+      "text": "Alphabet shares were down about 1.7% on Tuesday.",
       "type": "number",
       "source_urls": [
         "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
       ],
-      "evidence_excerpt": "Alphabet shares were down about 1.6% on Tuesday, while shares of cybersecurity vendors CrowdStrike and Palo Alto Networks were up roughly 2%."
+      "evidence_excerpt": "Alphabet shares were down about 1.7% on Tuesday, while shares of cybersecurity vendors CrowdStrike and Palo Alto Networks were up roughly 1.5%."
     },
     {
       "id": "c26",
-      "text": "Shares of cybersecurity vendors CrowdStrike and Palo Alto Networks were up roughly 2%.",
+      "text": "Shares of cybersecurity vendors CrowdStrike and Palo Alto Networks were up roughly 1.5%.",
       "type": "number",
       "source_urls": [
         "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
       ],
-      "evidence_excerpt": "while shares of cybersecurity vendors CrowdStrike and Palo Alto Networks were up roughly 2%"
+      "evidence_excerpt": "while shares of cybersecurity vendors CrowdStrike and Palo Alto Networks were up roughly 1.5%"
+    },
+    {
+      "id": "c27",
+      "text": "Google did not explain the flaw or how the credential came into play.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/"
+      ],
+      "evidence_excerpt": "without explaining the flaw or how the credential came into play"
     }
   ],
   "added_value": {
@@ -310,13 +275,13 @@
       "explainer",
       "cross_source_comparison"
     ],
-    "note": "The article explains what 'code' and 'model weights' could mean in an AI breach and compares Google's account with reporting from Reuters, CNBC, the Guardian and SecurityWeek."
+    "note": "The article explains the difference between training code and model weights in an AI breach and compares Google's account with reporting from Reuters, CNBC and SecurityWeek."
   },
   "cover_scene": "a dark data center corridor with rows of server racks and a single unlocked glass door to an empty testing room",
   "generation": {
     "provider": "deepseek",
     "model": "deepseek-v4.1-flash-1214",
-    "generated_at": "2026-12-29T18:51:34+00:00"
+    "generated_at": "2026-12-29T19:37:34+00:00"
   },
   "ai_disclosure": {
     "generated_by_ai": true
