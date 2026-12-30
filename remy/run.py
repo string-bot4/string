@@ -149,7 +149,7 @@ def one_round(post: Post, state: Path) -> int:
             print(f"#{number}: past its deadline, skipped")
             continue
         draft = drafts / f"{number}.json"
-        spend = Spend()
+        spend = Spend(limit=MAX_DOLLARS)
         try:
             ready = (correct(post, request, draft, spend) if request.get("correction") and draft.exists()
                      else produce(post, request, draft, spend))
@@ -169,7 +169,7 @@ def one_round(post: Post, state: Path) -> int:
 def dry_run(post: Post, topic: str, state: Path) -> int:
     request = {"issue": 0, "title": topic, "topic_id": "dry-run", "subcategory": "tech", "languages": "",
                "trial": True}
-    spend = Spend()
+    spend = Spend(limit=MAX_DOLLARS)
     try:
         ready = produce(post, request, state / "dry-run.json", spend)
     finally:

@@ -2,9 +2,11 @@ import json
 from datetime import UTC, datetime
 from types import SimpleNamespace
 
-from remy.openrouter import MODEL
+import pytest
+
+from remy.openrouter import MODEL, ModelError, provider_of
 from remy.run import expired
-from remy.steps import (Spend, dedupe, find_sources, loads_object, problems_of, read_sources,
+from remy.steps import (NO_REASONING, REASONING, Spend, ask_for_delivery, dedupe, find_sources, loads_object, problems_of, read_sources,
                         response_text_and_citations, with_fixed_fields, write)
 
 REQUEST = {"issue": 5, "title": "Chips", "topic_id": "2026-12-21-chips", "subcategory": "tech/hardware",
@@ -120,3 +122,78 @@ def test_commentary_is_asked_only_when_the_skeleton_has_it():
     write(post, {}, REQUEST, SKELETON, source, Spend())
     write(post, {}, {**REQUEST, "trial": False}, {**SKELETON, "commentary": {"en": "", "it": ""}}, source, Spend())
     assert "commentary" not in systems[0] and "`commentary` field" in systems[1]
+
+
+def chat_reply(content, finish="stop", cost=0.01, provider="Some Provider"):
+    return {"choices": [{"finish_reason": finish, "message": {"content": content}}],
+            "usage": {"cost": cost, "completion_tokens": 32000, "completion_tokens_details": {"reasoning_tokens": 32000}},
+            "openrouter_metadata": {"endpoints": {"available": [{"provider": "Other", "selected": False},
+                                                                {"provider": provider, "selected": True}]}}}
+
+
+def model(*replies):
+    """A fake model that gives these answers in turn, and the bodies it was asked with."""
+    left, asked = list(replies), []
+
+    def post(path, body):
+        asked.append(body)
+        return left.pop(0)
+
+    return post, asked
+
+
+GOOD = json.dumps(SKELETON)
+MESSAGES = [{"role": "user", "content": "x"}]
+
+
+@pytest.mark.parametrize("cut", ["", '{"schema_version": "2.2", "versions": {"en": {"title": "secret words'])
+def test_an_answer_cut_by_the_tokens_is_asked_once_more_without_reasoning(cut, capsys):
+    """Before (2026-12-25, 2026-12-29) the run stopped here, and the article waited for the next one."""
+    post, asked = model(chat_reply(cut, "length"), chat_reply(GOOD, provider="Second"))
+    spend = Spend(limit=0.5)
+    delivery, messages = ask_for_delivery(post, MESSAGES, SKELETON, spend, "write")
+    assert delivery["topic_id"] == SKELETON["topic_id"]
+    assert [body["reasoning"] for body in asked] == [REASONING, NO_REASONING]
+    assert {k: v for k, v in asked[0].items() if k != "reasoning"} == {k: v for k, v in asked[1].items() if k != "reasoning"}
+    assert messages == MESSAGES + [{"role": "assistant", "content": GOOD}]  # the cut answer is not in the conversation
+    assert spend.calls == ["write by Some Provider", "write again by Second"] and spend.dollars == pytest.approx(0.02)
+    log = capsys.readouterr().out
+    assert "Some Provider" in log and "reasoning tokens 32000" in log and "secret" not in log
+
+
+def test_two_cut_answers_stop_the_run():
+    post, asked = model(chat_reply("", "length"), chat_reply("", "length"))
+    with pytest.raises(ModelError, match="write again, Some Provider.*finish_reason length"):
+        ask_for_delivery(post, MESSAGES, SKELETON, Spend(), "write")
+    assert len(asked) == 2
+
+
+def test_one_retry_in_a_run_not_one_for_each_call():
+    post, asked = model(chat_reply("", "length"), chat_reply(GOOD), chat_reply("", "length"))
+    spend = Spend()
+    ask_for_delivery(post, MESSAGES, SKELETON, spend, "write")
+    with pytest.raises(ModelError):
+        ask_for_delivery(post, MESSAGES, SKELETON, spend, "fix")
+    assert len(asked) == 3
+
+
+def test_no_retry_over_the_limit_of_the_run():
+    post, asked = model(chat_reply("", "length", cost=0.6))
+    with pytest.raises(ModelError):
+        ask_for_delivery(post, MESSAGES, SKELETON, Spend(limit=0.5), "write")
+    assert len(asked) == 1
+
+
+def test_an_answer_wrong_for_another_reason_is_not_asked_again():
+    post, asked = model(chat_reply("no JSON here", "stop"))
+    with pytest.raises(ModelError):
+        ask_for_delivery(post, MESSAGES, SKELETON, Spend(), "write")
+    assert len(asked) == 1
+
+
+def test_the_provider_is_logged_only_as_a_short_name():
+    assert provider_of(chat_reply("", provider="Fireworks")) == "Fireworks"
+    assert provider_of({"provider": "DeepSeek"}) == "DeepSeek"
+    for odd in ({}, {"openrouter_metadata": None}, {"openrouter_metadata": {"endpoints": []}}, {"provider": "a\n::error::b"},
+                {"provider": "x" * 41}, {"provider": 3}):
+        assert provider_of(odd) == "unknown provider"

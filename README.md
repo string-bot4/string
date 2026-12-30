@@ -42,4 +42,4 @@ and commit.
 
 Sign-in: the run's GitHub OIDC token, nothing stored. Secrets: `OPENROUTER_API_KEY` only. Requests and drafts live
 on the branch `state`, since every run starts from an empty disk. A run never spends more than `REMY_MAX_DOLLARS`
-(default 0.50 $).
+(default 0.50 $). An answer cut because the model spent its tokens reasoning is asked once more, without reasoning.

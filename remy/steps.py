@@ -18,7 +18,7 @@ from dataclasses import dataclass, field
 from datetime import UTC, datetime
 from typing import Any, Callable
 
-from remy.openrouter import MODEL, PROVIDER, ModelError, Post, cost_of
+from remy.openrouter import MODEL, PROVIDER, ModelError, Post, cost_of, provider_of
 
 SEARCHES = 4
 RESULTS_PER_SEARCH = 5
@@ -28,7 +28,11 @@ FIXES = 2
 MAX_OUTPUT_TOKENS = 32_000
 REASONING = {"max_tokens": 8_000, "exclude": True}
 """DeepSeek V4.1 Flash reasons before answering: without a cap it spent all 24 000 tokens reasoning and wrote nothing
-(assignment #89, 2026-12-21). The reasoning is not needed in the answer."""
+(assignment #89, 2026-12-21). The reasoning is not needed in the answer. For this model the number is no real cap: it takes
+levels of effort only (max, high, low, none) and OpenRouter turns the number into one of them."""
+NO_REASONING = {"effort": "none"}
+"""For the one retry of a run, after an answer cut at MAX_OUTPUT_TOKENS (2026-12-25 and 2026-12-29: 32 000 and 25 750 tokens
+of reasoning, no usable article until the next run)."""
 RAW_ANSWERS: list[str] | None = []
 """Answers that were not JSON, kept for the state folder (debugging)."""
 URL = re.compile(r"https?://[^\s\"'<>)\]]+")
@@ -48,10 +52,16 @@ class Spend:
     """What the run cost, from OpenRouter's usage (model and search together)."""
     dollars: float = 0.0
     calls: list[str] = field(default_factory=list)
+    limit: float = float("inf")
+    retried: bool = False
+    """Whether the one retry without reasoning was used."""
 
     def add(self, what: str, reply: dict[str, Any]) -> None:
         self.dollars += cost_of(reply)
-        self.calls.append(what)
+        self.calls.append(f"{what} by {provider_of(reply)}")
+
+    def may_retry(self) -> bool:
+        return not self.retried and self.dollars <= self.limit
 
 
 def find_sources(post: Post, request: dict[str, Any], spend: Spend, today: str) -> list[str]:
@@ -187,9 +197,25 @@ def fix(post: Post, messages: list[dict[str, str]], skeleton: dict[str, Any], pr
 
 def ask_for_delivery(post: Post, messages: list[dict[str, str]], skeleton: dict[str, Any], spend: Spend,
                      what: str) -> tuple[dict[str, Any], list[dict[str, str]]]:
+    """The model's delivery. An answer cut because the tokens ran out is asked once more in the run, without reasoning, if
+    the run's limit is not passed; any other unusable answer stops the run, as a second cut one does."""
+    delivery, content, cut, problem = ask_once(post, messages, spend, what, REASONING)
+    if delivery is None and cut and spend.may_retry():
+        spend.retried = True
+        print(f"{problem}; asking once more without reasoning")
+        delivery, content, _, problem = ask_once(post, messages, spend, f"{what} again", NO_REASONING)
+    if delivery is None:
+        raise ModelError(problem)
+    return with_fixed_fields(delivery, skeleton), messages + [{"role": "assistant", "content": content}]
+
+
+def ask_once(post: Post, messages: list[dict[str, str]], spend: Spend, what: str,
+             reasoning: dict[str, Any]) -> tuple[dict[str, Any] | None, str, bool, str]:
+    """One call: the JSON object or None, its text, whether it was cut at the token limit, and what to log when None (only
+    numbers and names: the log is public)."""
     reply = post("/chat/completions", {
         "model": MODEL, "provider": PROVIDER, "messages": messages,
-        "response_format": {"type": "json_object"}, "max_tokens": MAX_OUTPUT_TOKENS, "reasoning": REASONING,
+        "response_format": {"type": "json_object"}, "max_tokens": MAX_OUTPUT_TOKENS, "reasoning": reasoning,
     })
     spend.add(what, reply)
     try:
@@ -198,15 +224,16 @@ def ask_for_delivery(post: Post, messages: list[dict[str, str]], skeleton: dict[
     except (KeyError, IndexError, TypeError, AttributeError) as error:
         raise ModelError(f"no answer from the model ({what})") from error
     delivery = loads_object(content)
-    if delivery is None:
-        usage = reply.get("usage") or {}
-        if RAW_ANSWERS is not None:
-            RAW_ANSWERS.append(content)
-        raise ModelError(f"the model's answer is not a JSON object ({what}): finish_reason "
-                         f"{choice.get('finish_reason')}, {len(content)} chars, completion tokens "
-                         f"{usage.get('completion_tokens')}, reasoning tokens "
-                         f"{(usage.get('completion_tokens_details') or {}).get('reasoning_tokens')}")
-    return with_fixed_fields(delivery, skeleton), messages + [{"role": "assistant", "content": content}]
+    if delivery is not None:
+        return delivery, content, False, ""
+    usage = reply.get("usage") or {}
+    if RAW_ANSWERS is not None:
+        RAW_ANSWERS.append(content)
+    return None, content, choice.get("finish_reason") == "length", (
+        f"the model's answer is not a JSON object ({what}, {provider_of(reply)}): finish_reason "
+        f"{choice.get('finish_reason')}, {len(content)} chars, completion tokens "
+        f"{usage.get('completion_tokens')}, reasoning tokens "
+        f"{(usage.get('completion_tokens_details') or {}).get('reasoning_tokens')}")
 
 
 def with_fixed_fields(delivery: dict[str, Any], skeleton: dict[str, Any]) -> dict[str, Any]:
