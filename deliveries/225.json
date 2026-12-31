@@ -1,0 +1,424 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-31-zoho-confirms-hackers-stole-customer-data",
+  "versions": {
+    "en": {
+      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "summary": "Zoho says two employees were tricked into giving up their work logins and one account was used to copy customer contact and billing records. Passwords and data stored in customer applications were not exposed.",
+      "body_markdown": "Zoho, a Chennai-based business software company, says attackers tricked two of its employees into handing over their work logins and used one of those accounts to copy customer records. The company says customer passwords, bank details and the data customers keep in its applications were not exposed. The danger is narrower but still serious: the copied records include real invoice and subscription details that fraudsters could use to make fake payment requests look genuine.\n\nZoho published a security notice about the incident on December 30, 2026. It said two employees in the United States, both in customer-facing roles, fell victim to a social engineering attack and were tricked into giving an adversary their Zoho login credentials. Social engineering means tricking people into handing over access rather than exploiting a weakness in software; security analysts say such attacks work because they use people and their access instead of relying only on technical flaws.\n\nOne of the compromised accounts was then used to copy information from the internal system where Zoho keeps its customer records, the company said. Zoho says those employees had no access to customer-owned data. It says it secured both accounts and shut off the attackers' access, and that it notified US law enforcement about the crime.\n\nThe information that may have been copied includes customer names, job titles, email addresses and phone numbers, as well as company names and addresses. It may also include details of Zoho subscriptions, renewals, invoices, payments and contracts, and records of customers' interactions with Zoho's sales and support teams. Zoho says the data customers store in its applications was not exposed, and neither were card numbers, bank account numbers, password hashes or authentication tokens.\n\nZoho warned that attackers could use the stolen details to pose as the company. A fake email or call could cite a real invoice or renewal date and ask for a payment, or the attackers could pretend to be a supplier or colleague. The company advised customers to ignore messages or calls asking them to pay into a different bank account or use an alternate payment method, and to ignore suspicious or unsolicited communications that appear to come from Zoho. It also asked customers to share the notice with their finance teams and the people who manage their Zoho accounts.\n\nZoho listed what it says it will never do: ask for a password, one-time code or backup code by call or email; ask a customer to approve a sign-in they did not start; or ask for payment into a personal account, by gift card or in cryptocurrency. It said its US toll-free number, +1 833 388 2005, only receives calls, so any call that appears to come from it is not from Zoho. Questions can go to breach-notification@zohocorp.com.\n\nZoho said it was checking for other unusual activity and that its investigation was continuing. It also said affected customers are being contacted directly through other channels. The company has not said how many customers were affected, when the intrusion occurred, how the social engineering attack was carried out or who was behind it. In its notice, Zoho apologized: \"We apologize to our customers for this security lapse.\"",
+      "tags": [
+        "Zoho",
+        "data breach",
+        "cybersecurity",
+        "social engineering",
+        "payment fraud"
+      ]
+    },
+    "it": {
+      "title": "Zoho conferma il furto di dati dei clienti dopo la compromissione di due account dei dipendenti",
+      "summary": "Zoho afferma che due dipendenti sono stati raggirati e hanno consegnato le credenziali di lavoro; uno degli account è stato usato per copiare dati di contatto e fatturazione dei clienti. Password e dati nelle applicazioni dei clienti non sono stati esposti.",
+      "body_markdown": "Zoho, società di software con sede a Chennai, afferma che gli attaccanti hanno indotto due dipendenti a consegnare le credenziali dei loro account di lavoro e hanno usato uno di questi per copiare dati dei clienti. Secondo l'azienda non sono state esposte le password dei clienti, i dati bancari né i dati che i clienti conservano nelle applicazioni Zoho. Il rischio è più limitato ma resta serio: i dati copiati includono riferimenti reali a fatture e abbonamenti che i truffatori potrebbero usare per far sembrare genuine richieste di pagamento false.\n\nZoho ha pubblicato un avviso di sicurezza il 30 dicembre 2026. Ha dichiarato che due dipendenti negli Stati Uniti, entrambi a contatto con i clienti, sono stati vittime di un attacco di social engineering e sono stati indotti a consegnare a un attaccante le credenziali di accesso a Zoho. Il social engineering consiste nell'ingannare le persone per ottenere l'accesso, invece di sfruttare una debolezza del software; secondo gli analisti di sicurezza questi attacchi funzionano perché sfruttano le persone e i loro permessi, non solo i difetti tecnici.\n\nUno degli account compromessi è stato poi usato per copiare informazioni dal sistema interno in cui Zoho conserva i dati dei clienti, ha detto l'azienda. Zoho afferma che quei dipendenti non avevano accesso ai dati di proprietà dei clienti. Dice di aver messo in sicurezza entrambi gli account e di aver chiuso l'accesso agli attaccanti, e di aver informato le forze dell'ordine statunitensi.\n\nLe informazioni che potrebbero essere state copiate includono nomi, qualifiche, indirizzi email e numeri di telefono dei clienti, oltre a nomi e indirizzi delle aziende. Potrebbero includere anche dettagli degli abbonamenti Zoho, rinnovi, fatture, pagamenti e contratti, e i registri delle interazioni dei clienti con i team commerciali e di assistenza di Zoho. Zoho afferma che i dati conservati dai clienti nelle sue applicazioni non sono stati esposti, e nemmeno numeri di carte, numeri di conto bancario, hash delle password o token di autenticazione.\n\nZoho ha avvertito che gli attaccanti potrebbero usare i dati rubati per fingersi l'azienda. Un'email o una chiamata falsa potrebbe citare una fattura o una data di rinnovo reali e chiedere un pagamento, oppure gli attaccanti potrebbero fingersi un fornitore o un collega. L'azienda ha consigliato ai clienti di ignorare messaggi o chiamate che chiedono di pagare su un altro conto bancario o con un metodo diverso, e di ignorare comunicazioni sospette o non richieste che sembrano provenire da Zoho. Ha chiesto inoltre di condividere l'avviso con i team finanziari e con le persone che gestiscono gli account Zoho.\n\nZoho ha elencato ciò che dice di non fare mai: chiedere una password, un codice monouso o un codice di backup per telefono o email; chiedere a un cliente di approvare un accesso che non ha avviato; chiedere pagamenti su un conto personale, con carte regalo o in criptovaluta. Ha precisato che il numero verde statunitense +1 833 388 2005 riceve solo chiamate, quindi qualsiasi chiamata che sembri provenire da quel numero non è di Zoho. Le domande possono essere inviate a breach-notification@zohocorp.com.\n\nZoho ha detto di stare controllando altre attività anomale e che l'indagine è in corso. Ha aggiunto che i clienti coinvolti vengono contattati direttamente attraverso altri canali. L'azienda non ha indicato quanti clienti siano stati coinvolti, quando sia avvenuta l'intrusione, come sia stato condotto l'attacco di social engineering né chi ci sia dietro. Nell'avviso Zoho si è scusata: \"We apologize to our customers for this security lapse.\"",
+      "tags": [
+        "Zoho",
+        "violazione di dati",
+        "cybersecurity",
+        "social engineering",
+        "truffe sui pagamenti"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.zoho.com/blog/general/security-notice.html",
+      "title": "Security incident involving some customers’ information: application data and logins unaffected",
+      "publisher": "Zoho",
+      "role": "primary",
+      "accessed_at": "2026-12-31T09:27:12+00:00",
+      "archive_url": "https://web.archive.org/web/20261231071515/https://www.zoho.com/blog/general/security-notice.html"
+    },
+    {
+      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "publisher": "The Hacker News",
+      "role": "supporting",
+      "accessed_at": "2026-12-31T09:27:12+00:00",
+      "archive_url": "https://web.archive.org/web/20261231082813/https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+    },
+    {
+      "url": "https://cyberinsider.com/zoho-data-breach-exposes-customer-records/",
+      "title": "Zoho discloses customer data breach after employee accounts compromised",
+      "publisher": "CyberInsider",
+      "role": "supporting",
+      "accessed_at": "2026-12-31T09:27:12+00:00"
+    },
+    {
+      "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/zoho-hacked-customer-names-phone-numbers-passwords-and-invoice-details-copied-after-employee-accounts-compromised/articleshow/137186185.cms",
+      "title": "Zoho hacked: Customer names, phone numbers, passwords copied after employee accounts compromised, company issues statement",
+      "publisher": "The Economic Times",
+      "role": "supporting",
+      "accessed_at": "2026-12-31T09:27:12+00:00"
+    },
+    {
+      "url": "https://www.indiatoday.in/technology/news/story/zoho-confirms-data-breach-hackers-compromise-two-employee-accounts-to-access-customer-records-3072353-2026-12-31",
+      "title": "Zoho confirms cyberattack, hackers used two staff accounts for customer records",
+      "publisher": "India Today",
+      "role": "supporting",
+      "accessed_at": "2026-12-31T09:27:12+00:00"
+    },
+    {
+      "url": "https://www.cnbctv18.com/business/zoho-data-breach-hackers-access-customer-records-through-two-employee-accounts-20063127.htm",
+      "title": "Zoho data breach: Hackers access customer records through two employee accounts",
+      "publisher": "CNBC-TV18",
+      "role": "supporting",
+      "accessed_at": "2026-12-31T09:27:12+00:00"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Zoho is a Chennai-based software company.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.indiatoday.in/technology/news/story/zoho-confirms-data-breach-hackers-compromise-two-employee-accounts-to-access-customer-records-3072353-2026-12-31"
+      ],
+      "evidence_excerpt": "Chennai-based software company Zoho has confirmed a data breach that exposed the personal and billing details of some customers."
+    },
+    {
+      "id": "c2",
+      "text": "Zoho published its security notice on December 30, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://www.zoho.com/blog/general/security-notice.html",
+        "https://cyberinsider.com/zoho-data-breach-exposes-customer-records/"
+      ],
+      "evidence_excerpt": "Published on: Dec 30, 2026"
+    },
+    {
+      "id": "c3",
+      "text": "Two Zoho employees in the United States, both in customer-facing roles, fell victim to a social engineering attack.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.zoho.com/blog/general/security-notice.html"
+      ],
+      "evidence_excerpt": "Two of our employees in the United States, both in customer-facing roles, fell victim to a social engineering attack"
+    },
+    {
+      "id": "c4",
+      "text": "The employees were tricked into giving an adversary their Zoho login credentials.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.zoho.com/blog/general/security-notice.html"
+      ],
+      "evidence_excerpt": "were tricked into giving an adversary their Zoho login credentials."
+    },
+    {
+      "id": "c5",
+      "text": "Social engineering attacks exploit people and their access rather than relying only on technical weaknesses.",
+      "type": "fact",
+      "source_urls": [
+        "https://economictimes.indiatimes.com/news/company/corporate-trends/zoho-hacked-customer-names-phone-numbers-passwords-and-invoice-details-copied-after-employee-accounts-compromised/articleshow/137186185.cms"
+      ],
+      "evidence_excerpt": "Social engineering attacks are particularly risky because they exploit people and their access to sensitive information rather than relying only on technical weaknesses."
+    },
+    {
+      "id": "c6",
+      "text": "One compromised account was used to copy information from Zoho's internal customer records system.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.cnbctv18.com/business/zoho-data-breach-hackers-access-customer-records-through-two-employee-accounts-20063127.htm"
+      ],
+      "evidence_excerpt": "One of these accounts was subsequently used to copy information from the system where the company maintains customer records."
+    },
+    {
+      "id": "c7",
+      "text": "The employees did not have access to any customer-owned data, according to Zoho.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.zoho.com/blog/general/security-notice.html"
+      ],
+      "evidence_excerpt": "Those employees had no access to any customer-owned data."
+    },
+    {
+      "id": "c8",
+      "text": "Zoho secured both compromised employee accounts.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.cnbctv18.com/business/zoho-data-breach-hackers-access-customer-records-through-two-employee-accounts-20063127.htm"
+      ],
+      "evidence_excerpt": "Zoho said it had shut down the unauthorised access and secured both compromised accounts."
+    },
+    {
+      "id": "c9",
+      "text": "Zoho shut off the attackers' access.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.cnbctv18.com/business/zoho-data-breach-hackers-access-customer-records-through-two-employee-accounts-20063127.htm"
+      ],
+      "evidence_excerpt": "Zoho said it had shut down the unauthorised access and secured both compromised accounts."
+    },
+    {
+      "id": "c10",
+      "text": "Zoho notified US law enforcement about the crime.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.zoho.com/blog/general/security-notice.html"
+      ],
+      "evidence_excerpt": "We have notified US law enforcement about this crime."
+    },
+    {
+      "id": "c11",
+      "text": "The copied information may include customer names, job titles, email addresses and phone numbers.",
+      "type": "fact",
+      "source_urls": [
+        "https://cyberinsider.com/zoho-data-breach-exposes-customer-records/"
+      ],
+      "evidence_excerpt": "Customer names, job titles, email addresses, and phone numbers"
+    },
+    {
+      "id": "c12",
+      "text": "The copied information may include company names and addresses.",
+      "type": "fact",
+      "source_urls": [
+        "https://cyberinsider.com/zoho-data-breach-exposes-customer-records/"
+      ],
+      "evidence_excerpt": "Company names and addresses"
+    },
+    {
+      "id": "c13",
+      "text": "The copied information may include details of Zoho subscriptions, renewals, invoices, payments and contracts.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.zoho.com/blog/general/security-notice.html"
+      ],
+      "evidence_excerpt": "Details of your Zoho subscription, renewals, invoices, payments and contracts"
+    },
+    {
+      "id": "c14",
+      "text": "The copied information may include records of customers' interactions with Zoho's sales and support teams.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.zoho.com/blog/general/security-notice.html"
+      ],
+      "evidence_excerpt": "Records of your interactions with our sales and support teams"
+    },
+    {
+      "id": "c15",
+      "text": "Zoho says the data customers store in its applications was not exposed.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.zoho.com/blog/general/security-notice.html"
+      ],
+      "evidence_excerpt": "The data you store in your Zoho applications"
+    },
+    {
+      "id": "c16",
+      "text": "Card numbers and bank account numbers were not exposed.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.zoho.com/blog/general/security-notice.html"
+      ],
+      "evidence_excerpt": "Card numbers and bank account numbers"
+    },
+    {
+      "id": "c17",
+      "text": "Zoho login credentials, including password hashes and authentication tokens, were not exposed.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.zoho.com/blog/general/security-notice.html"
+      ],
+      "evidence_excerpt": "Your Zoho credentials, like password hashes or tokens"
+    },
+    {
+      "id": "c18",
+      "text": "Zoho warned that attackers could use stolen details to pose as the company, citing a real invoice or renewal date and asking for a payment.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.zoho.com/blog/general/security-notice.html"
+      ],
+      "evidence_excerpt": "For example, a fake email or call may mention your real invoice or renewal date and ask you to make a payment."
+    },
+    {
+      "id": "c19",
+      "text": "Attackers could also pretend to be a supplier or a colleague.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.zoho.com/blog/general/security-notice.html"
+      ],
+      "evidence_excerpt": "They could also pretend to be someone else you deal with, such as a supplier or a colleague."
+    },
+    {
+      "id": "c20",
+      "text": "Zoho advised customers to ignore messages or calls asking them to pay into a different bank account or use an alternate payment method.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.zoho.com/blog/general/security-notice.html"
+      ],
+      "evidence_excerpt": "Please ignore any message or call asking you to make a payment to a different bank account or to use an alternate payment method."
+    },
+    {
+      "id": "c21",
+      "text": "Zoho advised customers to ignore suspicious or unsolicited communications that appear to come from Zoho.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.zoho.com/blog/general/security-notice.html"
+      ],
+      "evidence_excerpt": "If you receive an email, message, or a call that appears to be from Zoho and looks suspicious or unsolicited, ignore it and do not act on it."
+    },
+    {
+      "id": "c22",
+      "text": "Zoho asked customers to share the notice with their finance teams and the people who manage their Zoho accounts.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.zoho.com/blog/general/security-notice.html"
+      ],
+      "evidence_excerpt": "Please share this notice with your finance team and the people who manage your Zoho account."
+    },
+    {
+      "id": "c23",
+      "text": "Zoho says it will never ask for a password, one-time code or backup code by call or email.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.zoho.com/blog/general/security-notice.html"
+      ],
+      "evidence_excerpt": "Ask for your password, one-time code, or backup code over a call or email"
+    },
+    {
+      "id": "c24",
+      "text": "Zoho says it will never ask a customer to approve a sign-in they did not start.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.zoho.com/blog/general/security-notice.html"
+      ],
+      "evidence_excerpt": "Ask you to approve a sign-in that you did not initiate"
+    },
+    {
+      "id": "c25",
+      "text": "Zoho says it will never ask for payment into a personal account, by gift card or in cryptocurrency.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.zoho.com/blog/general/security-notice.html"
+      ],
+      "evidence_excerpt": "Ask you to pay into a personal account, or by gift card, or cryptocurrency"
+    },
+    {
+      "id": "c26",
+      "text": "Zoho's US toll-free breach line, +1 833 388 2005, only receives calls.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.zoho.com/blog/general/security-notice.html"
+      ],
+      "evidence_excerpt": "US toll-free: +1 833 388 2005. This number only receives calls."
+    },
+    {
+      "id": "c27",
+      "text": "Any call that appears to come from that toll-free number is not from Zoho, according to the company.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.zoho.com/blog/general/security-notice.html"
+      ],
+      "evidence_excerpt": "If you receive a call that appears to come from this number, it is not from Zoho."
+    },
+    {
+      "id": "c28",
+      "text": "Questions about the incident can be sent to breach-notification@zohocorp.com.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.zoho.com/blog/general/security-notice.html"
+      ],
+      "evidence_excerpt": "Email: breach-notification@zohocorp.com"
+    },
+    {
+      "id": "c29",
+      "text": "Zoho said it was checking for other unusual activity.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.zoho.com/blog/general/security-notice.html"
+      ],
+      "evidence_excerpt": "We have secured the compromised employee accounts and are checking for any other unusual activity."
+    },
+    {
+      "id": "c30",
+      "text": "Zoho said its investigation was continuing.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.zoho.com/blog/general/security-notice.html"
+      ],
+      "evidence_excerpt": "Our investigation is continuing."
+    },
+    {
+      "id": "c31",
+      "text": "Affected customers are being contacted directly through other channels.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.zoho.com/blog/general/security-notice.html"
+      ],
+      "evidence_excerpt": "We are also notifying affected customers directly through other channels."
+    },
+    {
+      "id": "c32",
+      "text": "Zoho apologized to customers for the security lapse.",
+      "type": "quote",
+      "source_urls": [
+        "https://www.zoho.com/blog/general/security-notice.html",
+        "https://economictimes.indiatimes.com/news/company/corporate-trends/zoho-hacked-customer-names-phone-numbers-passwords-and-invoice-details-copied-after-employee-accounts-compromised/articleshow/137186185.cms"
+      ],
+      "evidence_excerpt": "We apologize to our customers for this security lapse."
+    },
+    {
+      "id": "c33",
+      "text": "Zoho has not said how many customers were affected.",
+      "type": "fact",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+      ],
+      "evidence_excerpt": "The company's security notice does not say how many customers are affected."
+    },
+    {
+      "id": "c34",
+      "text": "Zoho has not said when the intrusion occurred.",
+      "type": "fact",
+      "source_urls": [
+        "https://cyberinsider.com/zoho-data-breach-exposes-customer-records/"
+      ],
+      "evidence_excerpt": "The notice does not specify when the intrusion occurred, how the social engineering attack was carried out, or how many customers were impacted."
+    },
+    {
+      "id": "c35",
+      "text": "Zoho has not said how the social engineering attack was carried out.",
+      "type": "fact",
+      "source_urls": [
+        "https://cyberinsider.com/zoho-data-breach-exposes-customer-records/"
+      ],
+      "evidence_excerpt": "The notice does not specify when the intrusion occurred, how the social engineering attack was carried out, or how many customers were impacted."
+    },
+    {
+      "id": "c36",
+      "text": "Zoho has not revealed who was behind the attack.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.indiatoday.in/technology/news/story/zoho-confirms-data-breach-hackers-compromise-two-employee-accounts-to-access-customer-records-3072353-2026-12-31"
+      ],
+      "evidence_excerpt": "However, the company has not revealed how many customers or organisations were affected, when the breach occurred, or who was behind it."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "explainer",
+      "context"
+    ],
+    "note": "The article separates what Zoho says was exposed from what was not, explains social engineering and payment fraud in plain terms, and lists the key details Zoho has not disclosed."
+  },
+  "cover_scene": "A desk with a laptop and paper invoices in a modern office, with a locked server rack in the background and a red warning glow across the desk.",
+  "generation": {
+    "provider": "deepseek",
+    "model": "deepseek-v4.1-flash-1214",
+    "generated_at": "2026-12-31T09:28:45+00:00"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  },
+  "commentary": {
+    "en": "The stolen data is less sensitive than passwords, but it may be more useful to a fraudster: real invoice and renewal details make a fake payment request look routine. Zoho has told customers to verify payment changes independently, yet it has not said how many records were copied or how the attack was carried out. The next useful disclosure is not a reassurance about passwords, but the scale and timing of the records taken.",
+    "it": "I dati rubati sono meno sensibili delle password, ma possono essere più utili a un truffatore: fatture e rinnovi reali rendono una richiesta di pagamento falsa più credibile. Zoho chiede ai clienti di verificare in modo indipendente ogni cambio di pagamento, ma non ha detto quante informazioni siano state copiate né come sia avvenuto l'attacco. Il prossimo dato utile non è una rassicurazione sulle password, ma la scala e i tempi dei dati sottratti."
+  }
+}
