@@ -1,0 +1,392 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2026-12-31-iphone-users-getting-payout-95-million",
+  "versions": {
+    "en": {
+      "title": "iPhone users begin receiving second payout from $95 million Siri settlement",
+      "summary": "Eligible U.S. owners of Siri devices who cashed their first payment are getting a smaller follow-up from the $95 million privacy settlement, sent on a rolling basis with no amount or end date published.",
+      "body_markdown": "Apple users in the United States who already received a first payment from the $95 million Siri privacy settlement are now getting a second, smaller payment. The settlement website says the money is being sent on a rolling basis, and it does not say how much the second payment is or when the round will end. The case matters because it is a concrete result of a privacy lawsuit over a voice assistant: money is reaching people’s accounts, but the final accounting is still not public.\n\nThe settlement resolves a 2019 lawsuit that alleged Apple engaged in unlawful and intentional recording of Siri interactions. Siri is Apple’s voice assistant. Apple denied all wrongdoing.\n\nThe settlement covered U.S. users who owned or purchased a Siri-enabled device and experienced an unintended Siri activation during a confidential or private communication. The covered period ran from September 17, 2014 to December 31, 2024. The fund is $95 million. The first payment was capped at $20 per eligible device, and the settlement limits a person to five devices. In August 2025, the administrator, Angeion Group, estimated about $8 per Siri device. The court granted final approval on September 4, 2025, after the claim deadline of July 2, 2025.\n\nThe second payment goes only to eligible claimants who successfully deposited their first payment. People who did not receive an initial payout will not receive one now, and recipients do not have to file a new claim. The first payouts arrived in January under the name “Lopez Voice Assistant”; the second appears under “Lopez Voice Asst”. Reports on social media showed second payments under $10 arriving, and a 9to5Mac writer said he received $7.85 after an initial $40.10 payment in January 2026 for two eligible devices. The settlement website asks recipients to allow time for the payment to arrive.\n\nA separate $250 million proposed settlement concerns delayed Siri artificial-intelligence features and is awaiting a final approval hearing on February 24, 2027. Claims for it closed on December 21, 2026. It has paid nobody yet: no payment may start before the court gives final approval. The plan is $25 for each iPhone, which can rise to $95 or fall.",
+      "tags": [
+        "Apple",
+        "Siri",
+        "class action",
+        "privacy",
+        "iPhone",
+        "settlement"
+      ]
+    },
+    "it": {
+      "title": "Gli utenti iPhone iniziano a ricevere il secondo pagamento dall’accordo Siri da 95 milioni di dollari",
+      "summary": "Gli utenti statunitensi di dispositivi Siri che hanno incassato il primo pagamento ne stanno ricevendo un secondo, più piccolo, dall’accordo sulla privacy da 95 milioni di dollari: il sito parla di invii scaglionati ma non indica importo né data finale.",
+      "body_markdown": "Gli utenti Apple negli Stati Uniti che hanno già ricevuto un primo pagamento dall’accordo sulla privacy di Siri da 95 milioni di dollari stanno ora ricevendo un secondo pagamento, più piccolo. Il sito dell’accordo dice che il denaro viene inviato in modo scaglionato e non indica l’importo del secondo pagamento né quando il ciclo si concluderà. La vicenda conta perché è un risultato concreto di una causa sulla privacy legata a un assistente vocale: il denaro arriva sui conti, ma il rendiconto finale non è ancora pubblico.\n\nL’accordo chiude una causa del 2019 che accusava Apple di aver effettuato registrazioni illegali e intenzionali delle interazioni con Siri. Siri è l’assistente vocale di Apple. Apple ha negato ogni illecito.\n\nL’accordo riguardava utenti statunitensi che possedevano o avevano acquistato un dispositivo abilitato a Siri e avevano avuto un’attivazione involontaria di Siri durante una comunicazione confidenziale o privata. Il periodo coperto andava dal 17 settembre 2014 al 31 dicembre 2024. Il fondo è di 95 milioni di dollari. Il primo pagamento era limitato a 20 dollari per dispositivo idoneo e l’accordo fissa un massimo di cinque dispositivi per persona. Nell’agosto 2025 l’amministratore, Angeion Group, ha stimato circa 8 dollari per dispositivo Siri. Il tribunale ha concesso l’approvazione definitiva il 4 settembre 2025, dopo la scadenza delle richieste del 2 luglio 2025.\n\nIl secondo pagamento va solo ai richiedenti idonei che hanno depositato con successo il primo pagamento. Chi non ha ricevuto un pagamento iniziale non ne riceverà uno ora, e chi lo ha ricevuto non deve presentare una nuova richiesta. I primi pagamenti sono arrivati a gennaio con il nome “Lopez Voice Assistant”; il secondo compare come “Lopez Voice Asst”. Sui social media sono stati segnalati secondi pagamenti inferiori a 10 dollari, e un giornalista di 9to5Mac ha detto di aver ricevuto 7,85 dollari dopo un primo pagamento di 40,10 dollari a gennaio 2026 per due dispositivi idonei. Il sito dell’accordo chiede ai destinatari di attendere che il pagamento arrivi.\n\nUn altro accordo proposto da 250 milioni di dollari riguarda le funzioni di intelligenza artificiale di Siri arrivate in ritardo ed è in attesa dell’udienza di approvazione definitiva il 24 febbraio 2027. Le richieste per quell’accordo si sono chiuse il 21 dicembre 2026. Non ha ancora pagato nessuno: nessun pagamento può partire prima dell’approvazione definitiva del tribunale. Il piano prevede 25 dollari per ogni iPhone, che possono salire a 95 o scendere.",
+      "tags": [
+        "Apple",
+        "Siri",
+        "azione collettiva",
+        "privacy",
+        "iPhone",
+        "risarcimento"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement/",
+      "title": "iPhone users now getting new payout from $95 million Siri settlement",
+      "publisher": "9to5Mac",
+      "role": "primary",
+      "accessed_at": "2026-12-31T16:06:54+00:00"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/31/second-payouts-begin-apple-siri-privacy-settlement/",
+      "title": "Second Payouts Begin From Apple's $95 Million Siri Privacy Settlement",
+      "publisher": "MacRumors",
+      "role": "supporting",
+      "accessed_at": "2026-12-31T16:06:54+00:00",
+      "archive_url": "https://web.archive.org/web/20261231154809/https://www.macrumors.com/2026/12/31/second-payouts-begin-apple-siri-privacy-settlement/"
+    },
+    {
+      "url": "https://www.iclarified.com/104838/second-payments-go-out-in-apples-95-million-siri-privacy-settlement",
+      "title": "Second Payments Go Out in Apple's $95 Million Siri Privacy Settlement",
+      "publisher": "iClarified",
+      "role": "supporting",
+      "accessed_at": "2026-12-31T16:06:54+00:00"
+    },
+    {
+      "url": "https://claimmoney.com/news/2026/12/apple-siri-settlement-second-payment/",
+      "title": "Apple Siri settlement second payment: who gets it and how much is known",
+      "publisher": "Claim",
+      "role": "supporting",
+      "accessed_at": "2026-12-31T16:06:54+00:00",
+      "archive_url": "https://web.archive.org/web/20261231161319/https://claimmoney.com/news/2026/12/apple-siri-settlement-second-payment/"
+    },
+    {
+      "url": "https://claimmoney.com/class-actions/settlements/apple-siri-privacy-settlement/",
+      "title": "Lopez Voice Assistant Settlement: how much it pays and when",
+      "publisher": "Claim",
+      "role": "context",
+      "accessed_at": "2026-12-31T16:06:54+00:00",
+      "archive_url": "https://web.archive.org/web/20261231161507/https://claimmoney.com/class-actions/settlements/apple-siri-privacy-settlement/"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Apple users who received an initial payment from the $95 million Siri privacy settlement are now being sent a second, smaller payment.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement/",
+        "https://www.macrumors.com/2026/12/31/second-payouts-begin-apple-siri-privacy-settlement/",
+        "https://www.iclarified.com/104838/second-payments-go-out-in-apples-95-million-siri-privacy-settlement"
+      ],
+      "evidence_excerpt": "Now today, a second round of smaller payments is rolling out to those same users."
+    },
+    {
+      "id": "c2",
+      "text": "The second payments are being sent on a rolling basis.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement/",
+        "https://www.iclarified.com/104838/second-payments-go-out-in-apples-95-million-siri-privacy-settlement",
+        "https://claimmoney.com/news/2026/12/apple-siri-settlement-second-payment/"
+      ],
+      "evidence_excerpt": "Payments are being issued on a rolling basis, so please allow time for your payment to arrive."
+    },
+    {
+      "id": "c3",
+      "text": "The settlement website asks recipients to allow time for the payment to arrive.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement/",
+        "https://www.iclarified.com/104838/second-payments-go-out-in-apples-95-million-siri-privacy-settlement"
+      ],
+      "evidence_excerpt": "Payments are being issued on a rolling basis, so please allow time for your payment to arrive."
+    },
+    {
+      "id": "c4",
+      "text": "The settlement website does not specify the amount of the second payment.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.iclarified.com/104838/second-payments-go-out-in-apples-95-million-siri-privacy-settlement",
+        "https://claimmoney.com/news/2026/12/apple-siri-settlement-second-payment/"
+      ],
+      "evidence_excerpt": "It does not specify the amount of the second payment or when the distribution will be complete."
+    },
+    {
+      "id": "c5",
+      "text": "The settlement website does not specify when the distribution will be complete.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.iclarified.com/104838/second-payments-go-out-in-apples-95-million-siri-privacy-settlement",
+        "https://claimmoney.com/news/2026/12/apple-siri-settlement-second-payment/"
+      ],
+      "evidence_excerpt": "It does not specify the amount of the second payment or when the distribution will be complete."
+    },
+    {
+      "id": "c6",
+      "text": "Reports on social media showed second payments under $10 arriving.",
+      "type": "number",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement/"
+      ],
+      "evidence_excerpt": "Reports from users on social media show payments of smaller amounts (under $10) arriving today."
+    },
+    {
+      "id": "c7",
+      "text": "A 9to5Mac writer received a $7.85 second payment.",
+      "type": "number",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement/",
+        "https://claimmoney.com/news/2026/12/apple-siri-settlement-second-payment/"
+      ],
+      "evidence_excerpt": "Personally, I received a $7.85 deposit following the initial $40.10 payment in January 2026 for my two eligible devices."
+    },
+    {
+      "id": "c8",
+      "text": "The same writer received an initial $40.10 payment in January 2026 for two eligible devices.",
+      "type": "number",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement/",
+        "https://claimmoney.com/news/2026/12/apple-siri-settlement-second-payment/"
+      ],
+      "evidence_excerpt": "Personally, I received a $7.85 deposit following the initial $40.10 payment in January 2026 for my two eligible devices."
+    },
+    {
+      "id": "c9",
+      "text": "The first payouts arrived in January under the name “Lopez Voice Assistant”.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/31/second-payouts-begin-apple-siri-privacy-settlement/",
+        "https://claimmoney.com/class-actions/settlements/apple-siri-privacy-settlement/"
+      ],
+      "evidence_excerpt": "The first payouts arrived in accounts in January under the name \"Lopez Voice Assistant\""
+    },
+    {
+      "id": "c10",
+      "text": "The second payment appears under the name “Lopez Voice Asst”.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement/",
+        "https://claimmoney.com/news/2026/12/apple-siri-settlement-second-payment/"
+      ],
+      "evidence_excerpt": "If you see a deposit from ‘Lopez Voice Asst’ in your bank account today"
+    },
+    {
+      "id": "c11",
+      "text": "Only eligible claimants who successfully deposited their first payment receive the second payment.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.iclarified.com/104838/second-payments-go-out-in-apples-95-million-siri-privacy-settlement",
+        "https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement/",
+        "https://claimmoney.com/news/2026/12/apple-siri-settlement-second-payment/"
+      ],
+      "evidence_excerpt": "eligible claimants who successfully deposited their first payment will receive another on a rolling basis."
+    },
+    {
+      "id": "c12",
+      "text": "People who did not receive an initial payout will not receive the second payment.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement/",
+        "https://claimmoney.com/news/2026/12/apple-siri-settlement-second-payment/"
+      ],
+      "evidence_excerpt": "But if you didn’t receive an initial payout for this Siri settlement, you won’t receive one now either."
+    },
+    {
+      "id": "c13",
+      "text": "Recipients do not have to file a new claim for the second payment.",
+      "type": "fact",
+      "source_urls": [
+        "https://claimmoney.com/news/2026/12/apple-siri-settlement-second-payment/"
+      ],
+      "evidence_excerpt": "You do not have to file anything."
+    },
+    {
+      "id": "c14",
+      "text": "The claim deadline for the settlement was July 2, 2025.",
+      "type": "date",
+      "source_urls": [
+        "https://www.iclarified.com/104838/second-payments-go-out-in-apples-95-million-siri-privacy-settlement",
+        "https://claimmoney.com/class-actions/settlements/apple-siri-privacy-settlement/"
+      ],
+      "evidence_excerpt": "The original claim deadline was July 2, 2025."
+    },
+    {
+      "id": "c15",
+      "text": "The 2019 lawsuit alleged that Apple engaged in unlawful and intentional recording of Siri interactions.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement/",
+        "https://www.macrumors.com/2026/12/31/second-payouts-begin-apple-siri-privacy-settlement/",
+        "https://claimmoney.com/class-actions/settlements/apple-siri-privacy-settlement/"
+      ],
+      "evidence_excerpt": "a 2019 lawsuit alleged that Apple engaged in ‘unlawful and intentional recording’ of Siri interactions."
+    },
+    {
+      "id": "c16",
+      "text": "Apple denied all wrongdoing.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement/",
+        "https://www.macrumors.com/2026/12/31/second-payouts-begin-apple-siri-privacy-settlement/",
+        "https://www.iclarified.com/104838/second-payments-go-out-in-apples-95-million-siri-privacy-settlement",
+        "https://claimmoney.com/class-actions/settlements/apple-siri-privacy-settlement/"
+      ],
+      "evidence_excerpt": "Apple denied all wrongdoing, but ultimately decided to settle"
+    },
+    {
+      "id": "c17",
+      "text": "Eligible users owned or purchased a Siri-enabled device and experienced an unintended Siri activation during a confidential or private communication.",
+      "type": "fact",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement/",
+        "https://claimmoney.com/class-actions/settlements/apple-siri-privacy-settlement/"
+      ],
+      "evidence_excerpt": "owned or purchased a Siri-enabled device and experienced an unintended Siri activation during a confidential or private communication"
+    },
+    {
+      "id": "c18",
+      "text": "The settlement covered eligible U.S. users who experienced an unintended activation during a private conversation.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.iclarified.com/104838/second-payments-go-out-in-apples-95-million-siri-privacy-settlement"
+      ],
+      "evidence_excerpt": "The settlement covered eligible U.S. users who experienced an unintended activation during a private conversation"
+    },
+    {
+      "id": "c19",
+      "text": "The covered period ran from September 17, 2014 to December 31, 2024.",
+      "type": "date",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement/",
+        "https://www.iclarified.com/104838/second-payments-go-out-in-apples-95-million-siri-privacy-settlement",
+        "https://claimmoney.com/class-actions/settlements/apple-siri-privacy-settlement/"
+      ],
+      "evidence_excerpt": "between September 17, 2014 and December 31, 2024."
+    },
+    {
+      "id": "c20",
+      "text": "The settlement fund is $95 million.",
+      "type": "number",
+      "source_urls": [
+        "https://www.macrumors.com/2026/12/31/second-payouts-begin-apple-siri-privacy-settlement/",
+        "https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement/",
+        "https://www.iclarified.com/104838/second-payments-go-out-in-apples-95-million-siri-privacy-settlement"
+      ],
+      "evidence_excerpt": "Apple users who claimed a share of the $95 million Siri settlement involving spying accusations are now being sent a second payment"
+    },
+    {
+      "id": "c21",
+      "text": "The first payment was capped at $20 per eligible device.",
+      "type": "number",
+      "source_urls": [
+        "https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement/",
+        "https://claimmoney.com/class-actions/settlements/apple-siri-privacy-settlement/"
+      ],
+      "evidence_excerpt": "The payment amount was capped at $20 per eligible device."
+    },
+    {
+      "id": "c22",
+      "text": "The settlement limits a payment to five devices per person.",
+      "type": "number",
+      "source_urls": [
+        "https://claimmoney.com/class-actions/settlements/apple-siri-privacy-settlement/"
+      ],
+      "evidence_excerpt": "The settlement limits a payment to $20 a device and five devices a person."
+    },
+    {
+      "id": "c23",
+      "text": "In August 2025, the administrator estimated about $8.00 for each Siri device.",
+      "type": "number",
+      "source_urls": [
+        "https://claimmoney.com/class-actions/settlements/apple-siri-privacy-settlement/"
+      ],
+      "evidence_excerpt": "In August 2025 the administrator estimated about $8.00 for each Siri device."
+    },
+    {
+      "id": "c24",
+      "text": "The settlement administrator is Angeion Group, LLC.",
+      "type": "fact",
+      "source_urls": [
+        "https://claimmoney.com/class-actions/settlements/apple-siri-privacy-settlement/"
+      ],
+      "evidence_excerpt": "The settlement administrator Angeion Group, LLC"
+    },
+    {
+      "id": "c25",
+      "text": "The court granted final approval on September 4, 2025.",
+      "type": "date",
+      "source_urls": [
+        "https://claimmoney.com/class-actions/settlements/apple-siri-privacy-settlement/"
+      ],
+      "evidence_excerpt": "The court granted final approval on Sep 4, 2025, according to the final approval order"
+    },
+    {
+      "id": "c26",
+      "text": "A separate $250 million proposed settlement concerns delayed Siri AI features.",
+      "type": "number",
+      "source_urls": [
+        "https://www.iclarified.com/104838/second-payments-go-out-in-apples-95-million-siri-privacy-settlement",
+        "https://claimmoney.com/class-actions/settlements/apple-siri-privacy-settlement/"
+      ],
+      "evidence_excerpt": "A separate $250 million proposed settlement concerns delayed Siri AI features and is awaiting a final approval hearing scheduled for February 24, 2027."
+    },
+    {
+      "id": "c27",
+      "text": "The separate settlement’s final approval hearing is scheduled for February 24, 2027.",
+      "type": "date",
+      "source_urls": [
+        "https://www.iclarified.com/104838/second-payments-go-out-in-apples-95-million-siri-privacy-settlement",
+        "https://claimmoney.com/class-actions/settlements/apple-siri-privacy-settlement/"
+      ],
+      "evidence_excerpt": "A separate $250 million proposed settlement concerns delayed Siri AI features and is awaiting a final approval hearing scheduled for February 24, 2027."
+    },
+    {
+      "id": "c28",
+      "text": "Claims for the separate $250 million settlement closed on December 21, 2026.",
+      "type": "date",
+      "source_urls": [
+        "https://claimmoney.com/class-actions/settlements/apple-siri-privacy-settlement/"
+      ],
+      "evidence_excerpt": "Its claims closed on December 21, 2026."
+    },
+    {
+      "id": "c29",
+      "text": "The separate settlement has paid nobody yet and no payment may start before the court gives final approval.",
+      "type": "fact",
+      "source_urls": [
+        "https://claimmoney.com/class-actions/settlements/apple-siri-privacy-settlement/"
+      ],
+      "evidence_excerpt": "It has paid nobody yet: no payment may start before the court gives final approval"
+    },
+    {
+      "id": "c30",
+      "text": "The separate settlement plans $25 for each iPhone, which can rise to $95 or fall.",
+      "type": "number",
+      "source_urls": [
+        "https://claimmoney.com/class-actions/settlements/apple-siri-privacy-settlement/"
+      ],
+      "evidence_excerpt": "It plans $25 for each iPhone, which can rise to $95 or fall."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "context",
+      "explainer"
+    ],
+    "note": "Explains how the rolling second payout works and distinguishes it from the separate $250 million Siri features settlement."
+  },
+  "commentary": {
+    "en": "The second payment is a reminder that class-action settlements arrive in slow, uneven pieces. What stands out is not the few dollars but the silence around them: the official site confirms a rolling payout without saying how much will arrive or when the round closes. That makes it hard for a recipient to tell a missing payment from a delayed one. The administrator should publish a final per-device figure and an end date; until then, the settlement’s second act is visible only on bank statements.",
+    "it": "Il secondo pagamento ricorda che gli accordi delle azioni collettive arrivano a pezzi, lentamente e in modo irregolare. Il punto non sono i pochi dollari, ma il silenzio che li circonda: il sito ufficiale conferma un pagamento scaglionato senza dire quanto arriverà né quando il ciclo si chiuderà. Così è difficile distinguere un pagamento mancante da uno in ritardo. L’amministratore dovrebbe pubblicare una cifra finale per dispositivo e una data di chiusura; fino ad allora il secondo atto dell’accordo si vede solo sugli estratti conto."
+  },
+  "cover_scene": "A smartphone on a wooden table beside a small stack of coins, a sealed envelope and a plain payment card.",
+  "generation": {
+    "provider": "deepseek",
+    "model": "deepseek-v4.1-flash-1214",
+    "generated_at": "2026-12-31T16:08:13+00:00"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
