@@ -1,0 +1,385 @@
+{
+  "schema_version": "2.2",
+  "topic_id": "2027-01-01-basecamp-hey-maker-discloses-data-breach",
+  "versions": {
+    "en": {
+      "title": "37signals says exposed key let someone read data from 76,000 accounts",
+      "summary": "The maker of Basecamp and HEY says an internal key left in public code for over a year was used to read account and billing details. Passwords and full card numbers were not exposed, but the company can check only about a month of logs.",
+      "body_markdown": "37signals, the company behind the project-management service Basecamp and the email service HEY, said on December 30 that someone had used an internal key to read the details of about 76,000 accounts across Basecamp, HEY, Fizzy and its older products. The key, a credential meaning a piece of secret code that software uses to prove it is allowed to enter a system, had been published in public code by mistake and was public for over a year. The incident matters because the data includes enough billing and contact detail to make a fake message about an account or an invoice look credible.\n\nSoftware uses keys like this one to prove that it may enter a system; anyone who finds the key can use it too. 37signals said the mistake was its own. “This was our fault, and we’re really sorry,” the company wrote. It has not said where the code was or who used the key.\n\nFor every affected account, the exposed data includes the owner’s name and email address, the account’s name and plan, and when it was opened. For some accounts it also includes the renewal date, the dates and amounts of invoices, when the account was last used, how much storage it used, the billing address and the card’s brand, last four digits and expiration date; that is not enough to charge the card. Some records also showed the extra email address that invoices go to, any custom notes added to those invoices, and a short note kept by 37signals’ team. The company says passwords, full card numbers and the content customers keep in its products were not accessed, and that it has found no changes to customers’ accounts. It has not said how many people the accounts represent.\n\n37signals shut the key off the same day, replaced it and limited where keys to its billing system can be used from. It is also notifying data protection authorities. Its logs go back about a month and show nobody outside 37signals using the key before December 30, but because the key had been public for over a year, the company cannot rule out earlier use.\n\nThe company is emailing the owners of affected accounts and has put the same notice on its website so that people can check that the email is real. Former HEY users whose accounts are closed may not receive the message, because their old HEY address no longer reaches them; 37signals says they can write to privacy@37signals.com to check. It says account owners do not need to change anything in their account, but should watch for fake emails. The warning goes to account owners, while invoices can be sent to a second address, such as a bookkeeping firm. 37signals says it will never ask for a password or card number by email.",
+      "tags": [
+        "37signals",
+        "Basecamp",
+        "HEY",
+        "data breach",
+        "cybersecurity"
+      ]
+    },
+    "it": {
+      "title": "37signals, la chiave esposta ha fatto leggere i dati di 76.000 account",
+      "summary": "La società di Basecamp e HEY dice che una chiave interna lasciata per oltre un anno in codice pubblico è stata usata per leggere dati di account e fatturazione. Password e numeri completi delle carte non sono stati esposti, ma l’azienda può controllare solo circa un mese di registri.",
+      "body_markdown": "37signals, la società che sviluppa il servizio di gestione progetti Basecamp e il servizio di posta elettronica HEY, ha dichiarato il 30 dicembre che qualcuno ha usato una chiave interna per leggere i dettagli di circa 76.000 account tra Basecamp, HEY, Fizzy e i suoi prodotti più vecchi. La chiave, una credenziale cioè un codice segreto che i programmi usano per dimostrare di avere il permesso di accedere a un sistema, era stata pubblicata per errore nel codice pubblico ed è rimasta pubblica per oltre un anno. Il caso conta perché i dati includono informazioni di contatto e di fatturazione sufficienti a rendere credibile un messaggio falso su un account o su una fattura.\n\nUn programma usa chiavi come questa per dimostrare di poter entrare in un sistema; chiunque trovi la chiave può usarla. 37signals ha detto che l’errore è suo. «Questo è stato un nostro errore e ci dispiace molto», ha scritto l’azienda. Non ha detto dove si trovasse il codice né chi abbia usato la chiave.\n\nPer ogni account coinvolto sono stati esposti il nome e l’indirizzo email del proprietario, il nome e il piano dell’account e la data di apertura. Per alcuni account sono stati esposti anche la data di rinnovo, le date e gli importi delle fatture, la data dell’ultimo utilizzo, lo spazio di archiviazione usato, l’indirizzo di fatturazione e il marchio, le ultime quattro cifre e la scadenza della carta; questi dati non bastano per addebitare la carta. Alcuni record mostravano anche l’indirizzo email aggiuntivo a cui vanno le fatture, eventuali note personalizzate aggiunte alle fatture e una breve nota tenuta dal team di 37signals. L’azienda afferma che password, numeri completi delle carte e contenuti dei clienti nei prodotti non sono stati consultati e di non aver trovato modifiche agli account. Non ha detto quante persone rappresentino gli account.\n\n37signals ha disattivato la chiave lo stesso giorno, l’ha sostituita e ha limitato i luoghi da cui si possono usare le chiavi del sistema di fatturazione. Sta anche informando le autorità di protezione dei dati. I suoi registri risalgono a circa un mese e mostrano che nessuno fuori da 37signals ha usato la chiave prima del 30 dicembre, ma poiché la chiave era pubblica da oltre un anno, l’azienda non può escludere un uso precedente.\n\nL’azienda sta inviando un’email ai proprietari degli account coinvolti e ha pubblicato lo stesso avviso sul proprio sito, così che le persone possano verificare che il messaggio sia autentico. Gli ex utenti di HEY con account chiusi potrebbero non ricevere il messaggio, perché il vecchio indirizzo HEY non li raggiunge più; 37signals dice che possono scrivere a privacy@37signals.com per un controllo. Secondo l’azienda, i proprietari non devono cambiare nulla nell’account, ma devono fare attenzione a email false. L’avviso arriva ai proprietari degli account, mentre le fatture possono essere inviate a un secondo indirizzo, per esempio a un ufficio contabilità. 37signals dice che non chiederà mai password o numero di carta via email.",
+      "tags": [
+        "37signals",
+        "Basecamp",
+        "HEY",
+        "violazione di dati",
+        "cybersecurity"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://37signals.com/notice/2026-12-30",
+      "title": "Some of our customers’ account details were exposed",
+      "publisher": "37signals",
+      "role": "primary"
+    },
+    {
+      "url": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/",
+      "title": "Basecamp and HEY maker discloses data breach affecting 76,000 accounts",
+      "publisher": "9to5Mac",
+      "role": "supporting"
+    },
+    {
+      "url": "https://gizmodo.com/basecamp-owner-reports-breach-of-76000-accounts-says-it-accidentally-left-key-in-public-for-a-year-2000859288",
+      "title": "Basecamp Owner Reports Breach of 76,000 Accounts, Says It Accidentally Left Key in Public for a Year",
+      "publisher": "Gizmodo",
+      "role": "supporting"
+    },
+    {
+      "url": "https://thenextweb.com/news/basecamp-data-breach-37signals-public-key",
+      "title": "Basecamp’s maker left a key in public code, exposing 76,000 accounts",
+      "publisher": "The Next Web",
+      "role": "supporting"
+    },
+    {
+      "url": "https://dfirwire.com/articles/37signals-billing-key-exposed-data-of-about-76-000-accounts",
+      "title": "37signals Billing Key Exposed Data of About 76,000 Accounts",
+      "publisher": "DFIR Wire",
+      "role": "supporting"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "On December 30, someone used an internal key to read the details of about 76,000 accounts across Basecamp, HEY, Fizzy and 37signals' older products.",
+      "type": "number",
+      "source_urls": [
+        "https://37signals.com/notice/2026-12-30",
+        "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/",
+        "https://thenextweb.com/news/basecamp-data-breach-37signals-public-key"
+      ],
+      "evidence_excerpt": "On December 30, someone used one of our internal keys to read the details of about 76,000 accounts across Basecamp, HEY, Fizzy, and our older products."
+    },
+    {
+      "id": "c2",
+      "text": "The key had been published in public code by mistake.",
+      "type": "fact",
+      "source_urls": [
+        "https://37signals.com/notice/2026-12-30",
+        "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/"
+      ],
+      "evidence_excerpt": "We had published that key in public code by mistake."
+    },
+    {
+      "id": "c3",
+      "text": "37signals said the exposure was its fault and apologized.",
+      "type": "quote",
+      "source_urls": [
+        "https://37signals.com/notice/2026-12-30",
+        "https://gizmodo.com/basecamp-owner-reports-breach-of-76000-accounts-says-it-accidentally-left-key-in-public-for-a-year-2000859288"
+      ],
+      "evidence_excerpt": "This was our fault, and we’re really sorry."
+    },
+    {
+      "id": "c4",
+      "text": "37signals has not said where the code was or who used the key.",
+      "type": "fact",
+      "source_urls": [
+        "https://thenextweb.com/news/basecamp-data-breach-37signals-public-key"
+      ],
+      "evidence_excerpt": "37signals has not said where the code was, or who used the key."
+    },
+    {
+      "id": "c5",
+      "text": "A key is a credential that software uses to prove it is allowed to enter a system, and anyone who finds it can use it.",
+      "type": "fact",
+      "source_urls": [
+        "https://thenextweb.com/news/basecamp-data-breach-37signals-public-key"
+      ],
+      "evidence_excerpt": "Software uses keys like this one to prove that it may enter a system. Anyone who finds the key can use it too."
+    },
+    {
+      "id": "c6",
+      "text": "For every affected account, the exposed data included the owner’s name and email address.",
+      "type": "fact",
+      "source_urls": [
+        "https://37signals.com/notice/2026-12-30"
+      ],
+      "evidence_excerpt": "The owner’s name and email address"
+    },
+    {
+      "id": "c7",
+      "text": "The exposed data also included the account’s name and plan, and when it was opened.",
+      "type": "fact",
+      "source_urls": [
+        "https://37signals.com/notice/2026-12-30"
+      ],
+      "evidence_excerpt": "The account’s name and plan, and when it was opened"
+    },
+    {
+      "id": "c8",
+      "text": "For some accounts the exposed data included the renewal date.",
+      "type": "fact",
+      "source_urls": [
+        "https://37signals.com/notice/2026-12-30"
+      ],
+      "evidence_excerpt": "The renewal date"
+    },
+    {
+      "id": "c9",
+      "text": "For some accounts the exposed data included the dates and amounts of invoices.",
+      "type": "fact",
+      "source_urls": [
+        "https://37signals.com/notice/2026-12-30"
+      ],
+      "evidence_excerpt": "The dates and amounts of invoices"
+    },
+    {
+      "id": "c10",
+      "text": "For some accounts the exposed data included when the account was last used and how much storage it used.",
+      "type": "fact",
+      "source_urls": [
+        "https://37signals.com/notice/2026-12-30"
+      ],
+      "evidence_excerpt": "When the account was last used, and how much storage it used"
+    },
+    {
+      "id": "c11",
+      "text": "For some accounts the exposed data included the billing address.",
+      "type": "fact",
+      "source_urls": [
+        "https://37signals.com/notice/2026-12-30"
+      ],
+      "evidence_excerpt": "The billing address"
+    },
+    {
+      "id": "c12",
+      "text": "For some accounts the exposed data included the card’s brand, last four digits and expiration date.",
+      "type": "fact",
+      "source_urls": [
+        "https://37signals.com/notice/2026-12-30"
+      ],
+      "evidence_excerpt": "The card’s brand, last four digits, and expiration date."
+    },
+    {
+      "id": "c13",
+      "text": "The card details exposed were not enough to charge the card.",
+      "type": "fact",
+      "source_urls": [
+        "https://37signals.com/notice/2026-12-30"
+      ],
+      "evidence_excerpt": "That’s not enough to charge the card."
+    },
+    {
+      "id": "c14",
+      "text": "Some records also included the extra email address invoices go to and custom notes added to invoices.",
+      "type": "fact",
+      "source_urls": [
+        "https://37signals.com/notice/2026-12-30"
+      ],
+      "evidence_excerpt": "The extra email address invoices go to, and any custom notes added to those invoices"
+    },
+    {
+      "id": "c15",
+      "text": "Some records included a short note kept by 37signals’ team on the account.",
+      "type": "fact",
+      "source_urls": [
+        "https://37signals.com/notice/2026-12-30"
+      ],
+      "evidence_excerpt": "A short note our team kept on the account"
+    },
+    {
+      "id": "c16",
+      "text": "Passwords, full card numbers and content customers keep in 37signals products were not accessed.",
+      "type": "fact",
+      "source_urls": [
+        "https://37signals.com/notice/2026-12-30"
+      ],
+      "evidence_excerpt": "They didn’t get passwords, full card numbers, or anything customers keep in our products."
+    },
+    {
+      "id": "c17",
+      "text": "37signals found no changes to customers’ accounts.",
+      "type": "fact",
+      "source_urls": [
+        "https://37signals.com/notice/2026-12-30"
+      ],
+      "evidence_excerpt": "We also haven’t found any changes to customers’ accounts."
+    },
+    {
+      "id": "c18",
+      "text": "37signals has not said how many people the accounts represent.",
+      "type": "fact",
+      "source_urls": [
+        "https://dfirwire.com/articles/37signals-billing-key-exposed-data-of-about-76-000-accounts"
+      ],
+      "evidence_excerpt": "The company has not said how many people those accounts represent."
+    },
+    {
+      "id": "c19",
+      "text": "37signals shut the key off the same day.",
+      "type": "fact",
+      "source_urls": [
+        "https://37signals.com/notice/2026-12-30",
+        "https://gizmodo.com/basecamp-owner-reports-breach-of-76000-accounts-says-it-accidentally-left-key-in-public-for-a-year-2000859288"
+      ],
+      "evidence_excerpt": "We shut the key off the same day."
+    },
+    {
+      "id": "c20",
+      "text": "37signals replaced the key and limited where keys to its billing system can be used from.",
+      "type": "fact",
+      "source_urls": [
+        "https://37signals.com/notice/2026-12-30"
+      ],
+      "evidence_excerpt": "We’ve replaced the key, and limited where keys to our billing system can be used from."
+    },
+    {
+      "id": "c21",
+      "text": "37signals is notifying data protection authorities.",
+      "type": "fact",
+      "source_urls": [
+        "https://37signals.com/notice/2026-12-30",
+        "https://thenextweb.com/news/basecamp-data-breach-37signals-public-key"
+      ],
+      "evidence_excerpt": "We’re also notifying data protection authorities."
+    },
+    {
+      "id": "c22",
+      "text": "37signals’ logs go back about a month and show nobody outside the company using the key before December 30.",
+      "type": "number",
+      "source_urls": [
+        "https://37signals.com/notice/2026-12-30",
+        "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/"
+      ],
+      "evidence_excerpt": "Our logs go back about a month and show nobody outside 37signals using it before December 30."
+    },
+    {
+      "id": "c23",
+      "text": "The key had been public for over a year.",
+      "type": "fact",
+      "source_urls": [
+        "https://37signals.com/notice/2026-12-30",
+        "https://gizmodo.com/basecamp-owner-reports-breach-of-76000-accounts-says-it-accidentally-left-key-in-public-for-a-year-2000859288"
+      ],
+      "evidence_excerpt": "It had been public for over a year, though."
+    },
+    {
+      "id": "c24",
+      "text": "37signals cannot rule out earlier use of the key.",
+      "type": "fact",
+      "source_urls": [
+        "https://37signals.com/notice/2026-12-30",
+        "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/"
+      ],
+      "evidence_excerpt": "We can’t check any earlier than that, so we can’t rule it out."
+    },
+    {
+      "id": "c25",
+      "text": "37signals is emailing the owners of affected accounts.",
+      "type": "fact",
+      "source_urls": [
+        "https://37signals.com/notice/2026-12-30",
+        "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/"
+      ],
+      "evidence_excerpt": "We’re emailing the owners of affected accounts."
+    },
+    {
+      "id": "c26",
+      "text": "37signals posted the same notice on its website so people can check that the email is real.",
+      "type": "fact",
+      "source_urls": [
+        "https://37signals.com/notice/2026-12-30",
+        "https://thenextweb.com/news/basecamp-data-breach-37signals-public-key"
+      ],
+      "evidence_excerpt": "This page has the same notice, so you can check that our email is real."
+    },
+    {
+      "id": "c27",
+      "text": "Former HEY users whose accounts are closed may not receive the email because their old address no longer reaches them.",
+      "type": "fact",
+      "source_urls": [
+        "https://37signals.com/notice/2026-12-30",
+        "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/"
+      ],
+      "evidence_excerpt": "If you had a HEY account that’s now closed, we may not be able to email you, because your old HEY address doesn’t reach you anymore."
+    },
+    {
+      "id": "c28",
+      "text": "37signals says people unsure about an account can write to privacy@37signals.com to check.",
+      "type": "fact",
+      "source_urls": [
+        "https://37signals.com/notice/2026-12-30"
+      ],
+      "evidence_excerpt": "Write to privacy@37signals.com and we’ll check for you."
+    },
+    {
+      "id": "c29",
+      "text": "37signals says account owners do not need to change anything in their account but should watch for fake emails.",
+      "type": "fact",
+      "source_urls": [
+        "https://37signals.com/notice/2026-12-30",
+        "https://thenextweb.com/news/basecamp-data-breach-37signals-public-key"
+      ],
+      "evidence_excerpt": "You don’t need to change anything in your account, but please watch for fake emails."
+    },
+    {
+      "id": "c30",
+      "text": "37signals says someone could use the exposed details to write a convincing message about an account or a bill.",
+      "type": "fact",
+      "source_urls": [
+        "https://37signals.com/notice/2026-12-30"
+      ],
+      "evidence_excerpt": "Someone could use these details to write a convincing message about your account or your bill."
+    },
+    {
+      "id": "c31",
+      "text": "37signals says it will never ask for a password or card number by email.",
+      "type": "quote",
+      "source_urls": [
+        "https://37signals.com/notice/2026-12-30"
+      ],
+      "evidence_excerpt": "We’ll never ask for your password or card number by email."
+    },
+    {
+      "id": "c32",
+      "text": "An account owner can have invoices sent to a second address, such as a bookkeeping firm.",
+      "type": "fact",
+      "source_urls": [
+        "https://dfirwire.com/articles/37signals-billing-key-exposed-data-of-about-76-000-accounts"
+      ],
+      "evidence_excerpt": "An owner can have invoices sent to a second address, such as a bookkeeping firm, and add instructions for the recipient."
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "explainer",
+      "context"
+    ],
+    "note": "Explains what an internal key is, separates what was exposed from what was not, and notes the gap between account-owner warnings and invoices sent to a second address."
+  },
+  "cover_scene": "A metal key on an office desk beside a closed laptop and a stack of plain envelopes, with server racks visible through a window",
+  "generation": {
+    "provider": "deepseek",
+    "model": "deepseek-v4.1-flash-1214",
+    "generated_at": "2027-01-01T07:47:39+00:00"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  },
+  "commentary": {
+    "en": "The most telling detail is not what was taken but what the company cannot see. A billing key sat in public code for more than a year, yet 37signals can check only about a month of logs. That makes the disclosure narrower than it sounds: December 30 is the earliest use it can document, not necessarily the first. The real test will be whether the missing year can be reconstructed from other records.",
+    "it": "Il dettaglio più rivelatore non è ciò che è stato letto, ma ciò che l’azienda non può vedere. Una chiave di fatturazione è rimasta in codice pubblico per oltre un anno, eppure 37signals può controllare solo circa un mese di registri. La divulgazione è quindi più stretta di quanto sembri: il 30 dicembre è il primo uso documentabile, non necessariamente il primo in assoluto. La prova sarà capire se l’anno mancante può essere ricostruito da altri registri."
+  }
+}
