@@ -60,7 +60,8 @@
       "url": "https://movieweb.com/ahsoka-season-2-second-trailer/",
       "title": "'Ahsoka' Season 2 Unleashes Lightsaber Action & More Anakin Skywalker in Epic New Trailer",
       "publisher": "MovieWeb",
-      "role": "supporting"
+      "role": "supporting",
+      "archive_url": "https://web.archive.org/web/20270101144658/https://movieweb.com/ahsoka-season-2-second-trailer/"
     }
   ],
   "key_claims": [
@@ -208,7 +209,7 @@
     },
     {
       "id": "c16",
-      "text": "Dave Filoni is president and chief creative officer of Lucasfilm and is an executive producer of Ahsoka alongside Jon Favreau and Carrie Beck.",
+      "text": "The series is written by Dave Filoni, who also serves as an executive producer along with Jon Favreau and Carrie Beck.",
       "type": "fact",
       "source_urls": [
         "https://www.starwars.com/news/ahsoka-final-trailer-podcast-announce"
@@ -308,7 +309,7 @@
   "generation": {
     "provider": "deepseek",
     "model": "deepseek-v4.1-flash-1214",
-    "generated_at": "2027-01-01T14:36:41+00:00"
+    "generated_at": "2027-01-01T15:25:35+00:00"
   },
   "ai_disclosure": {
     "generated_by_ai": true
